@@ -1,0 +1,48 @@
+{
+  "name": "synthea-cli",
+  "version": "1.0.0",
+  "description": "Node.js CLI wrapper for Synthea synthetic patient generator",
+  "main": "index.js",
+  "bin": {
+    "synthea-cli": "./bin/synthea-cli.js"
+  },
+  "scripts": {
+    "start": "node bin/synthea-cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint src/ bin/"
+  },
+  "keywords": [
+    "synthea",
+    "fhir",
+    "synthetic-data",
+    "healthcare",
+    "cli",
+    "patient-generator"
+  ],
+  "author": "FHIRspeak Team",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.2.0",
+    "path": "^0.12.7",
+    "which": "^4.0.0",
+    "boxen": "^5.1.2",
+    "table": "^6.8.1",
+    "strip-ansi": "^6.0.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gyasis/synthea-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gyasis/synthea-cli/issues"
+  },
+  "homepage": "https://github.com/gyasis/synthea-cli#readme"
+}
