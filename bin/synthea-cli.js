@@ -10,6 +10,7 @@
 const { Command } = require('commander');
 const chalk = require('chalk');
 const path = require('path');
+const os = require('os');
 const { SyntheaRunner } = require('../src/SyntheaRunner');
 const { ConfigManager } = require('../src/ConfigManager');
 const { HelpManager } = require('../src/HelpManager');
@@ -21,6 +22,9 @@ const { RichDisplayEngine } = require('../src/RichDisplayEngine');
 const { ParameterStateTracker } = require('../src/ParameterStateTracker');
 const { PresetManager } = require('../src/PresetManager');
 const { ParameterMerger } = require('../src/ParameterMerger');
+const { SyntheaDetector } = require('../src/SyntheaDetector');
+const { SyntheaInstaller } = require('../src/SyntheaInstaller');
+const { SystemValidator } = require('../src/SystemValidator');
 const { version } = require('../package.json');
 
 const program = new Command();
@@ -183,6 +187,59 @@ program
       if (options.dryRun) {
         displayEngine.displaySuccess('Dry run completed - no generation performed');
         return;
+      }
+      
+      // Check for Synthea installation and offer auto-install if needed
+      const detector = new SyntheaDetector();
+      const installer = new SyntheaInstaller(config);
+      const installStatus = await installer.checkInstallationStatus();
+      
+      if (installStatus.needsInstallation) {
+        console.log(chalk.yellow('⚠️  Synthea installation not found.'));
+        console.log(chalk.gray('Synthea is required to generate synthetic patient data.'));
+        console.log(chalk.blue('\n🔧 Auto-Installation Available:'));
+        console.log(chalk.gray(`Installation path: ${installStatus.managedPath}`));
+        console.log(chalk.gray('This will automatically clone and build Synthea from GitHub.'));
+        
+        // For now, proceed with automatic installation
+        // In a full implementation, you might want to add user prompting
+        console.log(chalk.blue('\nProceeding with automatic installation...'));
+        
+        // Set up progress reporting
+        installer.setProgressCallback((progress) => {
+          if (options.verbose) {
+            console.log(chalk.cyan(`[${progress.stage}] ${progress.message}`));
+          } else {
+            process.stdout.write(chalk.cyan('.'));
+          }
+        });
+        
+        console.log(chalk.blue('Installing Synthea...'));
+        if (!options.verbose) {
+          process.stdout.write(chalk.cyan('Progress: '));
+        }
+        
+        const installResult = await installer.installSynthea({
+          verbose: options.verbose
+        });
+        
+        if (!options.verbose) {
+          process.stdout.write('\n');
+        }
+        
+        if (!installResult.success) {
+          displayEngine.displayError(`Auto-installation failed: ${installResult.error}`);
+          console.log(chalk.gray('You can try manual installation with: synthea-cli install'));
+          process.exit(1);
+        }
+        
+        console.log(chalk.green('✅ Synthea installed successfully!'));
+        console.log(chalk.gray('Proceeding with patient generation...\n'));
+      } else if (!installStatus.hasManagedInstallation && installStatus.hasOtherInstallations) {
+        console.log(chalk.blue('📍 Using detected Synthea installation:'));
+        console.log(chalk.gray(`Path: ${installStatus.bestInstallation.path}`));
+        console.log(chalk.gray(`Type: ${installStatus.bestInstallation.type}`));
+        console.log(chalk.gray(`Version: ${installStatus.bestInstallation.version || 'Unknown'}\n`));
       }
       
       // Initialize runner with configuration
@@ -481,6 +538,269 @@ program
       
     } catch (error) {
       console.error(chalk.red('❌ Error getting info:'), error.message);
+      process.exit(1);
+    }
+  });
+
+// Synthea installation management commands
+program
+  .command('install')
+  .description('Install Synthea automatically from GitHub')
+  .option('--path <path>', 'Custom installation path', path.join(os.homedir(), '.synthea-cli', 'synthea'))
+  .option('--branch <branch>', 'Git branch to install', 'master')
+  .option('--clean', 'Remove existing installation before installing')
+  .option('--skip-build', 'Skip the build step (clone only)')
+  .option('--verbose', 'Show detailed installation progress')
+  .action(async (options) => {
+    try {
+      const installer = new SyntheaInstaller(config);
+      const detector = new SyntheaDetector();
+      
+      console.log(chalk.blue('🔧 Synthea Installation Manager\n'));
+      
+      // Check current installation status
+      const status = await installer.checkInstallationStatus();
+      
+      if (status.hasManagedInstallation && !options.clean) {
+        console.log(chalk.yellow('⚠️  Managed Synthea installation already exists.'));
+        console.log(chalk.gray(`Location: ${status.managedPath}`));
+        console.log(chalk.gray('Use --clean flag to reinstall or "synthea-cli update" to update.'));
+        return;
+      }
+      
+      if (status.hasOtherInstallations && !options.clean) {
+        console.log(chalk.blue('📍 Existing Synthea installations found:'));
+        const installations = await detector.detectAllInstallations();
+        installations.forEach(install => {
+          console.log(chalk.gray(`  ${install.type}: ${install.path} (${install.version || 'unknown version'})`));
+        });
+        console.log(chalk.gray('\nProceeding with managed installation...'));
+      }
+      
+      // Set up progress reporting
+      installer.setProgressCallback((progress) => {
+        if (options.verbose) {
+          console.log(chalk.cyan(`[${progress.stage}] ${progress.message}`));
+        } else {
+          process.stdout.write(chalk.cyan('.'));
+        }
+      });
+      
+      console.log(chalk.blue('Installing Synthea...'));
+      if (!options.verbose) {
+        process.stdout.write(chalk.cyan('Progress: '));
+      }
+      
+      const result = await installer.installSynthea(options);
+      
+      if (!options.verbose) {
+        process.stdout.write('\n');
+      }
+      
+      if (result.success) {
+        console.log(chalk.green('✅ Installation completed successfully!'));
+        console.log(chalk.yellow('Installation Path:'), result.installPath);
+        console.log(chalk.yellow('Version:'), result.version || 'Unknown');
+        console.log(chalk.yellow('Build Status:'), result.buildStatus);
+        console.log(chalk.gray('\nYou can now use "synthea-cli generate" to create synthetic patient data.'));
+      } else {
+        console.error(chalk.red('❌ Installation failed:'), result.error);
+        process.exit(1);
+      }
+      
+    } catch (error) {
+      console.error(chalk.red('❌ Installation error:'), error.message);
+      process.exit(1);
+    }
+  });
+
+// System requirements validation command
+program
+  .command('doctor')
+  .description('Check system requirements and installation health')
+  .option('--verbose', 'Show detailed system information')
+  .option('--fix', 'Attempt to fix common issues automatically')
+  .action(async (options) => {
+    try {
+      const validator = new SystemValidator();
+      const detector = new SyntheaDetector();
+      
+      console.log(chalk.blue('🩺 Synthea CLI System Doctor\n'));
+      
+      // Run system validation
+      console.log(chalk.cyan('Checking system requirements...'));
+      const validation = await validator.validateSystem();
+      
+      // Check Synthea installations
+      console.log(chalk.cyan('Scanning for Synthea installations...'));
+      const installSummary = await detector.getInstallationSummary();
+      
+      // Display results
+      console.log(chalk.blue('\n📋 System Validation Results:'));
+      console.log(chalk.gray('=' .repeat(50)));
+      
+      // Overall status
+      const statusIcon = validation.overall === 'valid' ? '✅' : 
+                        validation.overall === 'warning' ? '⚠️' : '❌';
+      console.log(chalk.yellow('Overall Status:'), `${statusIcon} ${validation.overall.toUpperCase()}`);
+      
+      // Platform info
+      console.log(chalk.yellow('Platform:'), `${validation.platform.platform} (${validation.platform.arch})`);
+      
+      // Requirements details
+      if (options.verbose) {
+        console.log(chalk.blue('\n🔍 Detailed Requirements:'));
+        Object.entries(validation.requirements).forEach(([name, req]) => {
+          const icon = req.status === 'valid' ? '✅' : 
+                      req.status === 'warning' ? '⚠️' : 
+                      req.status === 'error' ? '❌' : 'ℹ️';
+          console.log(`${icon} ${name.padEnd(12)}: ${req.message}`);
+          if (req.version) {
+            console.log(chalk.gray(`   Version: ${req.version}`));
+          }
+          if (req.path) {
+            console.log(chalk.gray(`   Path: ${req.path}`));
+          }
+        });
+      }
+      
+      // Synthea installations
+      console.log(chalk.blue('\n📦 Synthea Installations:'));
+      if (installSummary.total === 0) {
+        console.log(chalk.gray('No Synthea installations found.'));
+        console.log(chalk.gray('Run "synthea-cli install" to install Synthea automatically.'));
+      } else {
+        console.log(chalk.yellow('Total found:'), installSummary.total);
+        console.log(chalk.yellow('Managed installation:'), installSummary.managed ? '✅ Yes' : '❌ No');
+        
+        if (installSummary.best) {
+          console.log(chalk.yellow('Primary installation:'), installSummary.best.path);
+          console.log(chalk.yellow('Type:'), installSummary.best.type);
+          console.log(chalk.yellow('Version:'), installSummary.best.version || 'Unknown');
+        }
+        
+        if (options.verbose && installSummary.total > 1) {
+          console.log(chalk.blue('\n📍 All Installations:'));
+          Object.entries(installSummary.byType).forEach(([type, installations]) => {
+            console.log(chalk.yellow(`${type}:`));
+            installations.forEach(install => {
+              console.log(chalk.gray(`  ${install.path} (${install.version || 'unknown'})`));
+            });
+          });
+        }
+      }
+      
+      // Errors and warnings
+      if (validation.errors.length > 0) {
+        console.log(chalk.red('\n❌ Errors:'));
+        validation.errors.forEach(error => console.log(chalk.red(`  • ${error}`)));
+      }
+      
+      if (validation.warnings.length > 0) {
+        console.log(chalk.yellow('\n⚠️  Warnings:'));
+        validation.warnings.forEach(warning => console.log(chalk.yellow(`  • ${warning}`)));
+      }
+      
+      // Recommendations
+      if (validation.recommendations.length > 0) {
+        console.log(chalk.blue('\n💡 Recommendations:'));
+        validation.recommendations.forEach(rec => console.log(chalk.blue(`  • ${rec}`)));
+      }
+      
+      // Exit with appropriate code
+      if (validation.overall === 'error') {
+        console.log(chalk.red('\n🚨 System is not ready for Synthea installation.'));
+        process.exit(1);
+      } else if (validation.overall === 'warning') {
+        console.log(chalk.yellow('\n⚠️  System has some issues but can proceed with caution.'));
+      } else {
+        console.log(chalk.green('\n✅ System is ready for Synthea installation and operation.'));
+      }
+      
+    } catch (error) {
+      console.error(chalk.red('❌ Doctor check failed:'), error.message);
+      process.exit(1);
+    }
+  });
+
+// Synthea update command
+program
+  .command('update')
+  .description('Update existing Synthea installation')
+  .option('--path <path>', 'Path to Synthea installation to update')
+  .option('--branch <branch>', 'Git branch to update to', 'master')
+  .option('--skip-build', 'Skip the build step after update')
+  .option('--verbose', 'Show detailed update progress')
+  .action(async (options) => {
+    try {
+      const installer = new SyntheaInstaller(config);
+      const detector = new SyntheaDetector();
+      
+      console.log(chalk.blue('🔄 Synthea Update Manager\n'));
+      
+      // Determine installation path
+      let updatePath = options.path;
+      if (!updatePath) {
+        const status = await installer.checkInstallationStatus();
+        if (status.hasManagedInstallation) {
+          updatePath = status.managedPath;
+        } else if (status.bestInstallation) {
+          updatePath = status.bestInstallation.path;
+          console.log(chalk.yellow('Using detected installation:'), updatePath);
+        } else {
+          console.error(chalk.red('❌ No Synthea installation found to update.'));
+          console.log(chalk.gray('Run "synthea-cli install" to install Synthea first.'));
+          process.exit(1);
+        }
+      }
+      
+      // Validate existing installation
+      console.log(chalk.cyan('Validating existing installation...'));
+      const validation = await detector.validateInstallation(updatePath);
+      
+      if (!validation.isValid) {
+        console.error(chalk.red('❌ Invalid Synthea installation:'), validation.errors.join(', '));
+        console.log(chalk.gray('Consider reinstalling with "synthea-cli install --clean".'));
+        process.exit(1);
+      }
+      
+      console.log(chalk.gray(`Current version: ${validation.version || 'Unknown'}`));
+      
+      // Set up progress reporting
+      installer.setProgressCallback((progress) => {
+        if (options.verbose) {
+          console.log(chalk.cyan(`[${progress.stage}] ${progress.message}`));
+        } else {
+          process.stdout.write(chalk.cyan('.'));
+        }
+      });
+      
+      console.log(chalk.blue('Updating Synthea...'));
+      if (!options.verbose) {
+        process.stdout.write(chalk.cyan('Progress: '));
+      }
+      
+      const result = await installer.updateSynthea({ 
+        installPath: updatePath,
+        ...options 
+      });
+      
+      if (!options.verbose) {
+        process.stdout.write('\n');
+      }
+      
+      if (result.success) {
+        console.log(chalk.green('✅ Update completed successfully!'));
+        console.log(chalk.yellow('Installation Path:'), result.installPath);
+        console.log(chalk.yellow('Previous Version:'), result.oldVersion || 'Unknown');
+        console.log(chalk.yellow('Current Version:'), result.newVersion || 'Unknown');
+      } else {
+        console.error(chalk.red('❌ Update failed:'), result.error);
+        process.exit(1);
+      }
+      
+    } catch (error) {
+      console.error(chalk.red('❌ Update error:'), error.message);
       process.exit(1);
     }
   });

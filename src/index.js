@@ -17,6 +17,11 @@ const { RichDisplayEngine } = require('./RichDisplayEngine');
 const { ParameterStateTracker } = require('./ParameterStateTracker');
 const { PresetManager } = require('./PresetManager');
 const { ParameterMerger } = require('./ParameterMerger');
+const { SyntheaDetector } = require('./SyntheaDetector');
+const { SyntheaInstaller } = require('./SyntheaInstaller');
+const { SystemValidator } = require('./SystemValidator');
+const { PlatformUtils } = require('./PlatformUtils');
+const { ProgressReporter } = require('./ProgressReporter');
 
 module.exports = {
   SyntheaRunner,
@@ -30,5 +35,10 @@ module.exports = {
   RichDisplayEngine,
   ParameterStateTracker,
   PresetManager,
-  ParameterMerger
+  ParameterMerger,
+  SyntheaDetector,
+  SyntheaInstaller,
+  SystemValidator,
+  PlatformUtils,
+  ProgressReporter
 };

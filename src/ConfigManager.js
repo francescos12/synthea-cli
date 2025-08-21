@@ -80,6 +80,9 @@ class ConfigManager {
    */
   autoDetectSyntheaPath() {
     const possiblePaths = [
+      // HIGHEST PRIORITY: Check managed installation first
+      path.join(os.homedir(), '.synthea-cli', 'synthea'),
+      
       // Check current project
       path.resolve(process.cwd(), 'synthea'),
       path.resolve(process.cwd(), '../synthea'),
@@ -306,6 +309,31 @@ class ConfigManager {
       console.warn('Warning: Could not read modules directory:', error.message);
       return [];
     }
+  }
+
+  /**
+   * Gets the managed installation path
+   * @returns {string} Path to managed Synthea installation
+   */
+  getManagedInstallationPath() {
+    return path.join(os.homedir(), '.synthea-cli', 'synthea');
+  }
+
+  /**
+   * Checks if the current configured path is the managed installation
+   * @returns {boolean} True if using managed installation
+   */
+  isUsingManagedInstallation() {
+    const managedPath = this.getManagedInstallationPath();
+    return this.config.syntheaPath === managedPath;
+  }
+
+  /**
+   * Sets the configuration to use the managed installation
+   */
+  useManagedInstallation() {
+    this.config.syntheaPath = this.getManagedInstallationPath();
+    this.saveConfig();
   }
 
   /**

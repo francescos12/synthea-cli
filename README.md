@@ -8,6 +8,8 @@ A powerful Node.js CLI wrapper for the Synthea synthetic patient generator with 
 
 ## Features
 
+- **🚀 Automatic Synthea Installation**: One-command setup with auto-detection and installation
+- **🩺 System Doctor**: Comprehensive system requirements validation and health checks
 - **🎯 Advanced Parameter Management**: Rich parameter discovery, validation, and display
 - **📋 Preset System**: Create, manage, and share parameter configurations
 - **🎨 Rich Help Documentation**: Comprehensive help with examples and validation rules
@@ -15,6 +17,8 @@ A powerful Node.js CLI wrapper for the Synthea synthetic patient generator with 
 - **📊 Parameter Tracking**: Track changed parameters and conflicts
 - **⚡ Quick Commands**: Convenient shortcuts for common use cases
 - **🔍 Parameter Discovery**: Search and explore all available Synthea parameters
+- **🔄 Update Management**: Keep Synthea installations up-to-date with automatic updates
+- **🌐 Cross-Platform**: Full support for Windows, macOS, and Linux
 
 ## Installation
 
@@ -43,9 +47,10 @@ npm link  # Makes synthea-cli available globally
 ## Prerequisites
 
 - **Node.js**: Version 14.0.0 or higher
-- **Synthea**: Must be installed and accessible
-  - Download from: https://synthetichealth.github.io/synthea/
-  - Ensure Java 8+ is installed for Synthea
+- **Java**: Version 8 or higher (required for Synthea)
+- **Git**: Required for automatic Synthea installation
+
+**Note**: Synthea installation is now **automatic**! The CLI will detect if Synthea is missing and offer to install it automatically. You no longer need to manually install Synthea.
 
 ## Quick Start
 
@@ -91,6 +96,102 @@ synthea-cli generate 100 --preset research
 synthea-cli preset show research
 ```
 
+## Automatic Synthea Installation
+
+### First-Time Setup
+
+When you first run `synthea-cli generate`, the CLI will automatically detect if Synthea is installed:
+
+```bash
+# First-time generation - will automatically install Synthea if needed
+synthea-cli generate 5
+
+# Output example:
+# ⚠️  Synthea installation not found.
+# 🔧 Auto-Installation Available:
+# Installation path: ~/.synthea-cli/synthea
+# Proceeding with automatic installation...
+# Progress: ....................
+# ✅ Synthea installed successfully!
+# Proceeding with patient generation...
+```
+
+### Manual Installation Commands
+
+```bash
+# Install Synthea manually
+synthea-cli install
+
+# Install to custom location
+synthea-cli install --path /custom/path
+
+# Install specific branch
+synthea-cli install --branch development
+
+# Clean install (remove existing first)
+synthea-cli install --clean
+
+# Verbose installation with detailed progress
+synthea-cli install --verbose
+```
+
+### System Health Check
+
+Use the `doctor` command to validate your system and check installation status:
+
+```bash
+# Check system requirements and installation status
+synthea-cli doctor
+
+# Detailed system information
+synthea-cli doctor --verbose
+
+# Output example:
+# 🩺 Synthea CLI System Doctor
+# 
+# 📋 System Validation Results:
+# Overall Status: ✅ VALID
+# Platform: linux (x64)
+# 
+# 📦 Synthea Installations:
+# Total found: 1
+# Managed installation: ✅ Yes
+# Primary installation: ~/.synthea-cli/synthea
+# Type: managed
+# Version: master
+```
+
+### Update Management
+
+Keep your Synthea installation up-to-date:
+
+```bash
+# Update existing installation
+synthea-cli update
+
+# Update specific installation
+synthea-cli update --path /custom/path
+
+# Update to specific branch
+synthea-cli update --branch latest
+
+# Verbose update with progress details
+synthea-cli update --verbose
+```
+
+### Installation Management
+
+```bash
+# Check installation status without installing
+synthea-cli doctor
+
+# Repair corrupted installation
+synthea-cli install --clean
+
+# Remove managed installation
+rm -rf ~/.synthea-cli/synthea
+```
+
 ## Configuration
 
 ### Set Synthea Path
@@ -108,11 +209,15 @@ synthea-cli config show
 
 ### Auto-Discovery
 
-Synthea CLI automatically attempts to find Synthea installations in common locations:
-- `./synthea/` (current directory)
-- `../synthea/` (parent directory)
-- `/usr/local/synthea/`
-- System PATH
+Synthea CLI automatically detects existing installations in order of priority:
+
+1. **Managed Installation**: `~/.synthea-cli/synthea/` (highest priority)
+2. **Project Directory**: `./synthea/`, `../synthea/`
+3. **User Directories**: `~/synthea/`, `~/Documents/synthea/`, `~/code/synthea/`
+4. **System Installations**: `/usr/local/synthea/`, `/opt/synthea/`
+5. **Platform-Specific Paths**: Windows Program Files, macOS Applications, etc.
+
+The CLI will automatically use the highest priority valid installation found.
 
 ## Advanced Features
 
@@ -175,6 +280,9 @@ synthea-cli completion bash --install
 | Command | Description |
 |---------|-------------|
 | `generate [population]` | Generate synthetic patient data |
+| `install` | Install Synthea automatically from GitHub |
+| `doctor` | Check system requirements and installation health |
+| `update` | Update existing Synthea installation |
 | `config` | Manage Synthea CLI configuration |
 | `preset` | Manage parameter presets |
 | `info` | Show Synthea installation information |
@@ -282,25 +390,87 @@ This CLI tool was originally developed as part of the [FHIRspeak](https://github
 
 ## Troubleshooting
 
-### Common Issues
+### Installation Issues
 
-1. **Synthea not found**
+1. **System Requirements Not Met**
    ```bash
+   # Check system compatibility and requirements
+   synthea-cli doctor
+   
+   # View detailed system information
+   synthea-cli doctor --verbose
+   ```
+
+2. **Java Not Available**
+   ```bash
+   # Check Java installation
+   java -version
+   
+   # Install Java (platform-specific)
+   # Ubuntu/Debian: sudo apt install openjdk-11-jdk
+   # CentOS/RHEL: sudo yum install java-11-openjdk-devel
+   # macOS: brew install openjdk@11
+   # Windows: winget install Microsoft.OpenJDK.11
+   ```
+
+3. **Git Not Available**
+   ```bash
+   # Check Git installation
+   git --version
+   
+   # Install Git (platform-specific)
+   # Ubuntu/Debian: sudo apt install git
+   # CentOS/RHEL: sudo yum install git
+   # macOS: brew install git
+   # Windows: winget install Git.Git
+   ```
+
+4. **Installation Fails**
+   ```bash
+   # Clean install
+   synthea-cli install --clean --verbose
+   
+   # Manual installation to custom path
+   synthea-cli install --path ~/my-synthea --verbose
+   
+   # Check for detailed error information
+   synthea-cli doctor --verbose
+   ```
+
+5. **Permission Errors During Installation**
+   ```bash
+   # Ensure write access to installation directory
+   ls -la ~/.synthea-cli/
+   
+   # If permission issues, fix directory permissions
+   sudo chown -R $USER:$USER ~/.synthea-cli/
+   ```
+
+### Runtime Issues
+
+1. **Synthea Not Found**
+   ```bash
+   # Check installation status
+   synthea-cli doctor
+   
+   # Manually set Synthea path
    synthea-cli config set-path /path/to/synthea
    synthea-cli config validate
+   
+   # Or trigger auto-installation
+   synthea-cli install
    ```
 
-2. **Java not available**
-   - Ensure Java 8+ is installed and in PATH
-   - Check: `java -version`
-
-3. **Permission errors**
+2. **Build Failures**
    ```bash
-   sudo npm install -g synthea-cli
-   # Or use npx for local execution
+   # Rebuild Synthea
+   synthea-cli install --clean
+   
+   # Update to latest version
+   synthea-cli update --verbose
    ```
 
-4. **Module not found errors**
+3. **Module Not Found Errors**
    ```bash
    npm install
    # Or reinstall globally
@@ -309,11 +479,26 @@ This CLI tool was originally developed as part of the [FHIRspeak](https://github
 
 ### Debug Mode
 
-Enable verbose logging for troubleshooting:
+Enable verbose logging and diagnostics:
 
 ```bash
+# Generate with full debugging
 synthea-cli generate 1 --verbose --dry-run
+
+# System health check with details
+synthea-cli doctor --verbose
+
+# Installation with full progress details
+synthea-cli install --verbose
 ```
+
+### Getting Help
+
+If you encounter issues not covered here:
+
+1. **Check System Status**: Run `synthea-cli doctor --verbose`
+2. **Check GitHub Issues**: [Report issues](https://github.com/gyasis/synthea-cli/issues)
+3. **Provide Debug Info**: Include output from `synthea-cli doctor --verbose`
 
 ## Contributing
 
