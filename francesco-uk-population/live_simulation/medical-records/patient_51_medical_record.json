@@ -1,0 +1,87 @@
+{
+  "personalInfo": {
+    "id": 51,
+    "firstName": "Paul",
+    "lastName": "Johnson",
+    "age": 59,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000051",
+    "address": {
+      "street": "134 High Street",
+      "city": "London",
+      "postcode": "W1 6CB",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      },
+      "occupation": "Retired",
+      "lifestyle": {
+        "exercise": "Sedentary",
+        "diet": "Poor",
+        "sleepHours": 8,
+        "stressLevel": "High",
+        "socialSupport": "Average"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:57.429Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:57.429Z",
+    "lastUpdated": "2026-03-11T23:08:57.429Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

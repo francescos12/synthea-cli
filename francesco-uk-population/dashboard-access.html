@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Quick Access</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        .url {
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 1rem 0;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+        }
+        .instructions {
+            margin-top: 2rem;
+            opacity: 0.9;
+        }
+        a {
+            color: #4ecdc4;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌐 Francesco's Live Dashboard</h1>
+        <div class="url">
+            <a href="http://localhost:3000" target="_blank">
+                http://localhost:3000
+            </a>
+        </div>
+        <div class="instructions">
+            <p>📊 Real-time UK population simulation dashboard</p>
+            <p>🔄 Live updates every 5 seconds</p>
+            <p>📈 Interactive charts and medical analytics</p>
+            <p style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.7;">
+                Start simulation with: <code>./start-dashboard.sh</code>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

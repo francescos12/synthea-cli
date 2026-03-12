@@ -1,0 +1,27 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Mark Taylor
+NHS Number: NHS-0000000024
+Data di nascita: Invalid Date
+Età: 95 anni
+Sesso: Femmina
+Indirizzo: 100 Main Road, London, SW8 7CA
+
+CONDIZIONI CRONICHE ATTIVE:
+Nessuna
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+Nessuno
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

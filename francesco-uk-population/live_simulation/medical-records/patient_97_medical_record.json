@@ -1,0 +1,98 @@
+{
+  "personalInfo": {
+    "id": 97,
+    "firstName": "Michael",
+    "lastName": "Taylor",
+    "age": 23,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000097",
+    "address": {
+      "street": "822 Victoria Street",
+      "city": "London",
+      "postcode": "N7 0LU",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "obesity"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "occupation": "Public Servant",
+      "lifestyle": {
+        "exercise": "Active",
+        "diet": "Average",
+        "sleepHours": 9,
+        "stressLevel": "Moderate",
+        "socialSupport": "Excellent"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.812Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-05-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:09:38.844Z",
+      "cycle": 2,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.3117803031405007,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.812Z",
+    "lastUpdated": "2026-03-11T23:09:38.844Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

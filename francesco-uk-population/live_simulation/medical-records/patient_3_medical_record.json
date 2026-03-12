@@ -1,0 +1,110 @@
+{
+  "personalInfo": {
+    "id": 3,
+    "firstName": "William",
+    "lastName": "Brown",
+    "age": 72,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000003",
+    "address": {
+      "street": "231 Main Road",
+      "city": "London",
+      "postcode": "SW20 2RG",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [
+      "penicillin"
+    ],
+    "chronicConditions": [
+      "hypertension"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Flu (Annual)",
+        "date": "yearly",
+        "status": "current"
+      },
+      {
+        "vaccine": "Pneumonia",
+        "date": "65 years",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "occupation": "Retired",
+      "lifestyle": {
+        "exercise": "Moderate",
+        "diet": "Excellent",
+        "sleepHours": 7,
+        "stressLevel": "High",
+        "socialSupport": "Poor"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.756Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-05-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:09:38.838Z",
+      "cycle": 2,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.49956994460045845,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.756Z",
+    "lastUpdated": "2026-03-11T23:09:38.838Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

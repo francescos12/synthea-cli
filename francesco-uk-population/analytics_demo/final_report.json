@@ -1,0 +1,35 @@
+{
+  "simulation": {
+    "totalCycles": 15,
+    "simulatedMonths": 15,
+    "simulatedYears": 1.25,
+    "realTimeElapsed": 0.0016333333333333334,
+    "startDate": "2026-03-11T21:45:50.597Z",
+    "endDate": "2026-03-11T21:45:50.695Z"
+  },
+  "population": {
+    "initial": 100,
+    "final": 102,
+    "living": 101,
+    "deceased": 1,
+    "averageAge": 41.01980198019802
+  },
+  "diseases": {
+    "prevalence": {
+      "dementia": 1,
+      "hypertension": 15,
+      "arthritis": 10,
+      "type2_diabetes": 5,
+      "depression": 7,
+      "cancer": 1,
+      "obesity": 10,
+      "copd": 1,
+      "heart_disease": 3,
+      "anxiety": 2,
+      "eczema": 3,
+      "asthma": 1,
+      "ibs": 1
+    },
+    "totalConditions": 60
+  }
+}

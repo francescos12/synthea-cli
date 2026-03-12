@@ -1,0 +1,105 @@
+{
+  "personalInfo": {
+    "id": 67,
+    "firstName": "Andrew",
+    "lastName": "Smith",
+    "age": 27,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000067",
+    "address": {
+      "street": "994 Church Lane",
+      "city": "London",
+      "postcode": "E18 1UW",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [
+      "penicillin"
+    ],
+    "chronicConditions": [
+      "depression"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "maternal_grandmother": [
+        "hypertension",
+        "hypertension"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      },
+      "occupation": "Technician",
+      "lifestyle": {
+        "exercise": "Sedentary",
+        "diet": "Average",
+        "sleepHours": 8,
+        "stressLevel": "High",
+        "socialSupport": "Poor"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.799Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-11-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:15:39.192Z",
+      "cycle": 8,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.5869550987121894,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.799Z",
+    "lastUpdated": "2026-03-11T23:15:39.192Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

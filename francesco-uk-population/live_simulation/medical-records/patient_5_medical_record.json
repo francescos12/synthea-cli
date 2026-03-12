@@ -1,0 +1,108 @@
+{
+  "personalInfo": {
+    "id": 5,
+    "firstName": "Amit",
+    "lastName": "Patel",
+    "age": 68,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000005",
+    "address": {
+      "street": "624 High Street",
+      "city": "London",
+      "postcode": "SW19 5LP",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "arthritis"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Flu (Annual)",
+        "date": "yearly",
+        "status": "current"
+      },
+      {
+        "vaccine": "Pneumonia",
+        "date": "65 years",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Retired",
+      "lifestyle": {
+        "exercise": "Sedentary",
+        "diet": "Good",
+        "sleepHours": 9,
+        "stressLevel": "Low",
+        "socialSupport": "Poor"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.759Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-06-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:10:38.872Z",
+      "cycle": 3,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.3294179905523847,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.759Z",
+    "lastUpdated": "2026-03-11T23:10:38.872Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

@@ -1,0 +1,30 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: John Smith
+NHS Number: NHS-0000000034
+Data di nascita: Invalid Date
+Età: 20 anni
+Sesso: Maschio
+Indirizzo: 71 Victoria Street, London, SE7 0RL
+
+CONDIZIONI CRONICHE ATTIVE:
+• depression
+• obesity
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• obesity
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/04/2026 - Evento medico: disease_onset
+11/02/2027 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

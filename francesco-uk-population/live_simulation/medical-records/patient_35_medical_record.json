@@ -1,0 +1,102 @@
+{
+  "personalInfo": {
+    "id": 35,
+    "firstName": "James",
+    "lastName": "Taylor",
+    "age": 61,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000035",
+    "address": {
+      "street": "782 Main Road",
+      "city": "London",
+      "postcode": "W5 4ZF",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [
+      "dust_mites",
+      "shellfish",
+      "nuts"
+    ],
+    "chronicConditions": [
+      "arthritis"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "occupation": "Construction Worker",
+      "lifestyle": {
+        "exercise": "Moderate",
+        "diet": "Excellent",
+        "sleepHours": 7,
+        "stressLevel": "High",
+        "socialSupport": "Good"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.777Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2027-12-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:28:39.624Z",
+      "cycle": 21,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.3082438525508823,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.777Z",
+    "lastUpdated": "2026-03-11T23:28:39.624Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

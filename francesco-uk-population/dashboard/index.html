@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francesco's UK Population Live Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.min.js"></script>
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            color: white;
+        }
+
+        .header {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 1rem 2rem;
+            text-align: center;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            margin-bottom: 1rem;
+        }
+
+        .status-bar {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .status-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .status-item.live {
+            background: rgba(76, 175, 80, 0.3);
+            border-color: #4CAF50;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            padding: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 1.5rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card-full {
+            grid-column: 1 / -1;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #4ecdc4;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 0.5rem;
+        }
+
+        .chart-container {
+            position: relative;
+            height: 300px;
+            margin: 1rem 0;
+        }
+
+        .events-list {
+            max-height: 300px;
+            overflow-y: auto;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 1rem;
+            background: rgba(0, 0, 0, 0.1);
+        }
+
+        .event-item {
+            padding: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-radius: 5px;
+            border-left: 3px solid #4ecdc4;
+            background: rgba(255, 255, 255, 0.05);
+            font-size: 0.9rem;
+        }
+
+        .event-disease {
+            border-left-color: #ff6b6b;
+        }
+
+        .event-death {
+            border-left-color: #666;
+        }
+
+        .event-birth {
+            border-left-color: #4CAF50;
+        }
+
+        .disease-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 0.5rem;
+        }
+
+        .disease-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 5px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .disease-name {
+            font-weight: 500;
+        }
+
+        .disease-count {
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+
+        .controls {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+        button {
+            padding: 0.5rem 1rem;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        button.active {
+            background: #4CAF50;
+            border-color: #4CAF50;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 2rem;
+            opacity: 0.7;
+        }
+
+        .no-data {
+            text-align: center;
+            padding: 2rem;
+            opacity: 0.7;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+                padding: 1rem;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .emoji {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🇬🇧 Francesco's UK Population Live Dashboard</h1>
+        <p class="subtitle">Real-time population simulation monitoring with disease progression</p>
+        <div class="status-bar">
+            <div class="status-item" id="connectionStatus">
+                🔌 Connecting...
+            </div>
+            <div class="status-item" id="simulationStatus">
+                ⏸️ Waiting for simulation
+            </div>
+            <div class="status-item" id="lastUpdate">
+                🕐 Never
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button id="refreshBtn" onclick="requestData()">🔄 Refresh</button>
+        <button id="pauseBtn" onclick="toggleUpdates()">⏸️ Pause</button>
+    </div>
+
+    <div class="dashboard">
+        <!-- Population Overview -->
+        <div class="card">
+            <h2><span class="emoji">👥</span> Population Overview</h2>
+            <div class="stats-grid" id="populationStats">
+                <div class="loading">Loading population data...</div>
+            </div>
+        </div>
+
+        <!-- Disease Summary -->
+        <div class="card">
+            <h2><span class="emoji">🏥</span> Disease Summary</h2>
+            <div class="disease-list" id="diseaseList">
+                <div class="loading">Loading disease data...</div>
+            </div>
+        </div>
+
+        <!-- Population Trend Chart -->
+        <div class="card card-full">
+            <h2><span class="emoji">📈</span> Population Trends Over Time</h2>
+            <div class="chart-container">
+                <canvas id="populationChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Disease Distribution Chart -->
+        <div class="card">
+            <h2><span class="emoji">🩺</span> Disease Categories</h2>
+            <div class="chart-container">
+                <canvas id="diseaseChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Recent Events -->
+        <div class="card">
+            <h2><span class="emoji">📋</span> Recent Medical Events</h2>
+            <div class="events-list" id="eventsList">
+                <div class="loading">Loading recent events...</div>
+            </div>
+        </div>
+
+        <!-- Medical Records Section -->
+        <div class="card card-full">
+            <h2><span class="emoji">🗂️</span> Medical Records System</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                <button onclick="showMedicalRecordsIndex()" style="background: #2196F3;">📊 View Records Index</button>
+                <button onclick="showPatientSearch()" style="background: #4CAF50;">🔍 Search Patients</button>
+                <button onclick="showMedicalStats()" style="background: #FF9800;">📈 Medical Statistics</button>
+            </div>
+            
+            <div id="medicalRecordsContent">
+                <div class="loading">Click a button above to browse medical records</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Medical Records Modal -->
+    <div id="medicalModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 1000;">
+        <div style="background: #1a1a2e; margin: 2% auto; padding: 2rem; width: 90%; max-width: 800px; border-radius: 15px; max-height: 90vh; overflow-y: auto;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                <h2 id="modalTitle">Medical Record Details</h2>
+                <button onclick="closeMedicalModal()" style="background: #f44336; padding: 0.5rem 1rem;">✖ Close</button>
+            </div>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script>
+        // Global variables
+        let socket;
+        let populationChart;
+        let diseaseChart;
+        let isConnected = false;
+        let isPaused = false;
+        let lastData = null;
+
+        // Initialize dashboard
+        function initDashboard() {
+            connectWebSocket();
+            createCharts();
+            requestData();
+        }
+
+        // WebSocket connection
+        function connectWebSocket() {
+            socket = io();
+            
+            socket.on('connect', () => {
+                isConnected = true;
+                updateConnectionStatus('🟢 Connected');
+                console.log('Connected to dashboard server');
+            });
+
+            socket.on('disconnect', () => {
+                isConnected = false;
+                updateConnectionStatus('🔴 Disconnected');
+                console.log('Disconnected from dashboard server');
+            });
+
+            socket.on('population-update', (data) => {
+                if (!isPaused) {
+                    updateDashboard(data);
+                }
+            });
+
+            socket.on('error', (error) => {
+                console.error('WebSocket error:', error);
+                updateConnectionStatus('⚠️ Error');
+            });
+        }
+
+        // Request fresh data
+        function requestData() {
+            if (socket && isConnected) {
+                socket.emit('request-data');
+            } else {
+                // Fallback to HTTP API
+                fetch('/api/current-data')
+                    .then(response => response.json())
+                    .then(data => updateDashboard(data))
+                    .catch(error => console.error('Error fetching data:', error));
+            }
+        }
+
+        // Update dashboard with new data
+        function updateDashboard(data) {
+            lastData = data;
+            
+            updateLastUpdate();
+            updateSimulationStatus(data.isLive);
+            
+            if (data.current) {
+                updatePopulationStats(data.current);
+                updateDiseaseData(data.current);
+                updateRecentEvents(data.current);
+                
+                if (data.history && data.history.length > 0) {
+                    updateCharts(data.history);
+                }
+            }
+        }
+
+        // Update connection status
+        function updateConnectionStatus(status) {
+            document.getElementById('connectionStatus').textContent = status;
+        }
+
+        // Update simulation status
+        function updateSimulationStatus(isLive) {
+            const statusEl = document.getElementById('simulationStatus');
+            if (isLive) {
+                statusEl.textContent = '🟢 Live Simulation';
+                statusEl.classList.add('live');
+            } else {
+                statusEl.textContent = '⏸️ Simulation Paused';
+                statusEl.classList.remove('live');
+            }
+        }
+
+        // Update last update time
+        function updateLastUpdate() {
+            const now = new Date();
+            const timeStr = now.toLocaleTimeString();
+            document.getElementById('lastUpdate').textContent = `🕐 ${timeStr}`;
+        }
+
+        // Update population statistics
+        async function updatePopulationStats(currentData) {
+            try {
+                const response = await fetch('/api/population-summary');
+                const summary = await response.json();
+                
+                const statsEl = document.getElementById('populationStats');
+                
+                if (summary.message) {
+                    statsEl.innerHTML = `<div class="no-data">${summary.message}</div>`;
+                    return;
+                }
+                
+                statsEl.innerHTML = `
+                    <div class="stat-item">
+                        <span class="stat-value">${summary.totalPopulation || 0}</span>
+                        <div class="stat-label">Total Population</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">${summary.livingPopulation || 0}</span>
+                        <div class="stat-label">Living</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">${summary.deceasedPopulation || 0}</span>
+                        <div class="stat-label">Deceased</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">${summary.averageAge || 0}</span>
+                        <div class="stat-label">Avg Age</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">${summary.genderDistribution?.male || 0}</span>
+                        <div class="stat-label">Male</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">${summary.genderDistribution?.female || 0}</span>
+                        <div class="stat-label">Female</div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">${summary.year || 0}</span>
+                        <div class="stat-label">Simulation Year</div>
+                    </div>
+                `;
+            } catch (error) {
+                console.error('Error updating population stats:', error);
+                document.getElementById('populationStats').innerHTML = '<div class="no-data">Error loading population data</div>';
+            }
+        }
+
+        // Update disease data
+        async function updateDiseaseData(currentData) {
+            try {
+                const response = await fetch('/api/disease-analytics');
+                const analytics = await response.json();
+                
+                const diseaseEl = document.getElementById('diseaseList');
+                
+                if (!analytics.diseasePrevalence || Object.keys(analytics.diseasePrevalence).length === 0) {
+                    diseaseEl.innerHTML = '<div class="no-data">No disease data available yet</div>';
+                    return;
+                }
+                
+                const diseases = Object.entries(analytics.diseasePrevalence)
+                    .sort(([,a], [,b]) => (b.cases || 0) - (a.cases || 0))
+                    .slice(0, 8);
+                
+                diseaseEl.innerHTML = diseases.map(([disease, data]) => `
+                    <div class="disease-item">
+                        <span class="disease-name">${disease.replace(/_/g, ' ')}</span>
+                        <span class="disease-count">${data.cases || 0}</span>
+                    </div>
+                `).join('');
+                
+            } catch (error) {
+                console.error('Error updating disease data:', error);
+                document.getElementById('diseaseList').innerHTML = '<div class="no-data">Error loading disease data</div>';
+            }
+        }
+
+        // Update recent events
+        function updateRecentEvents(currentData) {
+            const eventsEl = document.getElementById('eventsList');
+            
+            if (!currentData.recentEvents || currentData.recentEvents.length === 0) {
+                eventsEl.innerHTML = '<div class="no-data">No recent events</div>';
+                return;
+            }
+            
+            const events = currentData.recentEvents.slice(-10).reverse(); // Last 10 events
+            
+            eventsEl.innerHTML = events.map(event => {
+                let eventClass = 'event-item';
+                let eventText = '';
+                
+                switch (event.type) {
+                    case 'disease_onset':
+                        eventClass += ' event-disease';
+                        eventText = `🏥 ${event.patient} developed ${(event.disease || '').replace(/_/g, ' ')}`;
+                        break;
+                    case 'death':
+                        eventClass += ' event-death';
+                        eventText = `💀 ${event.patient} died`;
+                        break;
+                    case 'birth':
+                        eventClass += ' event-birth';
+                        eventText = `👶 ${event.patient} gave birth`;
+                        break;
+                    default:
+                        eventText = `📋 ${event.patient} - ${event.type}`;
+                }
+                
+                return `<div class="${eventClass}">${eventText}</div>`;
+            }).join('');
+        }
+
+        // Create charts
+        function createCharts() {
+            // Population trend chart
+            const populationCtx = document.getElementById('populationChart').getContext('2d');
+            populationChart = new Chart(populationCtx, {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: 'Living Population',
+                        data: [],
+                        borderColor: '#4ecdc4',
+                        backgroundColor: 'rgba(78, 205, 196, 0.1)',
+                        tension: 0.4,
+                        fill: true
+                    }, {
+                        label: 'Total Diseases',
+                        data: [],
+                        borderColor: '#ff6b6b',
+                        backgroundColor: 'rgba(255, 107, 107, 0.1)',
+                        tension: 0.4,
+                        fill: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            labels: { color: '#fff' }
+                        }
+                    },
+                    scales: {
+                        x: { ticks: { color: '#fff' }, grid: { color: 'rgba(255,255,255,0.1)' } },
+                        y: { ticks: { color: '#fff' }, grid: { color: 'rgba(255,255,255,0.1)' } }
+                    }
+                }
+            });
+
+            // Disease categories chart
+            const diseaseCtx = document.getElementById('diseaseChart').getContext('2d');
+            diseaseChart = new Chart(diseaseCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        data: [],
+                        backgroundColor: [
+                            '#ff6b6b', '#4ecdc4', '#45b7d1', '#96ceb4',
+                            '#ffeaa7', '#dda0dd', '#98d8c8', '#f7dc6f'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            labels: { color: '#fff' },
+                            position: 'bottom'
+                        }
+                    }
+                }
+            });
+        }
+
+        // Update charts with new data
+        function updateCharts(historyData) {
+            if (!historyData || historyData.length === 0) return;
+            
+            // Update population trend chart
+            const labels = historyData.map((_, index) => `T${index + 1}`);
+            const livingPopulation = historyData.map(item => {
+                if (item.latestSnapshot && item.latestSnapshot.population) {
+                    return item.latestSnapshot.population.filter(p => p.status === 'alive').length;
+                }
+                return 0;
+            });
+            
+            const totalDiseases = historyData.map(item => {
+                if (item.latestSnapshot && item.latestSnapshot.population) {
+                    return item.latestSnapshot.population.reduce((sum, p) => 
+                        sum + (p.conditions ? p.conditions.length : 0), 0);
+                }
+                return 0;
+            });
+            
+            populationChart.data.labels = labels;
+            populationChart.data.datasets[0].data = livingPopulation;
+            populationChart.data.datasets[1].data = totalDiseases;
+            populationChart.update();
+
+            // Update disease categories chart (using latest data)
+            const latest = historyData[historyData.length - 1];
+            if (latest && latest.medicalReport && latest.medicalReport.detailedAnalytics) {
+                const categories = latest.medicalReport.detailedAnalytics.diseaseAnalysis?.byCategory || {};
+                const categoryLabels = Object.keys(categories);
+                const categoryData = categoryLabels.map(cat => categories[cat].affected || 0);
+                
+                diseaseChart.data.labels = categoryLabels;
+                diseaseChart.data.datasets[0].data = categoryData;
+                diseaseChart.update();
+            }
+        }
+
+        // Control functions
+        function toggleUpdates() {
+            isPaused = !isPaused;
+            const btn = document.getElementById('pauseBtn');
+            if (isPaused) {
+                btn.textContent = '▶️ Resume';
+                btn.classList.add('active');
+            } else {
+                btn.textContent = '⏸️ Pause';
+                btn.classList.remove('active');
+                if (lastData) {
+                    updateDashboard(lastData);
+                }
+            }
+        }
+
+        // Initialize dashboard when page loads
+        document.addEventListener('DOMContentLoaded', initDashboard);
+
+        // Auto-refresh data every 10 seconds
+        setInterval(() => {
+            if (!isPaused && isConnected) {
+                requestData();
+            }
+        }, 10000);
+
+        // MEDICAL RECORDS FUNCTIONS
+
+        async function showMedicalRecordsIndex() {
+            try {
+                const response = await fetch('/api/medical-records/index');
+                const index = await response.json();
+                
+                const content = `
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-value">${index.totalRecords}</span>
+                            <span class="stat-label">Total Records</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">${Object.keys(index.statistics.conditions).length}</span>
+                            <span class="stat-label">Unique Conditions</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">${Object.keys(index.statistics.medications).length}</span>
+                            <span class="stat-label">Unique Medications</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">${new Date(index.lastGenerated).toLocaleDateString()}</span>
+                            <span class="stat-label">Last Updated</span>
+                        </div>
+                    </div>
+
+                    <h3>📊 Age Distribution</h3>
+                    <div class="disease-list">
+                        ${Object.entries(index.statistics.ageGroups).map(([age, count]) => 
+                            `<div class="disease-item">
+                                <span class="disease-name">${age} years</span>
+                                <span class="disease-count">${count} patients</span>
+                            </div>`
+                        ).join('')}
+                    </div>
+
+                    <h3>🏥 Top Conditions</h3>
+                    <div class="disease-list">
+                        ${Object.entries(index.statistics.conditions)
+                            .sort(([,a], [,b]) => b - a)
+                            .slice(0, 10)
+                            .map(([condition, count]) => 
+                                `<div class="disease-item">
+                                    <span class="disease-name">${condition.replace(/_/g, ' ')}</span>
+                                    <span class="disease-count">${count} patients</span>
+                                </div>`
+                            ).join('')}
+                    </div>
+
+                    <h3>📋 Patient List (First 20)</h3>
+                    <div style="max-height: 300px; overflow-y: auto;">
+                        ${index.patients.slice(0, 20).map(patient => 
+                            `<div class="event-item" onclick="viewPatientRecord('${patient.id}')" style="cursor: pointer;">
+                                <strong>${patient.name}</strong> (${patient.age}y, ${patient.gender === 'M' ? 'Male' : 'Female'})
+                                <br>NHS: ${patient.nhsNumber} | Conditions: ${patient.conditionsCount} | Medications: ${patient.medicationsCount}
+                            </div>`
+                        ).join('')}
+                    </div>
+                `;
+                
+                document.getElementById('medicalRecordsContent').innerHTML = content;
+            } catch (error) {
+                document.getElementById('medicalRecordsContent').innerHTML = 
+                    `<div class="no-data">Error loading medical records: ${error.message}</div>`;
+            }
+        }
+
+        async function showPatientSearch() {
+            const content = `
+                <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 1rem;">
+                    <input type="text" id="patientSearchInput" placeholder="Search by name, ID, or NHS number..." 
+                           style="padding: 0.5rem; border-radius: 5px; border: 1px solid #ccc; background: rgba(255,255,255,0.9); color: black;">
+                    <button onclick="searchPatients()" style="background: #4CAF50;">🔍 Search</button>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                    <button onclick="searchByCondition()" style="background: #FF9800;">🏥 Search by Condition</button>
+                    <button onclick="searchByAge()" style="background: #9C27B0;">👴 Search by Age</button>
+                    <button onclick="showAllPatients()" style="background: #607D8B;">👥 Show All</button>
+                </div>
+                
+                <div id="patientSearchResults">
+                    <div class="no-data">Enter search criteria above</div>
+                </div>
+            `;
+            
+            document.getElementById('medicalRecordsContent').innerHTML = content;
+        }
+
+        async function searchPatients() {
+            const query = document.getElementById('patientSearchInput').value.trim();
+            if (!query) return;
+            
+            try {
+                const response = await fetch(`/api/medical-records/search?query=${encodeURIComponent(query)}&type=name`);
+                const data = await response.json();
+                
+                displaySearchResults(data.results);
+            } catch (error) {
+                document.getElementById('patientSearchResults').innerHTML = 
+                    `<div class="no-data">Error searching patients: ${error.message}</div>`;
+            }
+        }
+
+        async function searchByCondition() {
+            const condition = prompt('Enter condition name (e.g. diabetes, hypertension):');
+            if (!condition) return;
+            
+            try {
+                const response = await fetch(`/api/medical-records/search?query=${encodeURIComponent(condition)}&type=condition`);
+                const data = await response.json();
+                
+                displaySearchResults(data.results, `Found ${data.total} patients with '${condition}':`);
+            } catch (error) {
+                document.getElementById('patientSearchResults').innerHTML = 
+                    `<div class="no-data">Error searching by condition: ${error.message}</div>`;
+            }
+        }
+
+        async function searchByAge() {
+            const ageRange = prompt('Enter age range (e.g. "18-65" or "65+"):');
+            if (!ageRange) return;
+            
+            try {
+                const response = await fetch(`/api/medical-records/search?query=${encodeURIComponent(ageRange)}&type=age`);
+                const data = await response.json();
+                
+                displaySearchResults(data.results, `Found ${data.total} patients aged ${ageRange}:`);
+            } catch (error) {
+                document.getElementById('patientSearchResults').innerHTML = 
+                    `<div class="no-data">Error searching by age: ${error.message}</div>`;
+            }
+        }
+
+        function displaySearchResults(results, title = null) {
+            if (results.length === 0) {
+                document.getElementById('patientSearchResults').innerHTML = 
+                    '<div class="no-data">No patients found</div>';
+                return;
+            }
+            
+            const content = `
+                ${title ? `<h3>${title}</h3>` : ''}
+                <div style="max-height: 400px; overflow-y: auto;">
+                    ${results.map(patient => 
+                        `<div class="event-item" onclick="viewPatientRecord('${patient.id}')" 
+                              style="cursor: pointer; margin-bottom: 0.5rem;">
+                            <strong>${patient.name}</strong> (${patient.age} years, ${patient.gender === 'M' ? 'Male' : 'Female'})
+                            <br>NHS: ${patient.nhsNumber || 'N/A'}
+                            <br>Conditions: ${patient.conditionsCount || (patient.conditions ? patient.conditions.length : 0)}
+                            ${patient.conditions ? `<br>Current: ${patient.conditions.join(', ')}` : ''}
+                            <br><small>Last updated: ${new Date(patient.lastUpdated).toLocaleString()}</small>
+                        </div>`
+                    ).join('')}
+                </div>
+            `;
+            
+            document.getElementById('patientSearchResults').innerHTML = content;
+        }
+
+        async function showMedicalStats() {
+            try {
+                const response = await fetch('/api/medical-records/statistics');
+                const stats = await response.json();
+                
+                const content = `
+                    <div class="stats-grid" style="grid-template-columns: repeat(4, 1fr);">
+                        <div class="stat-item">
+                            <span class="stat-value">${stats.totals.records}</span>
+                            <span class="stat-label">Total Records</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">${stats.totals.conditions}</span>
+                            <span class="stat-label">Total Diagnoses</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">${stats.averages.conditionsPerPatient}</span>
+                            <span class="stat-label">Avg Conditions/Patient</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">${stats.averages.medicationsPerPatient}</span>
+                            <span class="stat-label">Avg Medications/Patient</span>
+                        </div>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem;">
+                        <div>
+                            <h3>🏥 Most Common Conditions</h3>
+                            <div class="disease-list">
+                                ${Object.entries(stats.conditions)
+                                    .sort(([,a], [,b]) => b - a)
+                                    .slice(0, 12)
+                                    .map(([condition, count]) => 
+                                        `<div class="disease-item">
+                                            <span class="disease-name">${condition.replace(/_/g, ' ')}</span>
+                                            <span class="disease-count">${count}</span>
+                                        </div>`
+                                    ).join('')}
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3>💊 Most Prescribed Medications</h3>
+                            <div class="disease-list">
+                                ${Object.entries(stats.medications)
+                                    .sort(([,a], [,b]) => b - a)
+                                    .slice(0, 12)
+                                    .map(([medication, count]) => 
+                                        `<div class="disease-item">
+                                            <span class="disease-name">${medication}</span>
+                                            <span class="disease-count">${count}</span>
+                                        </div>`
+                                    ).join('')}
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                document.getElementById('medicalRecordsContent').innerHTML = content;
+            } catch (error) {
+                document.getElementById('medicalRecordsContent').innerHTML = 
+                    `<div class="no-data">Error loading medical statistics: ${error.message}</div>`;
+            }
+        }
+
+        async function viewPatientRecord(patientId) {
+            try {
+                const response = await fetch(`/api/medical-records/patient/${patientId}`);
+                const record = await response.json();
+                
+                const modalContent = `
+                    <div style="line-height: 1.6;">
+                        <h2>🏥 ${record.personalInfo.firstName} ${record.personalInfo.lastName}</h2>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+                            <div>
+                                <h3>👤 Personal Information</h3>
+                                <p><strong>NHS Number:</strong> ${record.personalInfo.nhsNumber}</p>
+                                <p><strong>Date of Birth:</strong> ${new Date(record.personalInfo.dateOfBirth).toLocaleDateString()}</p>
+                                <p><strong>Age:</strong> ${record.personalInfo.age} years</p>
+                                <p><strong>Gender:</strong> ${record.personalInfo.gender === 'M' ? 'Male' : 'Female'}</p>
+                                <p><strong>Address:</strong> ${record.personalInfo.address.street}<br>
+                                   ${record.personalInfo.address.city}, ${record.personalInfo.address.postcode}</p>
+                                ${record.personalInfo.status === 'deceased' ? 
+                                    `<p style="color: #ff6b6b;"><strong>⚰️ Deceased:</strong> ${new Date(record.personalInfo.dateOfDeath).toLocaleDateString()}<br>
+                                     <strong>Cause:</strong> ${record.personalInfo.causeOfDeath}</p>` : ''}
+                            </div>
+                            
+                            <div>
+                                <h3>📊 Medical Summary</h3>
+                                <p><strong>Chronic Conditions:</strong> ${record.medicalHistory.chronicConditions.length}</p>
+                                <p><strong>Active Medications:</strong> ${record.treatments.currentMedications.length}</p>
+                                <p><strong>Allergies:</strong> ${record.medicalHistory.allergies.join(', ') || 'None known'}</p>
+                                <p><strong>Occupation:</strong> ${record.medicalHistory.socialHistory.occupation}</p>
+                            </div>
+                        </div>
+
+                        <h3>🩺 Active Conditions</h3>
+                        <div style="margin-bottom: 1rem;">
+                            ${record.medicalHistory.chronicConditions.length > 0 ? 
+                                record.medicalHistory.chronicConditions.map(condition => 
+                                    `<span style="display: inline-block; background: rgba(255,107,107,0.3); 
+                                        padding: 0.3rem 0.8rem; margin: 0.2rem; border-radius: 15px;">
+                                        ${condition.replace(/_/g, ' ')}</span>`
+                                ).join('') : 
+                                '<em>No chronic conditions</em>'}
+                        </div>
+
+                        <h3>💊 Current Medications</h3>
+                        <div style="margin-bottom: 1rem;">
+                            ${record.treatments.currentMedications.length > 0 ? 
+                                record.treatments.currentMedications.map(med => 
+                                    `<div style="background: rgba(255,255,255,0.1); padding: 0.5rem; margin: 0.3rem 0; border-radius: 5px;">
+                                        <strong>${med.medication}</strong> ${med.dosage} - ${med.frequency}
+                                        <br><small>Started: ${new Date(med.startDate).toLocaleDateString()} | 
+                                        Prescribed by: ${med.prescribedBy}</small>
+                                    </div>`
+                                ).join('') : 
+                                '<em>No current medications</em>'}
+                        </div>
+
+                        <h3>📝 Recent Clinical Notes (Last 5)</h3>
+                        <div style="max-height: 200px; overflow-y: auto; margin-bottom: 1rem;">
+                            ${record.clinicalNotes.slice(-5).map(note => 
+                                `<div style="background: rgba(255,255,255,0.05); padding: 0.5rem; margin: 0.3rem 0; border-radius: 5px;">
+                                    <div><strong>${new Date(note.date).toLocaleDateString()}</strong> - ${note.type.toUpperCase()}</div>
+                                    <div>${note.note}</div>
+                                    <div><small>Provider: ${note.provider}</small></div>
+                                </div>`
+                            ).join('') || '<em>No clinical notes</em>'}
+                        </div>
+
+                        <h3>📅 Clinical Timeline (Last 10 Events)</h3>
+                        <div style="max-height: 300px; overflow-y: auto;">
+                            ${record.clinicalTimeline.slice(-10).map(event => 
+                                `<div class="event-item" style="margin-bottom: 0.5rem;">
+                                    <strong>${new Date(event.date).toLocaleDateString()}</strong> - ${event.description}
+                                    <br><small>${event.location || 'N/A'}</small>
+                                </div>`
+                            ).join('')}
+                        </div>
+                    </div>
+                `;
+                
+                document.getElementById('modalTitle').textContent = `Medical Record - ${record.personalInfo.firstName} ${record.personalInfo.lastName}`;
+                document.getElementById('modalContent').innerHTML = modalContent;
+                document.getElementById('medicalModal').style.display = 'block';
+                
+            } catch (error) {
+                alert(`Error loading patient record: ${error.message}`);
+            }
+        }
+
+        function closeMedicalModal() {
+            document.getElementById('medicalModal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

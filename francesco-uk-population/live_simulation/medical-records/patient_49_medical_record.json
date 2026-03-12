@@ -1,0 +1,165 @@
+{
+  "personalInfo": {
+    "id": 49,
+    "firstName": "James",
+    "lastName": "Wilson",
+    "age": 88,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000049",
+    "address": {
+      "street": "38 Church Lane",
+      "city": "London",
+      "postcode": "E9 1FV",
+      "country": "United Kingdom"
+    },
+    "status": "deceased",
+    "dateOfDeath": "2027-09-11T00:00:00.000Z",
+    "causeOfDeath": "copd"
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "hypertension",
+      "copd",
+      "arthritis",
+      "heart_disease"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Flu (Annual)",
+        "date": "yearly",
+        "status": "current"
+      },
+      {
+        "vaccine": "Pneumonia",
+        "date": "65 years",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "paternal_grandfather": [
+        "cancer"
+      ],
+      "father": [
+        "hypertension"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": true,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "occupation": "Retired",
+      "lifestyle": {
+        "exercise": "Active",
+        "diet": "Excellent",
+        "sleepHours": 6,
+        "stressLevel": "Moderate",
+        "socialSupport": "Good"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.783Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-05-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:09:38.840Z",
+      "cycle": 2,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.6004083426089916,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2026-07-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:11:38.900Z",
+      "cycle": 4,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.5234134142238411,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2026-10-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:14:39.162Z",
+      "cycle": 7,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.5802144090799388,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2027-05-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:21:39.467Z",
+      "cycle": 14,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.5158195616731635,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2027-09-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:25:39.602Z",
+      "cycle": 18,
+      "type": "death",
+      "description": "Decesso - causa: copd",
+      "severity": "unknown",
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [
+    {
+      "date": "2027-09-11T00:00:00.000Z",
+      "type": "death",
+      "note": "Paziente deceduto. Causa: copd.",
+      "provider": "Dr. Sistema Sanitario",
+      "final": true
+    }
+  ],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.783Z",
+    "lastUpdated": "2026-03-11T23:25:39.602Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

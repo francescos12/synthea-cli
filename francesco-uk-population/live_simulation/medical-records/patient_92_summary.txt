@@ -1,0 +1,27 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Richard Evans
+NHS Number: NHS-0000000092
+Data di nascita: Invalid Date
+Età: 19 anni
+Sesso: Femmina
+Indirizzo: 555 Church Lane, London, S20 8HA
+
+CONDIZIONI CRONICHE ATTIVE:
+Nessuna
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• alcohol excess
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

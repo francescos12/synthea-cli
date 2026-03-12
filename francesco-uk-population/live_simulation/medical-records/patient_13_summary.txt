@@ -1,0 +1,28 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Paul Williams
+NHS Number: NHS-0000000013
+Data di nascita: Invalid Date
+Età: 26 anni
+Sesso: Maschio
+Indirizzo: 244 Church Lane, London, SW4 6RC
+
+CONDIZIONI CRONICHE ATTIVE:
+Nessuna
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• obesity
+• alcohol excess
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

@@ -1,0 +1,29 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Richard Williams
+NHS Number: NHS-0000000015
+Data di nascita: Invalid Date
+Età: 22 anni
+Sesso: Femmina
+Indirizzo: 898 High Street, London, S18 2ZS
+
+CONDIZIONI CRONICHE ATTIVE:
+• hypertension
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• smoking
+• obesity
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/08/2027 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

@@ -1,0 +1,28 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Arjun Agarwal
+NHS Number: NHS-0000000022
+Data di nascita: Invalid Date
+Età: 51 anni
+Sesso: Femmina
+Indirizzo: 35 Queens Avenue, London, S10 4WH
+
+CONDIZIONI CRONICHE ATTIVE:
+• hypertension
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• sedentary
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/06/2026 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

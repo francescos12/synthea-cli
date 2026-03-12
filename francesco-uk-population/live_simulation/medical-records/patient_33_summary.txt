@@ -1,0 +1,30 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: David Thomas
+NHS Number: NHS-0000000033
+Data di nascita: Invalid Date
+Età: 22 anni
+Sesso: Maschio
+Indirizzo: 975 Queens Avenue, London, E1 5VG
+
+CONDIZIONI CRONICHE ATTIVE:
+• obesity
+• anxiety
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+Nessuno
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/05/2027 - Evento medico: disease_onset
+11/09/2027 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

@@ -1,0 +1,3632 @@
+{
+  "resourceType": "Bundle",
+  "type": "batch",
+  "entry": [ {
+    "fullUrl": "urn:uuid:74ab949d-17ac-3309-83a0-13b4405c66aa",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "74ab949d-17ac-3309-83a0-13b4405c66aa",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 11
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "74ab949d-17ac-3309-83a0-13b4405c66aa"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "Fitchburg Outpatient Clinic",
+      "telecom": [ {
+        "system": "phone",
+        "value": "978-342-9781 Or 978-342-9781"
+      } ],
+      "address": [ {
+        "line": [ "881 Main Street" ],
+        "city": "Fitchburg",
+        "state": "MA",
+        "postalCode": "01420",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|74ab949d-17ac-3309-83a0-13b4405c66aa"
+    }
+  }, {
+    "fullUrl": "urn:uuid:81c75a54-2b95-3fdf-9327-b74df8630869",
+    "resource": {
+      "resourceType": "Location",
+      "id": "81c75a54-2b95-3fdf-9327-b74df8630869",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "81c75a54-2b95-3fdf-9327-b74df8630869"
+      } ],
+      "status": "active",
+      "name": "Fitchburg Outpatient Clinic",
+      "telecom": [ {
+        "system": "phone",
+        "value": "978-342-9781 Or 978-342-9781"
+      } ],
+      "address": {
+        "line": [ "881 Main Street" ],
+        "city": "Fitchburg",
+        "state": "MA",
+        "postalCode": "01420",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.80521,
+        "latitude": 42.586487
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "74ab949d-17ac-3309-83a0-13b4405c66aa"
+        },
+        "display": "Fitchburg Outpatient Clinic"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|81c75a54-2b95-3fdf-9327-b74df8630869"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e93b27a8-6507-3595-84a5-f899ce23a72d",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "e93b27a8-6507-3595-84a5-f899ce23a72d",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 74
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 988
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 211
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 163
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "e93b27a8-6507-3595-84a5-f899ce23a72d"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "HOLY FAMILY MEDICAL SPECIALTY PRACTICE PLLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "9786872273"
+      } ],
+      "address": [ {
+        "line": [ "70 EAST STREET" ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "018456144",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|e93b27a8-6507-3595-84a5-f899ce23a72d"
+    }
+  }, {
+    "fullUrl": "urn:uuid:590c44b1-00f0-3d10-bf54-293b50a59dbb",
+    "resource": {
+      "resourceType": "Location",
+      "id": "590c44b1-00f0-3d10-bf54-293b50a59dbb",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "590c44b1-00f0-3d10-bf54-293b50a59dbb"
+      } ],
+      "status": "active",
+      "name": "HOLY FAMILY MEDICAL SPECIALTY PRACTICE PLLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "9786872273"
+      } ],
+      "address": {
+        "line": [ "70 EAST STREET" ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "018456144",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.1127065,
+        "latitude": 42.6839894
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "e93b27a8-6507-3595-84a5-f899ce23a72d"
+        },
+        "display": "HOLY FAMILY MEDICAL SPECIALTY PRACTICE PLLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|590c44b1-00f0-3d10-bf54-293b50a59dbb"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2b84e56e-08b4-3078-b3ea-4d159208e065",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "2b84e56e-08b4-3078-b3ea-4d159208e065",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 30
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 154
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 22
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 21
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "2b84e56e-08b4-3078-b3ea-4d159208e065"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "HORIZONS HEALTH & WELLNESS LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7815859522"
+      } ],
+      "address": [ {
+        "line": [ "1029 PLEASANT ST" ],
+        "city": "BRIDGEWATER",
+        "state": "MA",
+        "postalCode": "023242301",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|2b84e56e-08b4-3078-b3ea-4d159208e065"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c258d24f-da69-376a-a42f-f30f23688826",
+    "resource": {
+      "resourceType": "Location",
+      "id": "c258d24f-da69-376a-a42f-f30f23688826",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "c258d24f-da69-376a-a42f-f30f23688826"
+      } ],
+      "status": "active",
+      "name": "HORIZONS HEALTH & WELLNESS LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7815859522"
+      } ],
+      "address": {
+        "line": [ "1029 PLEASANT ST" ],
+        "city": "BRIDGEWATER",
+        "state": "MA",
+        "postalCode": "023242301",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.00937893001648,
+        "latitude": 41.9718173
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "2b84e56e-08b4-3078-b3ea-4d159208e065"
+        },
+        "display": "HORIZONS HEALTH & WELLNESS LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|c258d24f-da69-376a-a42f-f30f23688826"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a14e698d-a9ba-3eae-9c8b-682ec726433d",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "a14e698d-a9ba-3eae-9c8b-682ec726433d",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 1
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "a14e698d-a9ba-3eae-9c8b-682ec726433d"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "LYNN URGENT CARE LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6178939901"
+      } ],
+      "address": [ {
+        "line": [ "776 WESTERN AVE" ],
+        "city": "LYNN",
+        "state": "MA",
+        "postalCode": "019052408",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|a14e698d-a9ba-3eae-9c8b-682ec726433d"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ff8b4bf7-6d5b-3c61-ae06-d4dce23241ae",
+    "resource": {
+      "resourceType": "Location",
+      "id": "ff8b4bf7-6d5b-3c61-ae06-d4dce23241ae",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "ff8b4bf7-6d5b-3c61-ae06-d4dce23241ae"
+      } ],
+      "status": "active",
+      "name": "LYNN URGENT CARE LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6178939901"
+      } ],
+      "address": {
+        "line": [ "776 WESTERN AVE" ],
+        "city": "LYNN",
+        "state": "MA",
+        "postalCode": "019052408",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.9494939,
+        "latitude": 42.466763
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "a14e698d-a9ba-3eae-9c8b-682ec726433d"
+        },
+        "display": "LYNN URGENT CARE LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|ff8b4bf7-6d5b-3c61-ae06-d4dce23241ae"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 150
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "MELROSEWAKEFIELD HEALTHCARE, INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7819793050"
+      } ],
+      "address": [ {
+        "line": [ "170 GOVERNORS AVE" ],
+        "city": "MELROSE",
+        "state": "MA",
+        "postalCode": "021763225",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|b6eeaaf7-1683-3bcb-b6ee-81ce304636ef"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a76790f3-20a5-3e94-bcb6-754d6624a38b",
+    "resource": {
+      "resourceType": "Location",
+      "id": "a76790f3-20a5-3e94-bcb6-754d6624a38b",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "a76790f3-20a5-3e94-bcb6-754d6624a38b"
+      } ],
+      "status": "active",
+      "name": "MELROSEWAKEFIELD HEALTHCARE, INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7819793050"
+      } ],
+      "address": {
+        "line": [ "170 GOVERNORS AVE" ],
+        "city": "MELROSE",
+        "state": "MA",
+        "postalCode": "021763225",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.064182,
+        "latitude": 42.4564323
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef"
+        },
+        "display": "MELROSEWAKEFIELD HEALTHCARE, INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|a76790f3-20a5-3e94-bcb6-754d6624a38b"
+    }
+  }, {
+    "fullUrl": "urn:uuid:7b95b4ab-5bb6-3abc-b0e5-02689f84228d",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "7b95b4ab-5bb6-3abc-b0e5-02689f84228d",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 32
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 222
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 31
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 6
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "7b95b4ab-5bb6-3abc-b0e5-02689f84228d"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "READING INTERNAL MEDICINE ASSOCIATES INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7819440040"
+      } ],
+      "address": [ {
+        "line": [ "20 POND MEADOW DR" ],
+        "city": "READING",
+        "state": "MA",
+        "postalCode": "018673261",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|7b95b4ab-5bb6-3abc-b0e5-02689f84228d"
+    }
+  }, {
+    "fullUrl": "urn:uuid:974e1a12-5930-3bae-8ef9-60dc1f0eebc5",
+    "resource": {
+      "resourceType": "Location",
+      "id": "974e1a12-5930-3bae-8ef9-60dc1f0eebc5",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "974e1a12-5930-3bae-8ef9-60dc1f0eebc5"
+      } ],
+      "status": "active",
+      "name": "READING INTERNAL MEDICINE ASSOCIATES INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7819440040"
+      } ],
+      "address": {
+        "line": [ "20 POND MEADOW DR" ],
+        "city": "READING",
+        "state": "MA",
+        "postalCode": "018673261",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.09917578750729,
+        "latitude": 42.516645499999996
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "7b95b4ab-5bb6-3abc-b0e5-02689f84228d"
+        },
+        "display": "READING INTERNAL MEDICINE ASSOCIATES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|974e1a12-5930-3bae-8ef9-60dc1f0eebc5"
+    }
+  }, {
+    "fullUrl": "urn:uuid:aaa7ebaf-b1a0-38c1-ba89-a16712cf431c",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "aaa7ebaf-b1a0-38c1-ba89-a16712cf431c",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 1
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 43
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "aaa7ebaf-b1a0-38c1-ba89-a16712cf431c"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "BRIDGEWATER NURSING HOME",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5086974616"
+      } ],
+      "address": [ {
+        "line": [ "16 PLEASANT STREET" ],
+        "city": "BRIDGEWATER",
+        "state": "MA",
+        "postalCode": "023242420",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|aaa7ebaf-b1a0-38c1-ba89-a16712cf431c"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6b83ae14-0a1f-34c6-b28b-2e03c7b99f62",
+    "resource": {
+      "resourceType": "Location",
+      "id": "6b83ae14-0a1f-34c6-b28b-2e03c7b99f62",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "6b83ae14-0a1f-34c6-b28b-2e03c7b99f62"
+      } ],
+      "status": "active",
+      "name": "BRIDGEWATER NURSING HOME",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5086974616"
+      } ],
+      "address": {
+        "line": [ "16 PLEASANT STREET" ],
+        "city": "BRIDGEWATER",
+        "state": "MA",
+        "postalCode": "023242420",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.97978204646246,
+        "latitude": 41.98625885
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "aaa7ebaf-b1a0-38c1-ba89-a16712cf431c"
+        },
+        "display": "BRIDGEWATER NURSING HOME"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|6b83ae14-0a1f-34c6-b28b-2e03c7b99f62"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0e308e66-ba25-3b1d-86ef-937d6f5821a8",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "0e308e66-ba25-3b1d-86ef-937d6f5821a8",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 23
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "0e308e66-ba25-3b1d-86ef-937d6f5821a8"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "ALL CARE VISITING NURSE ASSOCIATION OF GREATER LYNN, INC.",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7815982454"
+      } ],
+      "address": [ {
+        "line": [ "16 CITY HALL SQ" ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "018451656",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|0e308e66-ba25-3b1d-86ef-937d6f5821a8"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8d8ef49f-5a1c-3cfa-8544-2f3474a054a0",
+    "resource": {
+      "resourceType": "Location",
+      "id": "8d8ef49f-5a1c-3cfa-8544-2f3474a054a0",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "8d8ef49f-5a1c-3cfa-8544-2f3474a054a0"
+      } ],
+      "status": "active",
+      "name": "ALL CARE VISITING NURSE ASSOCIATION OF GREATER LYNN, INC.",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7815982454"
+      } ],
+      "address": {
+        "line": [ "16 CITY HALL SQ" ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "018451656",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.1127065,
+        "latitude": 42.6839894
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "0e308e66-ba25-3b1d-86ef-937d6f5821a8"
+        },
+        "display": "ALL CARE VISITING NURSE ASSOCIATION OF GREATER LYNN, INC."
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|8d8ef49f-5a1c-3cfa-8544-2f3474a054a0"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fbd4ccdf-2fdb-3652-9bbe-1ccff886bd34",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "fbd4ccdf-2fdb-3652-9bbe-1ccff886bd34",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 3
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "fbd4ccdf-2fdb-3652-9bbe-1ccff886bd34"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "CROWN HOME HEALTHCARE MA, INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7812153815"
+      } ],
+      "address": [ {
+        "line": [ "320 CENTRAL STREET, UNIT A2" ],
+        "city": "SAUGUS",
+        "state": "MA",
+        "postalCode": "019062372",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|fbd4ccdf-2fdb-3652-9bbe-1ccff886bd34"
+    }
+  }, {
+    "fullUrl": "urn:uuid:33e0e6fb-1cc8-34b6-a9ad-a2f6d0064076",
+    "resource": {
+      "resourceType": "Location",
+      "id": "33e0e6fb-1cc8-34b6-a9ad-a2f6d0064076",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "33e0e6fb-1cc8-34b6-a9ad-a2f6d0064076"
+      } ],
+      "status": "active",
+      "name": "CROWN HOME HEALTHCARE MA, INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7812153815"
+      } ],
+      "address": {
+        "line": [ "320 CENTRAL STREET, UNIT A2" ],
+        "city": "SAUGUS",
+        "state": "MA",
+        "postalCode": "019062372",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.0093761,
+        "latitude": 42.4632069
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "fbd4ccdf-2fdb-3652-9bbe-1ccff886bd34"
+        },
+        "display": "CROWN HOME HEALTHCARE MA, INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|33e0e6fb-1cc8-34b6-a9ad-a2f6d0064076"
+    }
+  }, {
+    "fullUrl": "urn:uuid:901c2d40-1ca3-3879-9a20-c663b8adc0a9",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "901c2d40-1ca3-3879-9a20-c663b8adc0a9",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 19
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 415
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "901c2d40-1ca3-3879-9a20-c663b8adc0a9"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "TUFTS MEDICAL CENTER",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6176365000"
+      } ],
+      "address": [ {
+        "line": [ "800 WASHINGTON STREET" ],
+        "city": "STONEHAM",
+        "state": "MA",
+        "postalCode": "021802445",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|901c2d40-1ca3-3879-9a20-c663b8adc0a9"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ba567bd8-9344-3431-b3db-64be9efd6e3f",
+    "resource": {
+      "resourceType": "Location",
+      "id": "ba567bd8-9344-3431-b3db-64be9efd6e3f",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "ba567bd8-9344-3431-b3db-64be9efd6e3f"
+      } ],
+      "status": "active",
+      "name": "TUFTS MEDICAL CENTER",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6176365000"
+      } ],
+      "address": {
+        "line": [ "800 WASHINGTON STREET" ],
+        "city": "STONEHAM",
+        "state": "MA",
+        "postalCode": "021802445",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.0928919,
+        "latitude": 42.4863168
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "901c2d40-1ca3-3879-9a20-c663b8adc0a9"
+        },
+        "display": "TUFTS MEDICAL CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|ba567bd8-9344-3431-b3db-64be9efd6e3f"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6170552c-4d27-3e64-8068-64a380f1837d",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "6170552c-4d27-3e64-8068-64a380f1837d",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 131
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "6170552c-4d27-3e64-8068-64a380f1837d"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "WP ACQUISITION SUB LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6158616000"
+      } ],
+      "address": [ {
+        "line": [ "76 SUMMER ST" ],
+        "city": "HAVERHILL",
+        "state": "MA",
+        "postalCode": "018305814",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|6170552c-4d27-3e64-8068-64a380f1837d"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2b33c37f-a97d-37be-bf95-0862b1be4a97",
+    "resource": {
+      "resourceType": "Location",
+      "id": "2b33c37f-a97d-37be-bf95-0862b1be4a97",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "2b33c37f-a97d-37be-bf95-0862b1be4a97"
+      } ],
+      "status": "active",
+      "name": "WP ACQUISITION SUB LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6158616000"
+      } ],
+      "address": {
+        "line": [ "76 SUMMER ST" ],
+        "city": "HAVERHILL",
+        "state": "MA",
+        "postalCode": "018305814",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.07306505177553,
+        "latitude": 42.7786873
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "6170552c-4d27-3e64-8068-64a380f1837d"
+        },
+        "display": "WP ACQUISITION SUB LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|2b33c37f-a97d-37be-bf95-0862b1be4a97"
+    }
+  }, {
+    "fullUrl": "urn:uuid:22249c0a-8ce9-3726-a3bb-b037c773ce5c",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "22249c0a-8ce9-3726-a3bb-b037c773ce5c",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 12
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 121
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "22249c0a-8ce9-3726-a3bb-b037c773ce5c"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "BOSTONIAN NURSING CARE & REHABILITATION CTR, THE",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6172652350"
+      } ],
+      "address": [ {
+        "line": [ "337 NEPONSET AVENUE" ],
+        "city": "DORCHESTER",
+        "state": "MA",
+        "postalCode": "021223103",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|22249c0a-8ce9-3726-a3bb-b037c773ce5c"
+    }
+  }, {
+    "fullUrl": "urn:uuid:df220277-8e07-3f44-94a0-66d5c15df4f5",
+    "resource": {
+      "resourceType": "Location",
+      "id": "df220277-8e07-3f44-94a0-66d5c15df4f5",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "df220277-8e07-3f44-94a0-66d5c15df4f5"
+      } ],
+      "status": "active",
+      "name": "BOSTONIAN NURSING CARE & REHABILITATION CTR, THE",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6172652350"
+      } ],
+      "address": {
+        "line": [ "337 NEPONSET AVENUE" ],
+        "city": "DORCHESTER",
+        "state": "MA",
+        "postalCode": "021223103",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.0470691675753,
+        "latitude": 42.2875144
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "22249c0a-8ce9-3726-a3bb-b037c773ce5c"
+        },
+        "display": "BOSTONIAN NURSING CARE & REHABILITATION CTR, THE"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|df220277-8e07-3f44-94a0-66d5c15df4f5"
+    }
+  }, {
+    "fullUrl": "urn:uuid:38508743-50d1-3429-8fe2-37e42ddaf20e",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "38508743-50d1-3429-8fe2-37e42ddaf20e",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 57
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 92
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "38508743-50d1-3429-8fe2-37e42ddaf20e"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "telecom": [ {
+        "system": "phone",
+        "value": "4137730211"
+      } ],
+      "address": [ {
+        "line": [ "164 HIGH ST" ],
+        "city": "GREENFIELD",
+        "state": "MA",
+        "postalCode": "013012778",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|38508743-50d1-3429-8fe2-37e42ddaf20e"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9c91b187-42e7-374f-9027-6d15228f2f93",
+    "resource": {
+      "resourceType": "Location",
+      "id": "9c91b187-42e7-374f-9027-6d15228f2f93",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "9c91b187-42e7-374f-9027-6d15228f2f93"
+      } ],
+      "status": "active",
+      "name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "telecom": [ {
+        "system": "phone",
+        "value": "4137730211"
+      } ],
+      "address": {
+        "line": [ "164 HIGH ST" ],
+        "city": "GREENFIELD",
+        "state": "MA",
+        "postalCode": "013012778",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -72.59288632376354,
+        "latitude": 42.595268700000005
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "38508743-50d1-3429-8fe2-37e42ddaf20e"
+        },
+        "display": "BAYSTATE FRANKLIN MEDICAL CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|9c91b187-42e7-374f-9027-6d15228f2f93"
+    }
+  }, {
+    "fullUrl": "urn:uuid:200746fc-5d0f-3ec7-a2a9-3d9a219ee139",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "200746fc-5d0f-3ec7-a2a9-3d9a219ee139",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 2
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "200746fc-5d0f-3ec7-a2a9-3d9a219ee139"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "COMPASSIONATE CARE HOSPICE",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7819355550"
+      } ],
+      "address": [ {
+        "line": [ "800 CUMMINGS PARK, SUITE 3100" ],
+        "city": "WOBURN",
+        "state": "MA",
+        "postalCode": "018016355",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|200746fc-5d0f-3ec7-a2a9-3d9a219ee139"
+    }
+  }, {
+    "fullUrl": "urn:uuid:27985f5d-b367-3feb-ab8c-d3e9b878cd57",
+    "resource": {
+      "resourceType": "Location",
+      "id": "27985f5d-b367-3feb-ab8c-d3e9b878cd57",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "27985f5d-b367-3feb-ab8c-d3e9b878cd57"
+      } ],
+      "status": "active",
+      "name": "COMPASSIONATE CARE HOSPICE",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7819355550"
+      } ],
+      "address": {
+        "line": [ "800 CUMMINGS PARK, SUITE 3100" ],
+        "city": "WOBURN",
+        "state": "MA",
+        "postalCode": "018016355",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.1237712,
+        "latitude": 42.4977745
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "200746fc-5d0f-3ec7-a2a9-3d9a219ee139"
+        },
+        "display": "COMPASSIONATE CARE HOSPICE"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|27985f5d-b367-3feb-ab8c-d3e9b878cd57"
+    }
+  }, {
+    "fullUrl": "urn:uuid:dd3307db-114c-3f11-be44-a9eef6bb3fc5",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "dd3307db-114c-3f11-be44-a9eef6bb3fc5",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 32
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 192
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 41
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 30
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "dd3307db-114c-3f11-be44-a9eef6bb3fc5"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "LYNN COMMUNITY HEALTH",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7815962502"
+      } ],
+      "address": [ {
+        "line": [ "269 UNION STREET" ],
+        "city": "LYNN",
+        "state": "MA",
+        "postalCode": "019011201",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|dd3307db-114c-3f11-be44-a9eef6bb3fc5"
+    }
+  }, {
+    "fullUrl": "urn:uuid:79cf375e-de7e-3476-ad77-9dc5cb556044",
+    "resource": {
+      "resourceType": "Location",
+      "id": "79cf375e-de7e-3476-ad77-9dc5cb556044",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "79cf375e-de7e-3476-ad77-9dc5cb556044"
+      } ],
+      "status": "active",
+      "name": "LYNN COMMUNITY HEALTH",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7815962502"
+      } ],
+      "address": {
+        "line": [ "269 UNION STREET" ],
+        "city": "LYNN",
+        "state": "MA",
+        "postalCode": "019011201",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.94362420273097,
+        "latitude": 42.4652772
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "dd3307db-114c-3f11-be44-a9eef6bb3fc5"
+        },
+        "display": "LYNN COMMUNITY HEALTH"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|79cf375e-de7e-3476-ad77-9dc5cb556044"
+    }
+  }, {
+    "fullUrl": "urn:uuid:39c15c0f-5c49-311e-99d2-1fb99d80e06e",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "39c15c0f-5c49-311e-99d2-1fb99d80e06e",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 84
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 818
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 244
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 222
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "39c15c0f-5c49-311e-99d2-1fb99d80e06e"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "HARBOR HEALTH SERVICES INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6172823200"
+      } ],
+      "address": [ {
+        "line": [ "398 NEPONSET AVE" ],
+        "city": "DORCHESTER",
+        "state": "MA",
+        "postalCode": "021223134",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|39c15c0f-5c49-311e-99d2-1fb99d80e06e"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e52adc83-5fe5-3bac-9ce8-13429b1dc98a",
+    "resource": {
+      "resourceType": "Location",
+      "id": "e52adc83-5fe5-3bac-9ce8-13429b1dc98a",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "e52adc83-5fe5-3bac-9ce8-13429b1dc98a"
+      } ],
+      "status": "active",
+      "name": "HARBOR HEALTH SERVICES INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6172823200"
+      } ],
+      "address": {
+        "line": [ "398 NEPONSET AVE" ],
+        "city": "DORCHESTER",
+        "state": "MA",
+        "postalCode": "021223134",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.04402811508834,
+        "latitude": 42.286764399999996
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "39c15c0f-5c49-311e-99d2-1fb99d80e06e"
+        },
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|e52adc83-5fe5-3bac-9ce8-13429b1dc98a"
+    }
+  }, {
+    "fullUrl": "urn:uuid:bccd7d67-203c-3d93-b6b0-bff5a146cd1d",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "bccd7d67-203c-3d93-b6b0-bff5a146cd1d",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 6
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "bccd7d67-203c-3d93-b6b0-bff5a146cd1d"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "CARECENTRAL URGENT CARE MEDICAL GROUP PC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7813412800"
+      } ],
+      "address": [ {
+        "line": [ "286 WASHINGTON ST" ],
+        "city": "STOUGHTON",
+        "state": "MA",
+        "postalCode": "020721763",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|bccd7d67-203c-3d93-b6b0-bff5a146cd1d"
+    }
+  }, {
+    "fullUrl": "urn:uuid:77d0e56e-29b2-3f76-8bba-6c6636d5922d",
+    "resource": {
+      "resourceType": "Location",
+      "id": "77d0e56e-29b2-3f76-8bba-6c6636d5922d",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "77d0e56e-29b2-3f76-8bba-6c6636d5922d"
+      } ],
+      "status": "active",
+      "name": "CARECENTRAL URGENT CARE MEDICAL GROUP PC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7813412800"
+      } ],
+      "address": {
+        "line": [ "286 WASHINGTON ST" ],
+        "city": "STOUGHTON",
+        "state": "MA",
+        "postalCode": "020721763",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.1022598,
+        "latitude": 42.1384306
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "bccd7d67-203c-3d93-b6b0-bff5a146cd1d"
+        },
+        "display": "CARECENTRAL URGENT CARE MEDICAL GROUP PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|77d0e56e-29b2-3f76-8bba-6c6636d5922d"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0d24cc89-3256-330c-b36d-d8de8babef84",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "0d24cc89-3256-330c-b36d-d8de8babef84",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 40
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 366
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 55
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 57
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "0d24cc89-3256-330c-b36d-d8de8babef84"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "CAPE COD HEALTHCARE PHYSICIANS",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5087784777"
+      } ],
+      "address": [ {
+        "line": [ "1030 FALMOUTH RD" ],
+        "city": "SOUTH YARMOUTH",
+        "state": "MA",
+        "postalCode": "026641218",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|0d24cc89-3256-330c-b36d-d8de8babef84"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6e22abbe-b3a1-39a8-a429-9957b3244188",
+    "resource": {
+      "resourceType": "Location",
+      "id": "6e22abbe-b3a1-39a8-a429-9957b3244188",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "6e22abbe-b3a1-39a8-a429-9957b3244188"
+      } ],
+      "status": "active",
+      "name": "CAPE COD HEALTHCARE PHYSICIANS",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5087784777"
+      } ],
+      "address": {
+        "line": [ "1030 FALMOUTH RD" ],
+        "city": "SOUTH YARMOUTH",
+        "state": "MA",
+        "postalCode": "026641218",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.1847414,
+        "latitude": 41.6667779
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "0d24cc89-3256-330c-b36d-d8de8babef84"
+        },
+        "display": "CAPE COD HEALTHCARE PHYSICIANS"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|6e22abbe-b3a1-39a8-a429-9957b3244188"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f8918a95-31e8-3ac4-8d12-29ca6080ebda",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "f8918a95-31e8-3ac4-8d12-29ca6080ebda",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 118
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "f8918a95-31e8-3ac4-8d12-29ca6080ebda"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "BETH ISRAEL DEACONESS HOSPITAL MILTON INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6173131214"
+      } ],
+      "address": [ {
+        "line": [ "199 REEDSDALE RD" ],
+        "city": "MILTON",
+        "state": "MA",
+        "postalCode": "021863926",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|f8918a95-31e8-3ac4-8d12-29ca6080ebda"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a16ad7f4-3475-376f-aeff-0b47d59d4711",
+    "resource": {
+      "resourceType": "Location",
+      "id": "a16ad7f4-3475-376f-aeff-0b47d59d4711",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "a16ad7f4-3475-376f-aeff-0b47d59d4711"
+      } ],
+      "status": "active",
+      "name": "BETH ISRAEL DEACONESS HOSPITAL MILTON INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6173131214"
+      } ],
+      "address": {
+        "line": [ "199 REEDSDALE RD" ],
+        "city": "MILTON",
+        "state": "MA",
+        "postalCode": "021863926",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.0768393856917,
+        "latitude": 42.251368299999996
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "f8918a95-31e8-3ac4-8d12-29ca6080ebda"
+        },
+        "display": "BETH ISRAEL DEACONESS HOSPITAL MILTON INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|a16ad7f4-3475-376f-aeff-0b47d59d4711"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8d5880eb-1dd8-31ea-b7c5-21709f3bb341",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "8d5880eb-1dd8-31ea-b7c5-21709f3bb341",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 77
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 740
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 102
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 101
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "8d5880eb-1dd8-31ea-b7c5-21709f3bb341"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "MELROSE INTERNAL MEDICINE ASSOC PC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7819793800"
+      } ],
+      "address": [ {
+        "line": [ "50 ROWE ST" ],
+        "city": "MELROSE",
+        "state": "MA",
+        "postalCode": "021763201",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|8d5880eb-1dd8-31ea-b7c5-21709f3bb341"
+    }
+  }, {
+    "fullUrl": "urn:uuid:94a36583-c094-3312-b728-d4a42ec39538",
+    "resource": {
+      "resourceType": "Location",
+      "id": "94a36583-c094-3312-b728-d4a42ec39538",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "94a36583-c094-3312-b728-d4a42ec39538"
+      } ],
+      "status": "active",
+      "name": "MELROSE INTERNAL MEDICINE ASSOC PC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7819793800"
+      } ],
+      "address": {
+        "line": [ "50 ROWE ST" ],
+        "city": "MELROSE",
+        "state": "MA",
+        "postalCode": "021763201",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.06078096379728,
+        "latitude": 42.4592093
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "8d5880eb-1dd8-31ea-b7c5-21709f3bb341"
+        },
+        "display": "MELROSE INTERNAL MEDICINE ASSOC PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|94a36583-c094-3312-b728-d4a42ec39538"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9d989fcf-4ad9-3972-ada3-f275d967781e",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "9d989fcf-4ad9-3972-ada3-f275d967781e",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 126
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "9d989fcf-4ad9-3972-ada3-f275d967781e"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "FALMOUTH HOSPITAL ASSOCIATION INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5084573528"
+      } ],
+      "address": [ {
+        "line": [ "100 TER HEUN DR" ],
+        "city": "SANDWICH",
+        "state": "MA",
+        "postalCode": "025632377",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|9d989fcf-4ad9-3972-ada3-f275d967781e"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6089a251-42f1-3d0f-b4da-74b5689fa06d",
+    "resource": {
+      "resourceType": "Location",
+      "id": "6089a251-42f1-3d0f-b4da-74b5689fa06d",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "6089a251-42f1-3d0f-b4da-74b5689fa06d"
+      } ],
+      "status": "active",
+      "name": "FALMOUTH HOSPITAL ASSOCIATION INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5084573528"
+      } ],
+      "address": {
+        "line": [ "100 TER HEUN DR" ],
+        "city": "SANDWICH",
+        "state": "MA",
+        "postalCode": "025632377",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.4968152,
+        "latitude": 41.7579043
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "9d989fcf-4ad9-3972-ada3-f275d967781e"
+        },
+        "display": "FALMOUTH HOSPITAL ASSOCIATION INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|6089a251-42f1-3d0f-b4da-74b5689fa06d"
+    }
+  }, {
+    "fullUrl": "urn:uuid:46e66051-c061-3c31-b439-1d71df92db1c",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "46e66051-c061-3c31-b439-1d71df92db1c",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 2
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "46e66051-c061-3c31-b439-1d71df92db1c"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "BEAR HILL HEALTHCARE LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7814388515"
+      } ],
+      "address": [ {
+        "line": [ "11 NORTH ST" ],
+        "city": "STONEHAM",
+        "state": "MA",
+        "postalCode": "021801040",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|46e66051-c061-3c31-b439-1d71df92db1c"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ea2cc41f-a302-3501-b8ac-8eba61ab81f7",
+    "resource": {
+      "resourceType": "Location",
+      "id": "ea2cc41f-a302-3501-b8ac-8eba61ab81f7",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "ea2cc41f-a302-3501-b8ac-8eba61ab81f7"
+      } ],
+      "status": "active",
+      "name": "BEAR HILL HEALTHCARE LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7814388515"
+      } ],
+      "address": {
+        "line": [ "11 NORTH ST" ],
+        "city": "STONEHAM",
+        "state": "MA",
+        "postalCode": "021801040",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.10023035268328,
+        "latitude": 42.50329135
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "46e66051-c061-3c31-b439-1d71df92db1c"
+        },
+        "display": "BEAR HILL HEALTHCARE LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|ea2cc41f-a302-3501-b8ac-8eba61ab81f7"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3e97ce4f-3ad7-3cea-883f-e2bb4ca89d83",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "3e97ce4f-3ad7-3cea-883f-e2bb4ca89d83",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 1
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "3e97ce4f-3ad7-3cea-883f-e2bb4ca89d83"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "HALLMARK HEALTH URGENT CARE PHYSICIANS LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7812801699"
+      } ],
+      "address": [ {
+        "line": [ "30 NEW CROSSING RD" ],
+        "city": "READING",
+        "state": "MA",
+        "postalCode": "018673270",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|3e97ce4f-3ad7-3cea-883f-e2bb4ca89d83"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c5de81bc-8f47-357b-af0b-ca4321dcab24",
+    "resource": {
+      "resourceType": "Location",
+      "id": "c5de81bc-8f47-357b-af0b-ca4321dcab24",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "c5de81bc-8f47-357b-af0b-ca4321dcab24"
+      } ],
+      "status": "active",
+      "name": "HALLMARK HEALTH URGENT CARE PHYSICIANS LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7812801699"
+      } ],
+      "address": {
+        "line": [ "30 NEW CROSSING RD" ],
+        "city": "READING",
+        "state": "MA",
+        "postalCode": "018673270",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.0959083715027,
+        "latitude": 42.51809619399502
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "3e97ce4f-3ad7-3cea-883f-e2bb4ca89d83"
+        },
+        "display": "HALLMARK HEALTH URGENT CARE PHYSICIANS LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|c5de81bc-8f47-357b-af0b-ca4321dcab24"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c60fc3df-9dbd-3f31-a456-41c84490266f",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "c60fc3df-9dbd-3f31-a456-41c84490266f",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 8
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 142
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "c60fc3df-9dbd-3f31-a456-41c84490266f"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "BOURNE MANOR EXTENDED CARE FACILITY",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5087598880"
+      } ],
+      "address": [ {
+        "line": [ "146 MAC ARTHUR BOULEVARD" ],
+        "city": "BOURNE",
+        "state": "MA",
+        "postalCode": "025323902",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|c60fc3df-9dbd-3f31-a456-41c84490266f"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6a03021e-9fd9-328d-ae3f-8b631b8fe09c",
+    "resource": {
+      "resourceType": "Location",
+      "id": "6a03021e-9fd9-328d-ae3f-8b631b8fe09c",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "6a03021e-9fd9-328d-ae3f-8b631b8fe09c"
+      } ],
+      "status": "active",
+      "name": "BOURNE MANOR EXTENDED CARE FACILITY",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5087598880"
+      } ],
+      "address": {
+        "line": [ "146 MAC ARTHUR BOULEVARD" ],
+        "city": "BOURNE",
+        "state": "MA",
+        "postalCode": "025323902",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.5989196,
+        "latitude": 41.7412166
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "c60fc3df-9dbd-3f31-a456-41c84490266f"
+        },
+        "display": "BOURNE MANOR EXTENDED CARE FACILITY"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|6a03021e-9fd9-328d-ae3f-8b631b8fe09c"
+    }
+  }, {
+    "fullUrl": "urn:uuid:51370692-6296-3150-8672-559fc73f964f",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "51370692-6296-3150-8672-559fc73f964f",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 37
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "51370692-6296-3150-8672-559fc73f964f"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "BRIGHAM & WOMENS HOSPITAL INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6177325500"
+      } ],
+      "address": [ {
+        "line": [ "75 FRANCIS ST" ],
+        "city": "WEST BRIDGEWATER",
+        "state": "MA",
+        "postalCode": "023791542",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|51370692-6296-3150-8672-559fc73f964f"
+    }
+  }, {
+    "fullUrl": "urn:uuid:bc896c80-7f64-3a49-8c4c-22890b3cc089",
+    "resource": {
+      "resourceType": "Location",
+      "id": "bc896c80-7f64-3a49-8c4c-22890b3cc089",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "bc896c80-7f64-3a49-8c4c-22890b3cc089"
+      } ],
+      "status": "active",
+      "name": "BRIGHAM & WOMENS HOSPITAL INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6177325500"
+      } ],
+      "address": {
+        "line": [ "75 FRANCIS ST" ],
+        "city": "WEST BRIDGEWATER",
+        "state": "MA",
+        "postalCode": "023791542",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.019004,
+        "latitude": 42.0219112
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "51370692-6296-3150-8672-559fc73f964f"
+        },
+        "display": "BRIGHAM & WOMENS HOSPITAL INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|bc896c80-7f64-3a49-8c4c-22890b3cc089"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4fa8411f-42f8-3353-8947-bf15254c9dee",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "4fa8411f-42f8-3353-8947-bf15254c9dee",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 2
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 36
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "4fa8411f-42f8-3353-8947-bf15254c9dee"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "GREENWOOD NURSING & REHABILITATION CENTER",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7812460211"
+      } ],
+      "address": [ {
+        "line": [ "90 GREENWOOD STREET" ],
+        "city": "WAKEFIELD",
+        "state": "MA",
+        "postalCode": "018804039",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|4fa8411f-42f8-3353-8947-bf15254c9dee"
+    }
+  }, {
+    "fullUrl": "urn:uuid:de2d3b81-14b0-3845-a7a8-3df1fa58cb2a",
+    "resource": {
+      "resourceType": "Location",
+      "id": "de2d3b81-14b0-3845-a7a8-3df1fa58cb2a",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "de2d3b81-14b0-3845-a7a8-3df1fa58cb2a"
+      } ],
+      "status": "active",
+      "name": "GREENWOOD NURSING & REHABILITATION CENTER",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7812460211"
+      } ],
+      "address": {
+        "line": [ "90 GREENWOOD STREET" ],
+        "city": "WAKEFIELD",
+        "state": "MA",
+        "postalCode": "018804039",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.06922169005762,
+        "latitude": 42.476321150000004
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "4fa8411f-42f8-3353-8947-bf15254c9dee"
+        },
+        "display": "GREENWOOD NURSING & REHABILITATION CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|de2d3b81-14b0-3845-a7a8-3df1fa58cb2a"
+    }
+  }, {
+    "fullUrl": "urn:uuid:940d491c-ad61-3bd3-9054-d6d884280934",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "940d491c-ad61-3bd3-9054-d6d884280934",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 2
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "940d491c-ad61-3bd3-9054-d6d884280934"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "ASHMONT HILL, LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6178256320"
+      } ],
+      "address": [ {
+        "line": [ "321 CENTRE STREET" ],
+        "city": "DORCHESTER",
+        "state": "MA",
+        "postalCode": "021221112",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|940d491c-ad61-3bd3-9054-d6d884280934"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0ed69d72-c6f7-3ae1-9c12-5033786fe974",
+    "resource": {
+      "resourceType": "Location",
+      "id": "0ed69d72-c6f7-3ae1-9c12-5033786fe974",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "0ed69d72-c6f7-3ae1-9c12-5033786fe974"
+      } ],
+      "status": "active",
+      "name": "ASHMONT HILL, LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "6178256320"
+      } ],
+      "address": {
+        "line": [ "321 CENTRE STREET" ],
+        "city": "DORCHESTER",
+        "state": "MA",
+        "postalCode": "021221112",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.06005213312326,
+        "latitude": 42.29394375
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "940d491c-ad61-3bd3-9054-d6d884280934"
+        },
+        "display": "ASHMONT HILL, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|0ed69d72-c6f7-3ae1-9c12-5033786fe974"
+    }
+  }, {
+    "fullUrl": "urn:uuid:497f39dd-280e-3d58-af5b-c5e3a3a09b10",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "497f39dd-280e-3d58-af5b-c5e3a3a09b10",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 125
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "497f39dd-280e-3d58-af5b-c5e3a3a09b10"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "CAPE COD HOSPITAL INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5087711800"
+      } ],
+      "address": [ {
+        "line": [ "27 PARK ST" ],
+        "city": "HYANNIS",
+        "state": "MA",
+        "postalCode": "026015230",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|497f39dd-280e-3d58-af5b-c5e3a3a09b10"
+    }
+  }, {
+    "fullUrl": "urn:uuid:92b97a14-2913-30e3-99ba-39c987e4a9f6",
+    "resource": {
+      "resourceType": "Location",
+      "id": "92b97a14-2913-30e3-99ba-39c987e4a9f6",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "92b97a14-2913-30e3-99ba-39c987e4a9f6"
+      } ],
+      "status": "active",
+      "name": "CAPE COD HOSPITAL INC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5087711800"
+      } ],
+      "address": {
+        "line": [ "27 PARK ST" ],
+        "city": "HYANNIS",
+        "state": "MA",
+        "postalCode": "026015230",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.27352219234834,
+        "latitude": 41.65363635
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "497f39dd-280e-3d58-af5b-c5e3a3a09b10"
+        },
+        "display": "CAPE COD HOSPITAL INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|92b97a14-2913-30e3-99ba-39c987e4a9f6"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a2df2aea-9c53-31f4-baea-02ea5ea1e553",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "a2df2aea-9c53-31f4-baea-02ea5ea1e553",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 5
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 120
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "a2df2aea-9c53-31f4-baea-02ea5ea1e553"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "BUCKLEY-GREENFIELD HEALTHCARE CENTER",
+      "telecom": [ {
+        "system": "phone",
+        "value": "4137743143"
+      } ],
+      "address": [ {
+        "line": [ "95 LAUREL STREET" ],
+        "city": "GREENFIELD",
+        "state": "MA",
+        "postalCode": "013013106",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|a2df2aea-9c53-31f4-baea-02ea5ea1e553"
+    }
+  }, {
+    "fullUrl": "urn:uuid:719e28e6-ae72-3e8d-ba47-6065ddd66bec",
+    "resource": {
+      "resourceType": "Location",
+      "id": "719e28e6-ae72-3e8d-ba47-6065ddd66bec",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "719e28e6-ae72-3e8d-ba47-6065ddd66bec"
+      } ],
+      "status": "active",
+      "name": "BUCKLEY-GREENFIELD HEALTHCARE CENTER",
+      "telecom": [ {
+        "system": "phone",
+        "value": "4137743143"
+      } ],
+      "address": {
+        "line": [ "95 LAUREL STREET" ],
+        "city": "GREENFIELD",
+        "state": "MA",
+        "postalCode": "013013106",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -72.61795013515538,
+        "latitude": 42.58163075
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "a2df2aea-9c53-31f4-baea-02ea5ea1e553"
+        },
+        "display": "BUCKLEY-GREENFIELD HEALTHCARE CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|719e28e6-ae72-3e8d-ba47-6065ddd66bec"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b52544d0-e4d4-37b4-a0cc-cd31ce2ad580",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "b52544d0-e4d4-37b4-a0cc-cd31ce2ad580",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 1
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "b52544d0-e4d4-37b4-a0cc-cd31ce2ad580"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "EDGEWOOD RETIREMENT COMMUNITY, INC.",
+      "telecom": [ {
+        "system": "phone",
+        "value": "9787253300"
+      } ],
+      "address": [ {
+        "line": [ "575 OSGOOD ST" ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "018451975",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|b52544d0-e4d4-37b4-a0cc-cd31ce2ad580"
+    }
+  }, {
+    "fullUrl": "urn:uuid:45a768c5-3ca3-34aa-81b4-23956e4fa203",
+    "resource": {
+      "resourceType": "Location",
+      "id": "45a768c5-3ca3-34aa-81b4-23956e4fa203",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "45a768c5-3ca3-34aa-81b4-23956e4fa203"
+      } ],
+      "status": "active",
+      "name": "EDGEWOOD RETIREMENT COMMUNITY, INC.",
+      "telecom": [ {
+        "system": "phone",
+        "value": "9787253300"
+      } ],
+      "address": {
+        "line": [ "575 OSGOOD ST" ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "018451975",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.10447421114826,
+        "latitude": 42.700032750000005
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "b52544d0-e4d4-37b4-a0cc-cd31ce2ad580"
+        },
+        "display": "EDGEWOOD RETIREMENT COMMUNITY, INC."
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|45a768c5-3ca3-34aa-81b4-23956e4fa203"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c1986c0c-f756-3596-8f90-08adacf220fe",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "c1986c0c-f756-3596-8f90-08adacf220fe",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 1
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 88
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "c1986c0c-f756-3596-8f90-08adacf220fe"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "CHESTNUT WOODS REHABILITATION AND HEALTHCARE CTR",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7812338123"
+      } ],
+      "address": [ {
+        "line": [ "73 CHESTNUT STREET" ],
+        "city": "SAUGUS",
+        "state": "MA",
+        "postalCode": "019061605",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|c1986c0c-f756-3596-8f90-08adacf220fe"
+    }
+  }, {
+    "fullUrl": "urn:uuid:912f1c2d-7a47-39bd-9d0f-899e99282619",
+    "resource": {
+      "resourceType": "Location",
+      "id": "912f1c2d-7a47-39bd-9d0f-899e99282619",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "912f1c2d-7a47-39bd-9d0f-899e99282619"
+      } ],
+      "status": "active",
+      "name": "CHESTNUT WOODS REHABILITATION AND HEALTHCARE CTR",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7812338123"
+      } ],
+      "address": {
+        "line": [ "73 CHESTNUT STREET" ],
+        "city": "SAUGUS",
+        "state": "MA",
+        "postalCode": "019061605",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.9918055,
+        "latitude": 42.4573919
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "c1986c0c-f756-3596-8f90-08adacf220fe"
+        },
+        "display": "CHESTNUT WOODS REHABILITATION AND HEALTHCARE CTR"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|912f1c2d-7a47-39bd-9d0f-899e99282619"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0583e4f7-f1c2-3100-8e0c-d0decc7ef261",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "0583e4f7-f1c2-3100-8e0c-d0decc7ef261",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 40
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 497
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 52
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 31
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "0583e4f7-f1c2-3100-8e0c-d0decc7ef261"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "COMMUNITY HEALTH CENTER OF CAPE COD, INC.",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5084777090"
+      } ],
+      "address": [ {
+        "line": [ "123 WATERHOUSE ROAD" ],
+        "city": "BOURNE",
+        "state": "MA",
+        "postalCode": "025323890",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|0583e4f7-f1c2-3100-8e0c-d0decc7ef261"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e760200e-ec7d-350d-bebe-510cef1e8e66",
+    "resource": {
+      "resourceType": "Location",
+      "id": "e760200e-ec7d-350d-bebe-510cef1e8e66",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "e760200e-ec7d-350d-bebe-510cef1e8e66"
+      } ],
+      "status": "active",
+      "name": "COMMUNITY HEALTH CENTER OF CAPE COD, INC.",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5084777090"
+      } ],
+      "address": {
+        "line": [ "123 WATERHOUSE ROAD" ],
+        "city": "BOURNE",
+        "state": "MA",
+        "postalCode": "025323890",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.58506829999999,
+        "latitude": 41.72840155
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "0583e4f7-f1c2-3100-8e0c-d0decc7ef261"
+        },
+        "display": "COMMUNITY HEALTH CENTER OF CAPE COD, INC."
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|e760200e-ec7d-350d-bebe-510cef1e8e66"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2e73956a-942f-36f3-b88c-f88e782e578f",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "2e73956a-942f-36f3-b88c-f88e782e578f",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 11
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "2e73956a-942f-36f3-b88c-f88e782e578f"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "COMPASSUS - SOUTHERN MASSACHUSETTS",
+      "telecom": [ {
+        "system": "phone",
+        "value": "9787778222"
+      } ],
+      "address": [ {
+        "line": [ "790 TURNPIKE STREET, SUITE 202" ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "018456138",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|2e73956a-942f-36f3-b88c-f88e782e578f"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d9be9b95-c0bb-3f9d-9891-a0ef4945fe59",
+    "resource": {
+      "resourceType": "Location",
+      "id": "d9be9b95-c0bb-3f9d-9891-a0ef4945fe59",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "d9be9b95-c0bb-3f9d-9891-a0ef4945fe59"
+      } ],
+      "status": "active",
+      "name": "COMPASSUS - SOUTHERN MASSACHUSETTS",
+      "telecom": [ {
+        "system": "phone",
+        "value": "9787778222"
+      } ],
+      "address": {
+        "line": [ "790 TURNPIKE STREET, SUITE 202" ],
+        "city": "NORTH ANDOVER",
+        "state": "MA",
+        "postalCode": "018456138",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.10774565195425,
+        "latitude": 42.661547049999996
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "2e73956a-942f-36f3-b88c-f88e782e578f"
+        },
+        "display": "COMPASSUS - SOUTHERN MASSACHUSETTS"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|d9be9b95-c0bb-3f9d-9891-a0ef4945fe59"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9ce6072b-d039-3cde-8eaf-950211b8ae88",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "9ce6072b-d039-3cde-8eaf-950211b8ae88",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 6
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "9ce6072b-d039-3cde-8eaf-950211b8ae88"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "MIDDLETON FAMILY MEDICINE URGENT CARE, LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "9787742555"
+      } ],
+      "address": [ {
+        "line": [ "147 S MAIN ST" ],
+        "city": "MIDDLETON",
+        "state": "MA",
+        "postalCode": "019492446",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|9ce6072b-d039-3cde-8eaf-950211b8ae88"
+    }
+  }, {
+    "fullUrl": "urn:uuid:340fb698-66ad-37b5-a6d7-12214e8b5287",
+    "resource": {
+      "resourceType": "Location",
+      "id": "340fb698-66ad-37b5-a6d7-12214e8b5287",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "340fb698-66ad-37b5-a6d7-12214e8b5287"
+      } ],
+      "status": "active",
+      "name": "MIDDLETON FAMILY MEDICINE URGENT CARE, LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "9787742555"
+      } ],
+      "address": {
+        "line": [ "147 S MAIN ST" ],
+        "city": "MIDDLETON",
+        "state": "MA",
+        "postalCode": "019492446",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -71.00861442427218,
+        "latitude": 42.585787222720036
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "9ce6072b-d039-3cde-8eaf-950211b8ae88"
+        },
+        "display": "MIDDLETON FAMILY MEDICINE URGENT CARE, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|340fb698-66ad-37b5-a6d7-12214e8b5287"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a036cdf2-bbc5-3ffd-987f-56e437fd8b74",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "a036cdf2-bbc5-3ffd-987f-56e437fd8b74",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 5
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 120
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "a036cdf2-bbc5-3ffd-987f-56e437fd8b74"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "WINDSOR NURSING & RETIREMENT HOME",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5083943514"
+      } ],
+      "address": [ {
+        "line": [ "265 N MAIN ST" ],
+        "city": "SOUTH YARMOUTH",
+        "state": "MA",
+        "postalCode": "026642083",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|a036cdf2-bbc5-3ffd-987f-56e437fd8b74"
+    }
+  }, {
+    "fullUrl": "urn:uuid:1a3e0e85-0de4-360b-981c-53434f0c0a0e",
+    "resource": {
+      "resourceType": "Location",
+      "id": "1a3e0e85-0de4-360b-981c-53434f0c0a0e",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "1a3e0e85-0de4-360b-981c-53434f0c0a0e"
+      } ],
+      "status": "active",
+      "name": "WINDSOR NURSING & RETIREMENT HOME",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5083943514"
+      } ],
+      "address": {
+        "line": [ "265 N MAIN ST" ],
+        "city": "SOUTH YARMOUTH",
+        "state": "MA",
+        "postalCode": "026642083",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.18292625685085,
+        "latitude": 41.680980000000005
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "a036cdf2-bbc5-3ffd-987f-56e437fd8b74"
+        },
+        "display": "WINDSOR NURSING & RETIREMENT HOME"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|1a3e0e85-0de4-360b-981c-53434f0c0a0e"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b4ca31a9-9d34-3ea1-93c4-443941622304",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "b4ca31a9-9d34-3ea1-93c4-443941622304",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 32
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 265
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 36
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 17
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "b4ca31a9-9d34-3ea1-93c4-443941622304"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "COMMUNITY HEALTH CENTER OF FRANKLIN COUNTY INCORPORATED",
+      "telecom": [ {
+        "system": "phone",
+        "value": "4133258500"
+      } ],
+      "address": [ {
+        "line": [ "102 MAIN ST" ],
+        "city": "GREENFIELD",
+        "state": "MA",
+        "postalCode": "013013224",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|b4ca31a9-9d34-3ea1-93c4-443941622304"
+    }
+  }, {
+    "fullUrl": "urn:uuid:91d4c87b-a71e-3964-803e-77583fdb97ac",
+    "resource": {
+      "resourceType": "Location",
+      "id": "91d4c87b-a71e-3964-803e-77583fdb97ac",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "91d4c87b-a71e-3964-803e-77583fdb97ac"
+      } ],
+      "status": "active",
+      "name": "COMMUNITY HEALTH CENTER OF FRANKLIN COUNTY INCORPORATED",
+      "telecom": [ {
+        "system": "phone",
+        "value": "4133258500"
+      } ],
+      "address": {
+        "line": [ "102 MAIN ST" ],
+        "city": "GREENFIELD",
+        "state": "MA",
+        "postalCode": "013013224",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -72.6055828841603,
+        "latitude": 42.5879173
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "b4ca31a9-9d34-3ea1-93c4-443941622304"
+        },
+        "display": "COMMUNITY HEALTH CENTER OF FRANKLIN COUNTY INCORPORATED"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|91d4c87b-a71e-3964-803e-77583fdb97ac"
+    }
+  }, {
+    "fullUrl": "urn:uuid:89171335-b9c0-3326-98d6-a837d432b9fd",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "89171335-b9c0-3326-98d6-a837d432b9fd",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 68
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/bed-count-extension",
+        "valueInteger": 88
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "89171335-b9c0-3326-98d6-a837d432b9fd"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "WHITTIER REHABILTATION HOSPITAL",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5088712063"
+      } ],
+      "address": [ {
+        "line": [ "150 FLANDERS ROAD" ],
+        "city": "LYNN",
+        "state": "MA",
+        "postalCode": "019042915",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|89171335-b9c0-3326-98d6-a837d432b9fd"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ec828444-a329-332a-af8e-df648ced7a7a",
+    "resource": {
+      "resourceType": "Location",
+      "id": "ec828444-a329-332a-af8e-df648ced7a7a",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "ec828444-a329-332a-af8e-df648ced7a7a"
+      } ],
+      "status": "active",
+      "name": "WHITTIER REHABILTATION HOSPITAL",
+      "telecom": [ {
+        "system": "phone",
+        "value": "5088712063"
+      } ],
+      "address": {
+        "line": [ "150 FLANDERS ROAD" ],
+        "city": "LYNN",
+        "state": "MA",
+        "postalCode": "019042915",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.9494939,
+        "latitude": 42.466763
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "89171335-b9c0-3326-98d6-a837d432b9fd"
+        },
+        "display": "WHITTIER REHABILTATION HOSPITAL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|ec828444-a329-332a-af8e-df648ced7a7a"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0592d4e5-a0fb-3143-83cd-8e5a6b066a96",
+    "resource": {
+      "resourceType": "Organization",
+      "id": "0592d4e5-a0fb-3143-83cd-8e5a6b066a96",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 8
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-procedures-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-labs-extension",
+        "valueInteger": 0
+      }, {
+        "url": "http://synthetichealth.github.io/synthea/utilization-prescriptions-extension",
+        "valueInteger": 0
+      } ],
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "0592d4e5-a0fb-3143-83cd-8e5a6b066a96"
+      } ],
+      "active": true,
+      "type": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/organization-type",
+          "code": "prov",
+          "display": "Healthcare Provider"
+        } ],
+        "text": "Healthcare Provider"
+      } ],
+      "name": "SOUTH SHORE PRIMARY AND URGENT CARE LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7815610460"
+      } ],
+      "address": [ {
+        "line": [ "20 EAST ST" ],
+        "city": "HANOVER",
+        "state": "MA",
+        "postalCode": "023391638",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Organization",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|0592d4e5-a0fb-3143-83cd-8e5a6b066a96"
+    }
+  }, {
+    "fullUrl": "urn:uuid:babb5508-b5dd-3973-8aca-e80876d2ab06",
+    "resource": {
+      "resourceType": "Location",
+      "id": "babb5508-b5dd-3973-8aca-e80876d2ab06",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-location" ]
+      },
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "babb5508-b5dd-3973-8aca-e80876d2ab06"
+      } ],
+      "status": "active",
+      "name": "SOUTH SHORE PRIMARY AND URGENT CARE LLC",
+      "telecom": [ {
+        "system": "phone",
+        "value": "7815610460"
+      } ],
+      "address": {
+        "line": [ "20 EAST ST" ],
+        "city": "HANOVER",
+        "state": "MA",
+        "postalCode": "023391638",
+        "country": "US"
+      },
+      "position": {
+        "longitude": -70.82664947485381,
+        "latitude": 42.1278249
+      },
+      "managingOrganization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "0592d4e5-a0fb-3143-83cd-8e5a6b066a96"
+        },
+        "display": "SOUTH SHORE PRIMARY AND URGENT CARE LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|babb5508-b5dd-3973-8aca-e80876d2ab06"
+    }
+  }, {
+    "fullUrl": "urn:uuid:bb1ad573-19b8-9cd8-68fb-0e6f684df992",
+    "resource": {
+      "resourceType": "Location",
+      "id": "bb1ad573-19b8-9cd8-68fb-0e6f684df992",
+      "identifier": [ {
+        "system": "https://github.com/synthetichealth/synthea",
+        "value": "bb1ad573-19b8-9cd8-68fb-0e6f684df992"
+      } ],
+      "status": "active",
+      "description": "Patient's Home",
+      "mode": "kind",
+      "physicalType": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/location-physical-type",
+          "code": "ho",
+          "display": "House"
+        } ]
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Location",
+      "ifNoneExist": "identifier=https://github.com/synthetichealth/synthea|bb1ad573-19b8-9cd8-68fb-0e6f684df992"
+    }
+  } ]
+}

@@ -1,0 +1,150 @@
+{
+  "personalInfo": {
+    "id": 76,
+    "firstName": "John",
+    "lastName": "Brown",
+    "age": 87,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000076",
+    "address": {
+      "street": "6 High Street",
+      "city": "London",
+      "postcode": "NW11 1IW",
+      "country": "United Kingdom"
+    },
+    "status": "deceased",
+    "dateOfDeath": "2027-08-11T00:00:00.000Z",
+    "causeOfDeath": "copd"
+  },
+  "medicalHistory": {
+    "allergies": [
+      "dust_mites"
+    ],
+    "chronicConditions": [
+      "hypertension",
+      "heart_disease",
+      "copd"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Flu (Annual)",
+        "date": "yearly",
+        "status": "current"
+      },
+      {
+        "vaccine": "Pneumonia",
+        "date": "65 years",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Retired",
+      "lifestyle": {
+        "exercise": "Moderate",
+        "diet": "Poor",
+        "sleepHours": 9,
+        "stressLevel": "Low",
+        "socialSupport": "Good"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.804Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-08-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:12:38.946Z",
+      "cycle": 5,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.5389498125297632,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2026-11-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:15:39.193Z",
+      "cycle": 8,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.6089851544105724,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2027-03-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:19:39.443Z",
+      "cycle": 12,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.7659918502800481,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2027-08-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:24:39.581Z",
+      "cycle": 17,
+      "type": "death",
+      "description": "Decesso - causa: copd",
+      "severity": "unknown",
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [
+    {
+      "date": "2027-08-11T00:00:00.000Z",
+      "type": "death",
+      "note": "Paziente deceduto. Causa: copd.",
+      "provider": "Dr. Sistema Sanitario",
+      "final": true
+    }
+  ],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.804Z",
+    "lastUpdated": "2026-03-11T23:24:39.581Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

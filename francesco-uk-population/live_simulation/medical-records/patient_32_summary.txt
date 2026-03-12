@@ -1,0 +1,27 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Robert Williams
+NHS Number: NHS-0000000032
+Data di nascita: Invalid Date
+Età: 60 anni
+Sesso: Femmina
+Indirizzo: 253 Main Road, London, N10 0BP
+
+CONDIZIONI CRONICHE ATTIVE:
+Nessuna
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+Nessuno
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

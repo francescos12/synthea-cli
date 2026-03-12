@@ -1,0 +1,28 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Andrew Smith
+NHS Number: NHS-0000000019
+Data di nascita: Invalid Date
+Età: 35 anni
+Sesso: Femmina
+Indirizzo: 168 High Street, London, N3 2JG
+
+CONDIZIONI CRONICHE ATTIVE:
+• obesity
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• sedentary
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/06/2026 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

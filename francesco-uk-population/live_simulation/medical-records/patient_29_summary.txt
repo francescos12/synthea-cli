@@ -1,0 +1,28 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: James Evans
+NHS Number: NHS-0000000029
+Data di nascita: Invalid Date
+Età: 11 anni
+Sesso: Femmina
+Indirizzo: 219 Main Road, London, NW7 5OB
+
+CONDIZIONI CRONICHE ATTIVE:
+• adhd
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+Nessuno
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/01/2027 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

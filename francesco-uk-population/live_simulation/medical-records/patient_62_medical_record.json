@@ -1,0 +1,108 @@
+{
+  "personalInfo": {
+    "id": 62,
+    "firstName": "Mark",
+    "lastName": "Davies",
+    "age": 26,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000062",
+    "address": {
+      "street": "763 Church Lane",
+      "city": "London",
+      "postcode": "NE10 2RS",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "ibs",
+      "anxiety"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Retail Assistant",
+      "lifestyle": {
+        "exercise": "Light",
+        "diet": "Average",
+        "sleepHours": 8,
+        "stressLevel": "Moderate",
+        "socialSupport": "Poor"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.796Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-12-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:16:39.271Z",
+      "cycle": 9,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.15561269576934353,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2027-09-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:25:39.601Z",
+      "cycle": 18,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.2756863180835681,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.796Z",
+    "lastUpdated": "2026-03-11T23:25:39.601Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

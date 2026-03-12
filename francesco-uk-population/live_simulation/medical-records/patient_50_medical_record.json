@@ -1,0 +1,87 @@
+{
+  "personalInfo": {
+    "id": 50,
+    "firstName": "Robert",
+    "lastName": "Williams",
+    "age": 51,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000050",
+    "address": {
+      "street": "77 Church Lane",
+      "city": "London",
+      "postcode": "NW11 5TB",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Artist",
+      "lifestyle": {
+        "exercise": "Active",
+        "diet": "Excellent",
+        "sleepHours": 6,
+        "stressLevel": "High",
+        "socialSupport": "Poor"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:57.429Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:57.429Z",
+    "lastUpdated": "2026-03-11T23:08:57.429Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

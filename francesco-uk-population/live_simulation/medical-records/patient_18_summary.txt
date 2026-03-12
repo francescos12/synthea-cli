@@ -1,0 +1,29 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: John Thomas
+NHS Number: NHS-0000000018
+Data di nascita: Invalid Date
+Età: 58 anni
+Sesso: Maschio
+Indirizzo: 615 Victoria Street, London, SW12 7AP
+
+CONDIZIONI CRONICHE ATTIVE:
+• type2 diabetes
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• obesity
+• alcohol excess
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/04/2026 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

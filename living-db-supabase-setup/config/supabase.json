@@ -1,0 +1,20 @@
+{
+  "supabase": {
+    "url": "https://YOUR_PROJECT_REF.supabase.co",
+    "anonKey": "YOUR_ANON_KEY",
+    "serviceKey": "YOUR_SERVICE_ROLE_KEY"
+  },
+  "simulation": {
+    "timeStep": "monthly",
+    "mortalityEnabled": true,
+    "birthsEnabled": true,
+    "agingEnabled": true,
+    "migrationEnabled": false,
+    "clinicalEventsEnabled": true
+  },
+  "metadata": {
+    "setupDate": "2026-03-11T20:55:19.069Z",
+    "populationType": "UK Demographics",
+    "version": "1.0.0"
+  }
+}

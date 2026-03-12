@@ -1,0 +1,114 @@
+{
+  "personalInfo": {
+    "id": 94,
+    "firstName": "Deepak",
+    "lastName": "Bansal",
+    "age": 47,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000094",
+    "address": {
+      "street": "427 Victoria Street",
+      "city": "London",
+      "postcode": "S15 8NU",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "depression"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Student",
+      "lifestyle": {
+        "exercise": "Light",
+        "diet": "Poor",
+        "sleepHours": 6,
+        "stressLevel": "Low",
+        "socialSupport": "Average"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.811Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-04-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:08:38.831Z",
+      "cycle": 1,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.48016621086865374,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2027-10-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:26:39.611Z",
+      "cycle": 19,
+      "type": "disease_progression",
+      "description": "Progressione di depression (severità 53%)",
+      "severity": "unknown",
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [
+    {
+      "date": "2027-10-11T00:00:00.000Z",
+      "type": "progression",
+      "note": "Progressione depression: livello 1, severità 53%.",
+      "provider": "Dr. Sistema Sanitario"
+    }
+  ],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.811Z",
+    "lastUpdated": "2026-03-11T23:26:39.611Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

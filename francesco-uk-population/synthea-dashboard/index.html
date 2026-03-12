@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏥 Synthea REAL Medical Records - FHIR R4</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --success: #22c55e;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            --dark: #1e293b;
+            --gray: #64748b;
+            --light: #f1f5f9;
+            --white: #ffffff;
+            --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            min-height: 100vh;
+            color: var(--dark);
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 20px 30px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header .subtitle {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        .badge {
+            background: var(--success);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: var(--card-shadow);
+            text-align: center;
+        }
+
+        .stat-card .icon {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .stat-card .value {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .stat-card .label {
+            font-size: 14px;
+            color: var(--gray);
+            margin-top: 5px;
+        }
+
+        .stat-card.danger .value { color: var(--danger); }
+        .stat-card.success .value { color: var(--success); }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 1200px) {
+            .main-grid { grid-template-columns: 1fr; }
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light);
+        }
+
+        .card-header h2 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .search-box {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 12px 16px;
+            border: 2px solid var(--light);
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .search-box select {
+            padding: 12px 16px;
+            border: 2px solid var(--light);
+            border-radius: 8px;
+            font-size: 14px;
+            background: white;
+            cursor: pointer;
+        }
+
+        .search-box button {
+            padding: 12px 24px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .search-box button:hover {
+            background: var(--primary-dark);
+        }
+
+        .patients-list {
+            max-height: 500px;
+            overflow-y: auto;
+        }
+
+        .patient-row {
+            display: flex;
+            align-items: center;
+            padding: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+            border-bottom: 1px solid var(--light);
+        }
+
+        .patient-row:hover {
+            background: var(--light);
+        }
+
+        .patient-row .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            margin-right: 12px;
+        }
+
+        .patient-row .avatar.male { background: #3b82f6; }
+        .patient-row .avatar.female { background: #ec4899; }
+
+        .patient-row .info {
+            flex: 1;
+        }
+
+        .patient-row .name {
+            font-weight: 500;
+            color: var(--dark);
+        }
+
+        .patient-row .meta {
+            font-size: 12px;
+            color: var(--gray);
+        }
+
+        .patient-row .stats {
+            text-align: right;
+        }
+
+        .patient-row .stat-badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 500;
+            margin-left: 5px;
+        }
+
+        .stat-badge.conditions { background: #fee2e2; color: #dc2626; }
+        .stat-badge.meds { background: #dbeafe; color: #2563eb; }
+        .stat-badge.deceased { background: #1e293b; color: #f1f5f9; }
+
+        .condition-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .condition-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 15px;
+            background: var(--light);
+            border-radius: 8px;
+        }
+
+        .condition-item .name {
+            font-size: 13px;
+            font-weight: 500;
+            flex: 1;
+        }
+
+        .condition-item .count {
+            background: var(--primary);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .condition-item .percentage {
+            color: var(--gray);
+            font-size: 12px;
+            margin-left: 10px;
+            min-width: 50px;
+            text-align: right;
+        }
+
+        /* Modal */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: white;
+            border-radius: 16px;
+            max-width: 900px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .modal-header {
+            padding: 20px;
+            border-bottom: 2px solid var(--light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            background: white;
+            z-index: 10;
+        }
+
+        .modal-header h2 {
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .modal-close {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: none;
+            background: var(--light);
+            cursor: pointer;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+
+        .modal-close:hover {
+            background: var(--danger);
+            color: white;
+        }
+
+        .modal-body {
+            padding: 20px;
+        }
+
+        .patient-header {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            padding: 20px;
+            background: var(--light);
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .patient-avatar-large {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        .patient-details h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .patient-details .info-row {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            color: var(--gray);
+        }
+
+        .patient-details .info-row span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-header {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--light);
+        }
+
+        .section-content {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .item-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 10px 15px;
+            background: var(--light);
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .item-row .item-name {
+            flex: 1;
+            font-weight: 500;
+        }
+
+        .item-row .item-date {
+            color: var(--gray);
+            font-size: 12px;
+        }
+
+        .item-row .item-status {
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .status-active { background: #dcfce7; color: #16a34a; }
+        .status-resolved { background: #dbeafe; color: #2563eb; }
+        .status-completed { background: #f3e8ff; color: #9333ea; }
+
+        .chart-container {
+            height: 300px;
+            margin-top: 10px;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: var(--gray);
+        }
+
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid var(--light);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .fhir-badge {
+            background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>
+            🏥 Synthea Medical Records
+            <span class="badge">REAL FHIR DATA</span>
+            <span class="fhir-badge">FHIR R4 Standard</span>
+        </h1>
+        <div class="subtitle">Cartelle mediche REALI generate da Synthea - Complete patient histories with diagnoses, medications, procedures</div>
+    </div>
+
+    <div class="container">
+        <!-- Stats Grid -->
+        <div class="stats-grid" id="stats-grid">
+            <div class="stat-card">
+                <div class="icon">👥</div>
+                <div class="value" id="total-patients">-</div>
+                <div class="label">Total Patients</div>
+            </div>
+            <div class="stat-card success">
+                <div class="icon">💚</div>
+                <div class="value" id="living-patients">-</div>
+                <div class="label">Living</div>
+            </div>
+            <div class="stat-card danger">
+                <div class="icon">⚰️</div>
+                <div class="value" id="deceased-patients">-</div>
+                <div class="label">Deceased</div>
+            </div>
+            <div class="stat-card">
+                <div class="icon">📊</div>
+                <div class="value" id="mortality-rate">-</div>
+                <div class="label">Mortality Rate</div>
+            </div>
+        </div>
+
+        <!-- Main Grid -->
+        <div class="main-grid">
+            <!-- Patients List -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>📋 Patient Records</h2>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search by name...">
+                    <select id="status-filter">
+                        <option value="">All Patients</option>
+                        <option value="living">Living Only</option>
+                        <option value="deceased">Deceased Only</option>
+                    </select>
+                    <button onclick="searchPatients()">🔍 Search</button>
+                </div>
+                <div class="patients-list" id="patients-list">
+                    <div class="loading"><div class="spinner"></div></div>
+                </div>
+            </div>
+
+            <!-- Top Conditions -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>🏥 Top Medical Conditions</h2>
+                </div>
+                <div class="condition-list" id="conditions-list">
+                    <div class="loading"><div class="spinner"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Charts Row -->
+        <div class="main-grid">
+            <div class="card">
+                <div class="card-header">
+                    <h2>📊 Conditions Distribution</h2>
+                </div>
+                <div class="chart-container">
+                    <canvas id="conditions-chart"></canvas>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <h2>💊 Top Medications</h2>
+                </div>
+                <div class="chart-container">
+                    <canvas id="medications-chart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Patient Modal -->
+    <div class="modal-overlay" id="patient-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>📋 Patient Medical Record</h2>
+                <button class="modal-close" onclick="closeModal()">×</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <div class="loading"><div class="spinner"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = '';  // Same origin
+        let conditionsChart = null;
+        let medicationsChart = null;
+
+        // Load initial data
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadStats();
+            await loadPatients();
+        });
+
+        async function loadStats() {
+            try {
+                const response = await fetch(`${API_BASE}/api/stats`);
+                const stats = await response.json();
+
+                document.getElementById('total-patients').textContent = stats.total;
+                document.getElementById('living-patients').textContent = stats.living;
+                document.getElementById('deceased-patients').textContent = stats.deceased;
+                document.getElementById('mortality-rate').textContent = `${stats.mortalityRate}%`;
+
+                renderConditionsList(stats.topConditions);
+                renderConditionsChart(stats.topConditions.slice(0, 10));
+                renderMedicationsChart(stats.topMedications.slice(0, 10));
+            } catch (error) {
+                console.error('Error loading stats:', error);
+            }
+        }
+
+        async function loadPatients(search = '', status = '') {
+            const listEl = document.getElementById('patients-list');
+            listEl.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
+
+            try {
+                let url = `${API_BASE}/api/patients?`;
+                if (search) url += `search=${encodeURIComponent(search)}&`;
+                if (status) url += `status=${status}`;
+
+                const response = await fetch(url);
+                const patients = await response.json();
+
+                if (patients.length === 0) {
+                    listEl.innerHTML = '<div class="empty-state">No patients found</div>';
+                    return;
+                }
+
+                listEl.innerHTML = patients.map(p => `
+                    <div class="patient-row" onclick="viewPatient('${p.id}')">
+                        <div class="avatar ${p.gender}">
+                            ${p.name.charAt(0)}
+                        </div>
+                        <div class="info">
+                            <div class="name">${p.name}</div>
+                            <div class="meta">${p.age} years • ${p.gender === 'male' ? 'Male' : 'Female'}</div>
+                        </div>
+                        <div class="stats">
+                            ${p.deceased ? '<span class="stat-badge deceased">DECEASED</span>' : ''}
+                            <span class="stat-badge conditions">${p.conditionsCount} conditions</span>
+                            <span class="stat-badge meds">${p.medicationsCount} meds</span>
+                        </div>
+                    </div>
+                `).join('');
+            } catch (error) {
+                listEl.innerHTML = '<div class="empty-state">Error loading patients</div>';
+            }
+        }
+
+        function renderConditionsList(conditions) {
+            const listEl = document.getElementById('conditions-list');
+            listEl.innerHTML = conditions.map(c => `
+                <div class="condition-item">
+                    <div class="name">${c.name}</div>
+                    <span class="count">${c.count}</span>
+                    <span class="percentage">${c.percentage}%</span>
+                </div>
+            `).join('');
+        }
+
+        function renderConditionsChart(conditions) {
+            const ctx = document.getElementById('conditions-chart').getContext('2d');
+            
+            if (conditionsChart) conditionsChart.destroy();
+            
+            conditionsChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: conditions.map(c => c.name.length > 25 ? c.name.substring(0, 25) + '...' : c.name),
+                    datasets: [{
+                        label: 'Patients',
+                        data: conditions.map(c => c.count),
+                        backgroundColor: 'rgba(37, 99, 235, 0.8)',
+                        borderRadius: 6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        y: { beginAtZero: true }
+                    }
+                }
+            });
+        }
+
+        function renderMedicationsChart(medications) {
+            const ctx = document.getElementById('medications-chart').getContext('2d');
+            
+            if (medicationsChart) medicationsChart.destroy();
+            
+            const colors = [
+                '#2563eb', '#7c3aed', '#db2777', '#dc2626', '#ea580c',
+                '#ca8a04', '#16a34a', '#0891b2', '#4f46e5', '#9333ea'
+            ];
+            
+            medicationsChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: medications.map(m => m.name.length > 20 ? m.name.substring(0, 20) + '...' : m.name),
+                    datasets: [{
+                        data: medications.map(m => m.count),
+                        backgroundColor: colors
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: { boxWidth: 12, font: { size: 11 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        function searchPatients() {
+            const search = document.getElementById('search-input').value;
+            const status = document.getElementById('status-filter').value;
+            loadPatients(search, status);
+        }
+
+        document.getElementById('search-input').addEventListener('keypress', e => {
+            if (e.key === 'Enter') searchPatients();
+        });
+
+        async function viewPatient(id) {
+            document.getElementById('patient-modal').classList.add('active');
+            const modalBody = document.getElementById('modal-body');
+            modalBody.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
+
+            try {
+                const response = await fetch(`${API_BASE}/api/patients/${id}`);
+                const patient = await response.json();
+                
+                modalBody.innerHTML = renderPatientDetails(patient);
+            } catch (error) {
+                modalBody.innerHTML = '<div class="empty-state">Error loading patient</div>';
+            }
+        }
+
+        function renderPatientDetails(p) {
+            const formatDate = (d) => d ? new Date(d).toLocaleDateString() : 'N/A';
+            
+            return `
+                <div class="patient-header">
+                    <div class="patient-avatar-large ${p.gender === 'male' ? 'male' : 'female'}" 
+                         style="background: ${p.gender === 'male' ? '#3b82f6' : '#ec4899'}">
+                        ${p.name.charAt(0)}
+                    </div>
+                    <div class="patient-details">
+                        <h3>${p.name} ${p.deceased ? '⚰️' : ''}</h3>
+                        <div class="info-row">
+                            <span>📅 Born: ${formatDate(p.birthDate)}</span>
+                            <span>🎂 Age: ${p.age} years</span>
+                            <span>⚧ ${p.gender === 'male' ? 'Male' : 'Female'}</span>
+                            <span>${p.deceased ? '⚰️ Deceased' : '💚 Living'}</span>
+                        </div>
+                        ${p.address ? `<div class="info-row" style="margin-top:8px">
+                            <span>📍 ${p.address.city || ''}, ${p.address.state || ''}</span>
+                        </div>` : ''}
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">🩺 Medical Conditions (${p.conditions.length})</div>
+                    <div class="section-content">
+                        ${p.conditions.length > 0 ? p.conditions.map(c => `
+                            <div class="item-row">
+                                <div class="item-name">${c.display || 'Unknown'}</div>
+                                <div class="item-date">${formatDate(c.onset)}</div>
+                                <span class="item-status ${c.status === 'active' ? 'status-active' : 'status-resolved'}">
+                                    ${c.status || 'unknown'}
+                                </span>
+                            </div>
+                        `).join('') : '<div class="empty-state">No conditions recorded</div>'}
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">💊 Medications (${p.medications.length})</div>
+                    <div class="section-content">
+                        ${p.medications.slice(0, 20).map(m => `
+                            <div class="item-row">
+                                <div class="item-name">${m.display || 'Unknown'}</div>
+                                <div class="item-date">${formatDate(m.authoredOn)}</div>
+                                <span class="item-status status-active">${m.status || 'active'}</span>
+                            </div>
+                        `).join('')}
+                        ${p.medications.length > 20 ? `<div class="empty-state">... and ${p.medications.length - 20} more</div>` : ''}
+                        ${p.medications.length === 0 ? '<div class="empty-state">No medications prescribed</div>' : ''}
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">🔬 Procedures (${p.procedures.length})</div>
+                    <div class="section-content">
+                        ${p.procedures.slice(0, 15).map(proc => `
+                            <div class="item-row">
+                                <div class="item-name">${proc.display || 'Unknown'}</div>
+                                <div class="item-date">${formatDate(proc.performedDateTime)}</div>
+                                <span class="item-status status-completed">${proc.status || 'completed'}</span>
+                            </div>
+                        `).join('')}
+                        ${p.procedures.length > 15 ? `<div class="empty-state">... and ${p.procedures.length - 15} more</div>` : ''}
+                        ${p.procedures.length === 0 ? '<div class="empty-state">No procedures recorded</div>' : ''}
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">💉 Immunizations (${p.immunizations.length})</div>
+                    <div class="section-content">
+                        ${p.immunizations.slice(0, 10).map(imm => `
+                            <div class="item-row">
+                                <div class="item-name">${imm.vaccine || 'Unknown'}</div>
+                                <div class="item-date">${formatDate(imm.date)}</div>
+                            </div>
+                        `).join('')}
+                        ${p.immunizations.length === 0 ? '<div class="empty-state">No immunizations recorded</div>' : ''}
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">🏨 Encounters (${p.encounters.length})</div>
+                    <div class="section-content">
+                        ${p.encounters.slice(0, 10).map(enc => `
+                            <div class="item-row">
+                                <div class="item-name">${enc.type || 'Unknown'}</div>
+                                <div class="item-date">${formatDate(enc.start)}</div>
+                                <span class="item-status status-completed">${enc.status || 'completed'}</span>
+                            </div>
+                        `).join('')}
+                        ${p.encounters.length > 10 ? `<div class="empty-state">... and ${p.encounters.length - 10} more</div>` : ''}
+                        ${p.encounters.length === 0 ? '<div class="empty-state">No encounters recorded</div>' : ''}
+                    </div>
+                </div>
+
+                <p style="text-align:center; color:var(--gray); font-size:12px; margin-top:20px;">
+                    📁 Source: ${p.filename} | Standard: FHIR R4 | Generator: Synthea
+                </p>
+            `;
+        }
+
+        function closeModal() {
+            document.getElementById('patient-modal').classList.remove('active');
+        }
+
+        // Close modal on overlay click
+        document.getElementById('patient-modal').addEventListener('click', e => {
+            if (e.target.classList.contains('modal-overlay')) closeModal();
+        });
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') closeModal();
+        });
+    </script>
+</body>
+</html>

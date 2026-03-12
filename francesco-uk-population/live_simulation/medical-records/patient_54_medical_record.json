@@ -1,0 +1,108 @@
+{
+  "personalInfo": {
+    "id": 54,
+    "firstName": "Mark",
+    "lastName": "Evans",
+    "age": 73,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000054",
+    "address": {
+      "street": "25 High Street",
+      "city": "London",
+      "postcode": "NW18 5XF",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "arthritis"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Flu (Annual)",
+        "date": "yearly",
+        "status": "current"
+      },
+      {
+        "vaccine": "Pneumonia",
+        "date": "65 years",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "occupation": "Retired",
+      "lifestyle": {
+        "exercise": "Moderate",
+        "diet": "Excellent",
+        "sleepHours": 6,
+        "stressLevel": "High",
+        "socialSupport": "Poor"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:57.430Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-04-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:08:57.461Z",
+      "cycle": 1,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.4190996191671535,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:57.430Z",
+    "lastUpdated": "2026-03-11T23:08:57.461Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

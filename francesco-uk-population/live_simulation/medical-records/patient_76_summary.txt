@@ -1,0 +1,33 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: John Brown
+NHS Number: NHS-0000000076
+Data di nascita: Invalid Date
+Età: 87 anni
+Sesso: Femmina
+Indirizzo: 6 High Street, London, NW11 1IW
+
+CONDIZIONI CRONICHE ATTIVE:
+• hypertension
+• heart disease
+• copd
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• smoking
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/08/2026 - Evento medico: disease_onset
+11/11/2026 - Evento medico: disease_onset
+11/03/2027 - Evento medico: disease_onset
+11/08/2027 - Decesso - causa: copd
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

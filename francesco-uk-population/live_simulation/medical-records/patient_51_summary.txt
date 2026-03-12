@@ -1,0 +1,28 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Paul Johnson
+NHS Number: NHS-0000000051
+Data di nascita: Invalid Date
+Età: 59 anni
+Sesso: Maschio
+Indirizzo: 134 High Street, London, W1 6CB
+
+CONDIZIONI CRONICHE ATTIVE:
+Nessuna
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• smoking
+• alcohol excess
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

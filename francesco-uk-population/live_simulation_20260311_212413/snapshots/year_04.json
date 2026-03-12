@@ -1,0 +1,5512 @@
+{
+  "year": 4,
+  "cycle": 48,
+  "date": "2030-03-11T00:00:00.000Z",
+  "statistics": {
+    "totalPopulation": 103,
+    "livingPopulation": 92,
+    "deaths": 11,
+    "averageAge": 39.84782608695652,
+    "diseasePrevalence": {
+      "type2_diabetes": 17,
+      "hypertension": 30,
+      "arthritis": 17,
+      "obesity": 19,
+      "depression": 14,
+      "cancer": 3,
+      "anxiety": 7,
+      "ibs": 5,
+      "heart_disease": 3,
+      "eczema": 6,
+      "adhd": 2,
+      "copd": 3,
+      "dementia": 1,
+      "asthma": 4,
+      "pneumonia": 1
+    },
+    "genderDistribution": {
+      "male": 36,
+      "female": 56
+    }
+  },
+  "population": [
+    {
+      "id": 1,
+      "nhsNumber": "102055757",
+      "firstName": "William",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "1966-03-15",
+      "age": 64,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 33374,
+      "region": "London",
+      "postcode": "E1 47ON",
+      "mortalityRisk": 0.0128,
+      "birthRisk": 0.0008,
+      "registrationDate": "2021-04-01",
+      "lastUpdated": "2026-03-11T20:54:05.264Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "High Street Medical",
+        "code": "E1 488",
+        "address": "92 High Street, E1 47ON"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Brown"
+        },
+        "relationship": "Child",
+        "phone": "07740069716"
+      },
+      "status": "alive",
+      "ageInMonths": 768,
+      "conditions": [
+        "type2_diabetes",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 15,
+          "severity": 0.6712176487372858,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 40,
+          "severity": 0.35729004657862423,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 2,
+      "nhsNumber": "564388095",
+      "firstName": "Paul",
+      "lastName": "Thomas",
+      "gender": "F",
+      "dateOfBirth": "1962-09-13",
+      "age": 68,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 23619,
+      "region": "Yorkshire",
+      "postcode": "DN1 46WQ",
+      "mortalityRisk": 0.0128,
+      "birthRisk": 0.0008,
+      "registrationDate": "2023-10-21",
+      "lastUpdated": "2026-03-11T20:54:05.265Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "The Surgery",
+        "code": "DN1389",
+        "address": "199 High Street, DN1 46WQ"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Robert",
+          "last": "Thomas"
+        },
+        "relationship": "Partner",
+        "phone": "07763692522"
+      },
+      "status": "alive",
+      "ageInMonths": 816,
+      "conditions": [
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 7,
+          "severity": 0.32657644785873485,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 3,
+      "nhsNumber": "619028959",
+      "firstName": "William",
+      "lastName": "Brown",
+      "gender": "F",
+      "dateOfBirth": "1954-02-13",
+      "age": 76,
+      "ageGroup": "70-79",
+      "ethnicity": "White British",
+      "income": 26613,
+      "region": "Yorkshire",
+      "postcode": "HU1 23KL",
+      "mortalityRisk": 0.032,
+      "birthRisk": 0.0008,
+      "registrationDate": "2021-07-01",
+      "lastUpdated": "2026-03-11T20:54:05.265Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Medical Centre",
+        "code": "HU1916",
+        "address": "160 High Street, HU1 23KL"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Evans"
+        },
+        "relationship": "Child",
+        "phone": "01205421101"
+      },
+      "status": "alive",
+      "ageInMonths": 912,
+      "conditions": [
+        "arthritis",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 3,
+          "severity": 0.6295187218898074,
+          "progression": 1
+        },
+        "hypertension": {
+          "onset": 19,
+          "severity": 0.5401958727195967,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.02,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 4,
+      "nhsNumber": "897587471",
+      "firstName": "Mark",
+      "lastName": "Evans",
+      "gender": "M",
+      "dateOfBirth": "1961-07-27",
+      "age": 66,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 44763,
+      "region": "South East",
+      "postcode": "HP1 50IT",
+      "mortalityRisk": 0.032,
+      "birthRisk": 0,
+      "registrationDate": "2025-12-08",
+      "lastUpdated": "2026-03-11T20:54:05.265Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "HP1860",
+        "address": "118 High Street, HP1 50IT"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Evans"
+        },
+        "relationship": "Parent",
+        "phone": "01970688405"
+      },
+      "status": "deceased",
+      "ageInMonths": 801,
+      "conditions": [
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 7,
+          "severity": 0.4790351452803693,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.02,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "dateOfDeath": "2027-12-11T00:00:00.000Z",
+      "deathCause": "hypertension"
+    },
+    {
+      "id": 5,
+      "nhsNumber": "950667226",
+      "firstName": "Amit",
+      "lastName": "Patel",
+      "gender": "M",
+      "dateOfBirth": "1958-06-20",
+      "age": 72,
+      "ageGroup": "60-69",
+      "ethnicity": "Indian",
+      "income": 35101,
+      "region": "South East",
+      "postcode": "HP1 54RM",
+      "mortalityRisk": 0.032,
+      "birthRisk": 0,
+      "registrationDate": "2017-12-23",
+      "lastUpdated": "2026-03-11T20:54:05.265Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "HP1212",
+        "address": "105 High Street, HP1 54RM"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Mark",
+          "last": "Williams"
+        },
+        "relationship": "Child",
+        "phone": "01119903626"
+      },
+      "status": "alive",
+      "ageInMonths": 864,
+      "conditions": [
+        "arthritis",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 23,
+          "severity": 0.59152774643098,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 26,
+          "severity": 0.5387948894521746,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.02,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 6,
+      "nhsNumber": "638692009",
+      "firstName": "Ali",
+      "lastName": "Chaudhry",
+      "gender": "M",
+      "dateOfBirth": "1985-07-13",
+      "age": 45,
+      "ageGroup": "40-49",
+      "ethnicity": "Pakistani",
+      "income": 33546,
+      "region": "Wales",
+      "postcode": "CF1 25TI",
+      "mortalityRisk": 0.0018,
+      "birthRisk": 0,
+      "registrationDate": "2019-08-13",
+      "lastUpdated": "2026-03-11T20:54:05.265Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Family Practice",
+        "code": "CF1328",
+        "address": "163 High Street, CF1 25TI"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "David",
+          "last": "Jones"
+        },
+        "relationship": "Parent",
+        "phone": "01248385816"
+      },
+      "status": "alive",
+      "ageInMonths": 540,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 7,
+      "nhsNumber": "752839552",
+      "firstName": "Paul",
+      "lastName": "Brown",
+      "gender": "M",
+      "dateOfBirth": "1962-03-20",
+      "age": 65,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 69890,
+      "region": "North East",
+      "postcode": "DH1 95JH",
+      "mortalityRisk": 0.0128,
+      "birthRisk": 0,
+      "registrationDate": "2026-06-18",
+      "lastUpdated": "2026-03-11T20:54:05.265Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "DH1534",
+        "address": "180 High Street, DH1 95JH"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Jones"
+        },
+        "relationship": "Child",
+        "phone": "01639861394"
+      },
+      "status": "deceased",
+      "ageInMonths": 791,
+      "conditions": [
+        "heart_disease",
+        "arthritis",
+        "copd",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "heart_disease": {
+          "onset": 1,
+          "severity": 0.41979245786159725,
+          "progression": 0
+        },
+        "arthritis": {
+          "onset": 2,
+          "severity": 0.3436992057373745,
+          "progression": 0
+        },
+        "copd": {
+          "onset": 17,
+          "severity": 0.6672819256626925,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 21,
+          "severity": 0.3790033887466447,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": true,
+        "alcohol_excess": true,
+        "sedentary": false
+      },
+      "dateOfDeath": "2028-02-11T00:00:00.000Z",
+      "deathCause": "copd"
+    },
+    {
+      "id": 8,
+      "nhsNumber": "649061963",
+      "firstName": "William",
+      "lastName": "Thomas",
+      "gender": "F",
+      "dateOfBirth": "1989-04-01",
+      "age": 41,
+      "ageGroup": "30-39",
+      "ethnicity": "Other Asian",
+      "income": 12431,
+      "region": "South East",
+      "postcode": "SL1 55BW",
+      "mortalityRisk": 0.0018,
+      "birthRisk": 0.0674,
+      "registrationDate": "2018-10-24",
+      "lastUpdated": "2026-03-11T20:54:05.265Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Family Practice",
+        "code": "SL1753",
+        "address": "79 High Street, SL1 55BW"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Andrew",
+          "last": "Williams"
+        },
+        "relationship": "Sibling",
+        "phone": "07189892261"
+      },
+      "status": "alive",
+      "ageInMonths": 492,
+      "conditions": [
+        "obesity"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 10,
+          "severity": 0.3801636578117819,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 9,
+      "nhsNumber": "824331881",
+      "firstName": "James",
+      "lastName": "Johnson",
+      "gender": "F",
+      "dateOfBirth": "1983-12-17",
+      "age": 47,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 16301,
+      "region": "Northern Ireland",
+      "postcode": "BT2 80LV",
+      "mortalityRisk": 0.0045000000000000005,
+      "birthRisk": 0.0156,
+      "registrationDate": "2022-06-27",
+      "lastUpdated": "2026-03-11T20:54:05.265Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "BT2874",
+        "address": "188 High Street, BT2 80LV"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Johnson"
+        },
+        "relationship": "Sibling",
+        "phone": "07145100391"
+      },
+      "status": "alive",
+      "ageInMonths": 564,
+      "conditions": [
+        "depression",
+        "hypertension",
+        "cancer"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 13,
+          "severity": 0.39807923621533486,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 27,
+          "severity": 0.49408037692252144,
+          "progression": 0
+        },
+        "cancer": {
+          "onset": 43,
+          "severity": 0.8341555481055724,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 10,
+      "nhsNumber": "298617209",
+      "firstName": "John",
+      "lastName": "Davies",
+      "gender": "F",
+      "dateOfBirth": "1980-07-06",
+      "age": 50,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 25007,
+      "region": "North East",
+      "postcode": "DL1 14KU",
+      "mortalityRisk": 0.0018,
+      "birthRisk": 0.0008,
+      "registrationDate": "2017-09-05",
+      "lastUpdated": "2026-03-11T20:54:05.265Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Riverside Practice",
+        "code": "DL1971",
+        "address": "93 High Street, DL1 14KU"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "David",
+          "last": "Thomas"
+        },
+        "relationship": "Child",
+        "phone": "07790132879"
+      },
+      "status": "alive",
+      "ageInMonths": 600,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 11,
+      "nhsNumber": "479757571",
+      "firstName": "James",
+      "lastName": "Thomas",
+      "gender": "M",
+      "dateOfBirth": "1984-05-04",
+      "age": 46,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 21878,
+      "region": "North West",
+      "postcode": "L1 11BM",
+      "mortalityRisk": 0.003,
+      "birthRisk": 0,
+      "registrationDate": "2021-11-01",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "L1 350",
+        "address": "35 High Street, L1 11BM"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Robert",
+          "last": "Johnson"
+        },
+        "relationship": "Parent",
+        "phone": "07172961697"
+      },
+      "status": "alive",
+      "ageInMonths": 552,
+      "conditions": [
+        "arthritis",
+        "type2_diabetes"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 8,
+          "severity": 0.3486517329196326,
+          "progression": 0
+        },
+        "type2_diabetes": {
+          "onset": 12,
+          "severity": 0.3292384041226634,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 12,
+      "nhsNumber": "730242169",
+      "firstName": "James",
+      "lastName": "Smith",
+      "gender": "F",
+      "dateOfBirth": "1994-06-05",
+      "age": 36,
+      "ageGroup": "30-39",
+      "ethnicity": "White British",
+      "income": 55000,
+      "region": "Yorkshire",
+      "postcode": "HU1 46JD",
+      "mortalityRisk": 0.0007,
+      "birthRisk": 0.1153,
+      "registrationDate": "2024-06-26",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "The Surgery",
+        "code": "HU1914",
+        "address": "121 High Street, HU1 46JD"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Mark",
+          "last": "Evans"
+        },
+        "relationship": "Spouse",
+        "phone": "01447212141"
+      },
+      "status": "alive",
+      "ageInMonths": 432,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 13,
+      "nhsNumber": "967698616",
+      "firstName": "Paul",
+      "lastName": "Williams",
+      "gender": "M",
+      "dateOfBirth": "2000-08-25",
+      "age": 30,
+      "ageGroup": "20-29",
+      "ethnicity": "Other Asian",
+      "income": 43816,
+      "region": "West Midlands",
+      "postcode": "B1 1SB",
+      "mortalityRisk": 0.00096,
+      "birthRisk": 0,
+      "registrationDate": "2021-07-11",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Riverside Practice",
+        "code": "B1 916",
+        "address": "183 High Street, B1 1SB"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Williams"
+        },
+        "relationship": "Sibling",
+        "phone": "01423107404"
+      },
+      "status": "alive",
+      "ageInMonths": 360,
+      "conditions": [
+        "depression"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 40,
+          "severity": 0.4048645076922947,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 14,
+      "nhsNumber": "327001498",
+      "firstName": "Paul",
+      "lastName": "Jones",
+      "gender": "M",
+      "dateOfBirth": "2020-03-19",
+      "age": 10,
+      "ageGroup": "0-9",
+      "ethnicity": "White British",
+      "income": 75244,
+      "region": "East Midlands",
+      "postcode": "DE1 26HJ",
+      "mortalityRisk": 0.0004,
+      "birthRisk": 0,
+      "registrationDate": "2018-12-22",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "DE1155",
+        "address": "157 High Street, DE1 26HJ"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "David",
+          "last": "Wilson"
+        },
+        "relationship": "Partner",
+        "phone": "07305267326"
+      },
+      "status": "alive",
+      "ageInMonths": 120,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 15,
+      "nhsNumber": "807966007",
+      "firstName": "Richard",
+      "lastName": "Williams",
+      "gender": "F",
+      "dateOfBirth": "2004-08-16",
+      "age": 26,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 18975,
+      "region": "East of England",
+      "postcode": "CM1 62MU",
+      "mortalityRisk": 0.0006500000000000001,
+      "birthRisk": 0.0412,
+      "registrationDate": "2020-12-04",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Medical Centre",
+        "code": "CM1149",
+        "address": "72 High Street, CM1 62MU"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Robert",
+          "last": "Davies"
+        },
+        "relationship": "Sibling",
+        "phone": "07656381398"
+      },
+      "status": "alive",
+      "ageInMonths": 312,
+      "conditions": [
+        "obesity",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 14,
+          "severity": 0.2901885547716813,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 29,
+          "severity": 0.17677194293413337,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 16,
+      "nhsNumber": "420848195",
+      "firstName": "James",
+      "lastName": "Wilson",
+      "gender": "F",
+      "dateOfBirth": "1945-11-07",
+      "age": 83,
+      "ageGroup": "80+",
+      "ethnicity": "White British",
+      "income": 78084,
+      "region": "West Midlands",
+      "postcode": "B1 58ZI",
+      "mortalityRisk": 0.15,
+      "birthRisk": 0.0008,
+      "registrationDate": "2022-05-16",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "B1 880",
+        "address": "30 High Street, B1 58ZI"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Taylor"
+        },
+        "relationship": "Sibling",
+        "phone": "07804405303"
+      },
+      "status": "deceased",
+      "ageInMonths": 1002,
+      "conditions": [
+        "arthritis",
+        "hypertension",
+        "dementia"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 8,
+          "severity": 0.5910736076699367,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 9,
+          "severity": 0.6509370190490535,
+          "progression": 0
+        },
+        "dementia": {
+          "onset": 15,
+          "severity": 0.48057021698920743,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.06,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "dateOfDeath": "2028-09-11T00:00:00.000Z",
+      "deathCause": "dementia"
+    },
+    {
+      "id": 17,
+      "nhsNumber": "256208374",
+      "firstName": "Paul",
+      "lastName": "Davies",
+      "gender": "F",
+      "dateOfBirth": "1989-08-07",
+      "age": 41,
+      "ageGroup": "30-39",
+      "ethnicity": "White British",
+      "income": 33940,
+      "region": "Wales",
+      "postcode": "LL1 70XI",
+      "mortalityRisk": 0.003,
+      "birthRisk": 0.0674,
+      "registrationDate": "2026-10-18",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "High Street Medical",
+        "code": "LL1185",
+        "address": "106 High Street, LL1 70XI"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Richard",
+          "last": "Jones"
+        },
+        "relationship": "Partner",
+        "phone": "07951502705"
+      },
+      "status": "alive",
+      "ageInMonths": 492,
+      "conditions": [
+        "depression",
+        "arthritis",
+        "type2_diabetes"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 40,
+          "severity": 0.5492606175884912,
+          "progression": 0
+        },
+        "arthritis": {
+          "onset": 40,
+          "severity": 0.4055846348460339,
+          "progression": 0
+        },
+        "type2_diabetes": {
+          "onset": 48,
+          "severity": 0.5972231618431728,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 18,
+      "nhsNumber": "639284114",
+      "firstName": "John",
+      "lastName": "Thomas",
+      "gender": "M",
+      "dateOfBirth": "1968-12-18",
+      "age": 62,
+      "ageGroup": "50-59",
+      "ethnicity": "White British",
+      "income": 17294,
+      "region": "North West",
+      "postcode": "L1 44BV",
+      "mortalityRisk": 0.0128,
+      "birthRisk": 0,
+      "registrationDate": "2023-01-07",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "L1 707",
+        "address": "133 High Street, L1 44BV"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Wilson"
+        },
+        "relationship": "Spouse",
+        "phone": "01435971325"
+      },
+      "status": "alive",
+      "ageInMonths": 744,
+      "conditions": [
+        "depression",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 14,
+          "severity": 0.6001787335993157,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 41,
+          "severity": 0.5794654417317517,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 19,
+      "nhsNumber": "249602847",
+      "firstName": "Andrew",
+      "lastName": "Smith",
+      "gender": "F",
+      "dateOfBirth": "1991-09-26",
+      "age": 39,
+      "ageGroup": "30-39",
+      "ethnicity": "White British",
+      "income": 57842,
+      "region": "West Midlands",
+      "postcode": "WV1 17VM",
+      "mortalityRisk": 0.0015,
+      "birthRisk": 0.0674,
+      "registrationDate": "2023-01-23",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "WV1572",
+        "address": "41 High Street, WV1 17VM"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Brown"
+        },
+        "relationship": "Partner",
+        "phone": "01620758661"
+      },
+      "status": "alive",
+      "ageInMonths": 468,
+      "conditions": [
+        "type2_diabetes",
+        "obesity",
+        "anxiety",
+        "ibs"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 17,
+          "severity": 0.27522159066129104,
+          "progression": 0
+        },
+        "obesity": {
+          "onset": 29,
+          "severity": 0.3490877983574587,
+          "progression": 0
+        },
+        "anxiety": {
+          "onset": 41,
+          "severity": 0.23431274680526215,
+          "progression": 0
+        },
+        "ibs": {
+          "onset": 41,
+          "severity": 0.17286553430386228,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 20,
+      "nhsNumber": "701820531",
+      "firstName": "Michael",
+      "lastName": "Williams",
+      "gender": "F",
+      "dateOfBirth": "1972-10-17",
+      "age": 58,
+      "ageGroup": "50-59",
+      "ethnicity": "White British",
+      "income": 41898,
+      "region": "Yorkshire",
+      "postcode": "LS1 11TZ",
+      "mortalityRisk": 0.0075,
+      "birthRisk": 0.0008,
+      "registrationDate": "2023-03-04",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "LS1785",
+        "address": "188 High Street, LS1 11TZ"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "David",
+          "last": "Evans"
+        },
+        "relationship": "Parent",
+        "phone": "01104386240"
+      },
+      "status": "alive",
+      "ageInMonths": 696,
+      "conditions": [
+        "heart_disease"
+      ],
+      "diseaseStates": {
+        "heart_disease": {
+          "onset": 34,
+          "severity": 0.42900043925447345,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 21,
+      "nhsNumber": "528277985",
+      "firstName": "James",
+      "lastName": "Davies",
+      "gender": "F",
+      "dateOfBirth": "1960-01-19",
+      "age": 70,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 39545,
+      "region": "Wales",
+      "postcode": "SA1 7FK",
+      "mortalityRisk": 0.024,
+      "birthRisk": 0.0008,
+      "registrationDate": "2026-06-24",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "SA1674",
+        "address": "194 High Street, SA1 7FK"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Thomas"
+        },
+        "relationship": "Sibling",
+        "phone": "01294531448"
+      },
+      "status": "alive",
+      "ageInMonths": 840,
+      "conditions": [
+        "hypertension",
+        "type2_diabetes",
+        "arthritis"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 4,
+          "severity": 0.4908118351897506,
+          "progression": 0
+        },
+        "type2_diabetes": {
+          "onset": 34,
+          "severity": 0.46313989841090836,
+          "progression": 0
+        },
+        "arthritis": {
+          "onset": 47,
+          "severity": 0.5630730741418799,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.02,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": true,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 22,
+      "nhsNumber": "798143621",
+      "firstName": "Arjun",
+      "lastName": "Agarwal",
+      "gender": "F",
+      "dateOfBirth": "1975-12-06",
+      "age": 55,
+      "ageGroup": "50-59",
+      "ethnicity": "Indian",
+      "income": 47556,
+      "region": "Yorkshire",
+      "postcode": "DN1 13ZB",
+      "mortalityRisk": 0.006,
+      "birthRisk": 0.0008,
+      "registrationDate": "2017-07-11",
+      "lastUpdated": "2026-03-11T20:54:05.266Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "High Street Medical",
+        "code": "DN1352",
+        "address": "164 High Street, DN1 13ZB"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "James",
+          "last": "Jones"
+        },
+        "relationship": "Spouse",
+        "phone": "01409891822"
+      },
+      "status": "alive",
+      "ageInMonths": 660,
+      "conditions": [
+        "type2_diabetes"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 43,
+          "severity": 0.4051626553189251,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 23,
+      "nhsNumber": "755315965",
+      "firstName": "William",
+      "lastName": "Jones",
+      "gender": "M",
+      "dateOfBirth": "1955-01-17",
+      "age": 75,
+      "ageGroup": "70-79",
+      "ethnicity": "White British",
+      "income": 21957,
+      "region": "North West",
+      "postcode": "M1 5EC",
+      "mortalityRisk": 0.044000000000000004,
+      "birthRisk": 0,
+      "registrationDate": "2020-04-04",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Community Surgery",
+        "code": "M1 097",
+        "address": "173 High Street, M1 5EC"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Davies"
+        },
+        "relationship": "Parent",
+        "phone": "01524445731"
+      },
+      "status": "alive",
+      "ageInMonths": 900,
+      "conditions": [
+        "arthritis",
+        "hypertension",
+        "type2_diabetes"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 3,
+          "severity": 0.6526552773119753,
+          "progression": 1
+        },
+        "hypertension": {
+          "onset": 41,
+          "severity": 0.3748704597065661,
+          "progression": 0
+        },
+        "type2_diabetes": {
+          "onset": 46,
+          "severity": 0.411288475650745,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.02,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 24,
+      "nhsNumber": "822579289",
+      "firstName": "Mark",
+      "lastName": "Taylor",
+      "gender": "F",
+      "dateOfBirth": "1931-07-14",
+      "age": 99,
+      "ageGroup": "80+",
+      "ethnicity": "Other White",
+      "income": 24766,
+      "region": "North West",
+      "postcode": "PR1 86LN",
+      "mortalityRisk": 0.27,
+      "birthRisk": 0.0008,
+      "registrationDate": "2026-10-10",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "PR1325",
+        "address": "63 High Street, PR1 86LN"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Wilson"
+        },
+        "relationship": "Child",
+        "phone": "01702228165"
+      },
+      "status": "deceased",
+      "ageInMonths": 1188,
+      "conditions": [
+        "copd",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "copd": {
+          "onset": 4,
+          "severity": 0.797217177032634,
+          "progression": 1
+        },
+        "hypertension": {
+          "onset": 47,
+          "severity": 0.5483386464683783,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.15,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "dateOfDeath": "2030-03-11T00:00:00.000Z",
+      "deathCause": "copd"
+    },
+    {
+      "id": 25,
+      "nhsNumber": "665809705",
+      "firstName": "Robert",
+      "lastName": "Thomas",
+      "gender": "F",
+      "dateOfBirth": "2008-11-16",
+      "age": 22,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 46420,
+      "region": "North West",
+      "postcode": "L1 25WU",
+      "mortalityRisk": 0.0006,
+      "birthRisk": 0.0087,
+      "registrationDate": "2017-03-21",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Family Practice",
+        "code": "L1 155",
+        "address": "87 High Street, L1 25WU"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Williams"
+        },
+        "relationship": "Sibling",
+        "phone": "07115356348"
+      },
+      "status": "alive",
+      "ageInMonths": 264,
+      "conditions": [
+        "obesity"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 41,
+          "severity": 0.21434436015565048,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": true,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 26,
+      "nhsNumber": "882486758",
+      "firstName": "Paul",
+      "lastName": "Brown",
+      "gender": "M",
+      "dateOfBirth": "2025-01-24",
+      "age": 5,
+      "ageGroup": "0-9",
+      "ethnicity": "White British",
+      "income": 28382,
+      "region": "South West",
+      "postcode": "BS1 9LP",
+      "mortalityRisk": 0.0004,
+      "birthRisk": 0,
+      "registrationDate": "2018-03-11",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "BS1238",
+        "address": "200 High Street, BS1 9LP"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Mark",
+          "last": "Williams"
+        },
+        "relationship": "Child",
+        "phone": "07297846140"
+      },
+      "status": "alive",
+      "ageInMonths": 60,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 27,
+      "nhsNumber": "364173710",
+      "firstName": "Mark",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "1991-09-12",
+      "age": 39,
+      "ageGroup": "30-39",
+      "ethnicity": "White British",
+      "income": 91573,
+      "region": "North West",
+      "postcode": "PR1 54HL",
+      "mortalityRisk": 0.0018,
+      "birthRisk": 0.0674,
+      "registrationDate": "2021-03-05",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "PR1553",
+        "address": "104 High Street, PR1 54HL"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Richard",
+          "last": "Brown"
+        },
+        "relationship": "Friend",
+        "phone": "07659648491"
+      },
+      "status": "alive",
+      "ageInMonths": 468,
+      "conditions": [
+        "obesity"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 35,
+          "severity": 0.2705768813649769,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 28,
+      "nhsNumber": "920835680",
+      "firstName": "David",
+      "lastName": "Brown",
+      "gender": "F",
+      "dateOfBirth": "1953-12-15",
+      "age": 77,
+      "ageGroup": "70-79",
+      "ethnicity": "White British",
+      "income": 36078,
+      "region": "South East",
+      "postcode": "GU1 51SG",
+      "mortalityRisk": 0.044000000000000004,
+      "birthRisk": 0.0008,
+      "registrationDate": "2025-07-20",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "The Surgery",
+        "code": "GU1410",
+        "address": "185 High Street, GU1 51SG"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Taylor"
+        },
+        "relationship": "Parent",
+        "phone": "01326233196"
+      },
+      "status": "alive",
+      "ageInMonths": 924,
+      "conditions": [
+        "arthritis",
+        "hypertension",
+        "type2_diabetes"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 22,
+          "severity": 0.4615196095116191,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 33,
+          "severity": 0.5917765820320742,
+          "progression": 0
+        },
+        "type2_diabetes": {
+          "onset": 41,
+          "severity": 0.6240672430677312,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.02,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 29,
+      "nhsNumber": "395787700",
+      "firstName": "James",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "2015-07-08",
+      "age": 15,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 17147,
+      "region": "East of England",
+      "postcode": "CB1 26BL",
+      "mortalityRisk": 0.0002,
+      "birthRisk": 0,
+      "registrationDate": "2020-09-20",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "CB1893",
+        "address": "44 High Street, CB1 26BL"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Davies"
+        },
+        "relationship": "Sibling",
+        "phone": "07905560769"
+      },
+      "status": "alive",
+      "ageInMonths": 180,
+      "conditions": [
+        "eczema"
+      ],
+      "diseaseStates": {
+        "eczema": {
+          "onset": 3,
+          "severity": 0.10256740213945355,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 30,
+      "nhsNumber": "749411489",
+      "firstName": "Richard",
+      "lastName": "Williams",
+      "gender": "F",
+      "dateOfBirth": "1992-02-11",
+      "age": 38,
+      "ageGroup": "30-39",
+      "ethnicity": "Other White",
+      "income": 31812,
+      "region": "Scotland",
+      "postcode": "EH1 85QV",
+      "mortalityRisk": 0.0010400000000000001,
+      "birthRisk": 0.1153,
+      "registrationDate": "2019-01-25",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "EH1152",
+        "address": "132 High Street, EH1 85QV"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Johnson"
+        },
+        "relationship": "Friend",
+        "phone": "07428254773"
+      },
+      "status": "alive",
+      "ageInMonths": 456,
+      "conditions": [
+        "depression",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 19,
+          "severity": 0.5395863484135148,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 32,
+          "severity": 0.16827203991853115,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 31,
+      "nhsNumber": "300835357",
+      "firstName": "Robert",
+      "lastName": "Johnson",
+      "gender": "F",
+      "dateOfBirth": "1995-11-07",
+      "age": 35,
+      "ageGroup": "30-39",
+      "ethnicity": "White British",
+      "income": 108566,
+      "region": "Wales",
+      "postcode": "NP1 37SS",
+      "mortalityRisk": 0.00096,
+      "birthRisk": 0.1153,
+      "registrationDate": "2020-02-03",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Medical Centre",
+        "code": "NP1720",
+        "address": "5 High Street, NP1 37SS"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Evans"
+        },
+        "relationship": "Spouse",
+        "phone": "07221778408"
+      },
+      "status": "alive",
+      "ageInMonths": 420,
+      "conditions": [
+        "obesity",
+        "depression"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 10,
+          "severity": 0.36978693146247865,
+          "progression": 0
+        },
+        "depression": {
+          "onset": 16,
+          "severity": 0.36377598091434027,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 32,
+      "nhsNumber": "602805067",
+      "firstName": "Robert",
+      "lastName": "Williams",
+      "gender": "F",
+      "dateOfBirth": "1966-07-28",
+      "age": 64,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 17714,
+      "region": "London",
+      "postcode": "N1 41NY",
+      "mortalityRisk": 0.0128,
+      "birthRisk": 0.0008,
+      "registrationDate": "2019-09-06",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "N1 441",
+        "address": "75 High Street, N1 41NY"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Andrew",
+          "last": "Johnson"
+        },
+        "relationship": "Partner",
+        "phone": "01753894251"
+      },
+      "status": "alive",
+      "ageInMonths": 768,
+      "conditions": [
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 14,
+          "severity": 0.33891358209563616,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 33,
+      "nhsNumber": "422218398",
+      "firstName": "David",
+      "lastName": "Thomas",
+      "gender": "M",
+      "dateOfBirth": "2004-02-17",
+      "age": 26,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 12953,
+      "region": "North West",
+      "postcode": "L1 57CK",
+      "mortalityRisk": 0.0006,
+      "birthRisk": 0,
+      "registrationDate": "2023-06-22",
+      "lastUpdated": "2026-03-11T20:54:05.267Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "High Street Medical",
+        "code": "L1 715",
+        "address": "158 High Street, L1 57CK"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Taylor"
+        },
+        "relationship": "Partner",
+        "phone": "01592786486"
+      },
+      "status": "alive",
+      "ageInMonths": 312,
+      "conditions": [
+        "depression",
+        "type2_diabetes",
+        "obesity"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 1,
+          "severity": 0.33429972819762754,
+          "progression": 0
+        },
+        "type2_diabetes": {
+          "onset": 4,
+          "severity": 0.3531782676441454,
+          "progression": 0
+        },
+        "obesity": {
+          "onset": 16,
+          "severity": 0.23343965776013187,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 34,
+      "nhsNumber": "500998419",
+      "firstName": "John",
+      "lastName": "Smith",
+      "gender": "M",
+      "dateOfBirth": "2006-05-18",
+      "age": 24,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 14024,
+      "region": "West Midlands",
+      "postcode": "CV1 4MD",
+      "mortalityRisk": 0.0005,
+      "birthRisk": 0,
+      "registrationDate": "2020-03-25",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "CV1399",
+        "address": "79 High Street, CV1 4MD"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Johnson"
+        },
+        "relationship": "Friend",
+        "phone": "07330681483"
+      },
+      "status": "alive",
+      "ageInMonths": 288,
+      "conditions": [
+        "ibs"
+      ],
+      "diseaseStates": {
+        "ibs": {
+          "onset": 10,
+          "severity": 0.19920463064304506,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 35,
+      "nhsNumber": "440181740",
+      "firstName": "James",
+      "lastName": "Taylor",
+      "gender": "M",
+      "dateOfBirth": "1965-03-20",
+      "age": 64,
+      "ageGroup": "60-69",
+      "ethnicity": "Other White",
+      "income": 28916,
+      "region": "Yorkshire",
+      "postcode": "HD1 24AU",
+      "mortalityRisk": 0.0224,
+      "birthRisk": 0,
+      "registrationDate": "2021-04-14",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Medical Centre",
+        "code": "HD1338",
+        "address": "182 High Street, HD1 24AU"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Andrew",
+          "last": "Brown"
+        },
+        "relationship": "Partner",
+        "phone": "01586694391"
+      },
+      "status": "deceased",
+      "ageInMonths": 769,
+      "conditions": [
+        "copd",
+        "type2_diabetes",
+        "hypertension",
+        "heart_disease"
+      ],
+      "diseaseStates": {
+        "copd": {
+          "onset": 6,
+          "severity": 0.6558706676240609,
+          "progression": 0
+        },
+        "type2_diabetes": {
+          "onset": 17,
+          "severity": 0.513596940296963,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 34,
+          "severity": 0.33531038243780614,
+          "progression": 0
+        },
+        "heart_disease": {
+          "onset": 34,
+          "severity": 0.6280132709300228,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "dateOfDeath": "2029-04-11T00:00:00.000Z",
+      "deathCause": "heart_disease"
+    },
+    {
+      "id": 36,
+      "nhsNumber": "341062618",
+      "firstName": "William",
+      "lastName": "Jones",
+      "gender": "F",
+      "dateOfBirth": "1982-06-10",
+      "age": 48,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 66329,
+      "region": "North West",
+      "postcode": "PR1 82EC",
+      "mortalityRisk": 0.0018,
+      "birthRisk": 0.0156,
+      "registrationDate": "2020-02-09",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "PR1177",
+        "address": "191 High Street, PR1 82EC"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Thomas"
+        },
+        "relationship": "Spouse",
+        "phone": "01735445796"
+      },
+      "status": "alive",
+      "ageInMonths": 576,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 37,
+      "nhsNumber": "877733770",
+      "firstName": "James",
+      "lastName": "Thomas",
+      "gender": "F",
+      "dateOfBirth": "2021-03-03",
+      "age": 9,
+      "ageGroup": "0-9",
+      "ethnicity": "White British",
+      "income": 24896,
+      "region": "North West",
+      "postcode": "BL1 28AY",
+      "mortalityRisk": 0.0004,
+      "birthRisk": 0,
+      "registrationDate": "2021-03-04",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Riverside Practice",
+        "code": "BL1959",
+        "address": "47 High Street, BL1 28AY"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Davies"
+        },
+        "relationship": "Friend",
+        "phone": "01995413987"
+      },
+      "status": "alive",
+      "ageInMonths": 108,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 38,
+      "nhsNumber": "187517533",
+      "firstName": "Paul",
+      "lastName": "Thomas",
+      "gender": "M",
+      "dateOfBirth": "1949-02-06",
+      "age": 77,
+      "ageGroup": "70-79",
+      "ethnicity": "White British",
+      "income": 14596,
+      "region": "East Midlands",
+      "postcode": "LE1 49FR",
+      "mortalityRisk": 0.0298,
+      "birthRisk": 0,
+      "registrationDate": "2024-09-01",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "LE1985",
+        "address": "200 High Street, LE1 49FR"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Robert",
+          "last": "Davies"
+        },
+        "relationship": "Friend",
+        "phone": "01279228295"
+      },
+      "status": "deceased",
+      "ageInMonths": 932,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.06,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "dateOfDeath": "2026-11-11T00:00:00.000Z",
+      "deathCause": "natural_causes"
+    },
+    {
+      "id": 39,
+      "nhsNumber": "919795823",
+      "firstName": "William",
+      "lastName": "Jones",
+      "gender": "F",
+      "dateOfBirth": "2010-05-08",
+      "age": 20,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 12868,
+      "region": "West Midlands",
+      "postcode": "B1 95AB",
+      "mortalityRisk": 0.0005,
+      "birthRisk": 0.0087,
+      "registrationDate": "2018-01-09",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Medical Centre",
+        "code": "B1 882",
+        "address": "153 High Street, B1 95AB"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "David",
+          "last": "Davies"
+        },
+        "relationship": "Sibling",
+        "phone": "01319900776"
+      },
+      "status": "alive",
+      "ageInMonths": 240,
+      "conditions": [
+        "eczema"
+      ],
+      "diseaseStates": {
+        "eczema": {
+          "onset": 9,
+          "severity": 0.11657494267386914,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 40,
+      "nhsNumber": "934504240",
+      "firstName": "Michael",
+      "lastName": "Johnson",
+      "gender": "F",
+      "dateOfBirth": "2026-06-16",
+      "age": 4,
+      "ageGroup": "0-9",
+      "ethnicity": "White British",
+      "income": 35869,
+      "region": "East of England",
+      "postcode": "CM1 7SB",
+      "mortalityRisk": 0.005,
+      "birthRisk": 0,
+      "registrationDate": "2025-05-05",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "CM1185",
+        "address": "27 High Street, CM1 7SB"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Andrew",
+          "last": "Jones"
+        },
+        "relationship": "Child",
+        "phone": "01888964462"
+      },
+      "status": "alive",
+      "ageInMonths": 48,
+      "conditions": [
+        "adhd"
+      ],
+      "diseaseStates": {
+        "adhd": {
+          "onset": 24,
+          "severity": 0.3859522369111012,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 41,
+      "nhsNumber": "728898718",
+      "firstName": "William",
+      "lastName": "Williams",
+      "gender": "F",
+      "dateOfBirth": "1943-06-24",
+      "age": 86,
+      "ageGroup": "80+",
+      "ethnicity": "White British",
+      "income": 12328,
+      "region": "North West",
+      "postcode": "M1 87OV",
+      "mortalityRisk": 0.108,
+      "birthRisk": 0.0008,
+      "registrationDate": "2025-03-26",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "M1 201",
+        "address": "102 High Street, M1 87OV"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Robert",
+          "last": "Davies"
+        },
+        "relationship": "Parent",
+        "phone": "07816384103"
+      },
+      "status": "deceased",
+      "ageInMonths": 1032,
+      "conditions": [
+        "arthritis",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 5,
+          "severity": 0.6307723263688052,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 8,
+          "severity": 0.6383751734959182,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.06,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "dateOfDeath": "2029-03-11T00:00:00.000Z",
+      "deathCause": "arthritis"
+    },
+    {
+      "id": 42,
+      "nhsNumber": "427310895",
+      "firstName": "Richard",
+      "lastName": "Wilson",
+      "gender": "F",
+      "dateOfBirth": "1992-06-15",
+      "age": 38,
+      "ageGroup": "30-39",
+      "ethnicity": "White British",
+      "income": 45945,
+      "region": "East Midlands",
+      "postcode": "DE1 64UF",
+      "mortalityRisk": 0.00096,
+      "birthRisk": 0.1153,
+      "registrationDate": "2018-12-07",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Community Surgery",
+        "code": "DE1854",
+        "address": "72 High Street, DE1 64UF"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Mark",
+          "last": "Smith"
+        },
+        "relationship": "Parent",
+        "phone": "07561557467"
+      },
+      "status": "alive",
+      "ageInMonths": 456,
+      "conditions": [
+        "type2_diabetes",
+        "obesity"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 12,
+          "severity": 0.33216977267450953,
+          "progression": 0
+        },
+        "obesity": {
+          "onset": 47,
+          "severity": 0.2665759968330716,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 43,
+      "nhsNumber": "458577374",
+      "firstName": "James",
+      "lastName": "Smith",
+      "gender": "F",
+      "dateOfBirth": "1987-04-06",
+      "age": 43,
+      "ageGroup": "30-39",
+      "ethnicity": "White British",
+      "income": 66028,
+      "region": "Scotland",
+      "postcode": "G1 9YU",
+      "mortalityRisk": 0.00375,
+      "birthRisk": 0.0674,
+      "registrationDate": "2021-01-27",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Family Practice",
+        "code": "G1 248",
+        "address": "179 High Street, G1 9YU"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Smith"
+        },
+        "relationship": "Sibling",
+        "phone": "01400167773"
+      },
+      "status": "alive",
+      "ageInMonths": 516,
+      "conditions": [
+        "heart_disease"
+      ],
+      "diseaseStates": {
+        "heart_disease": {
+          "onset": 32,
+          "severity": 0.7907460797949467,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 44,
+      "nhsNumber": "782504569",
+      "firstName": "Mark",
+      "lastName": "Brown",
+      "gender": "M",
+      "dateOfBirth": "1958-01-14",
+      "age": 72,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 28623,
+      "region": "London",
+      "postcode": "SE1 86HE",
+      "mortalityRisk": 0.032,
+      "birthRisk": 0,
+      "registrationDate": "2025-01-05",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "SE1783",
+        "address": "125 High Street, SE1 86HE"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Mark",
+          "last": "Davies"
+        },
+        "relationship": "Sibling",
+        "phone": "07489714478"
+      },
+      "status": "alive",
+      "ageInMonths": 864,
+      "conditions": [
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 21,
+          "severity": 0.4369753833743799,
+          "progression": 1
+        }
+      },
+      "baseMortalityRisk": 0.02,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 45,
+      "nhsNumber": "593638758",
+      "firstName": "William",
+      "lastName": "Williams",
+      "gender": "F",
+      "dateOfBirth": "1983-07-05",
+      "age": 47,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 43472,
+      "region": "West Midlands",
+      "postcode": "WR1 54IK",
+      "mortalityRisk": 0.0022500000000000003,
+      "birthRisk": 0.0156,
+      "registrationDate": "2026-07-12",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "WR1734",
+        "address": "155 High Street, WR1 54IK"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Taylor"
+        },
+        "relationship": "Child",
+        "phone": "01431188662"
+      },
+      "status": "alive",
+      "ageInMonths": 564,
+      "conditions": [
+        "type2_diabetes",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 6,
+          "severity": 0.6186698942904905,
+          "progression": 1
+        },
+        "hypertension": {
+          "onset": 27,
+          "severity": 0.30250472183637356,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 46,
+      "nhsNumber": "808785897",
+      "firstName": "James",
+      "lastName": "Taylor",
+      "gender": "M",
+      "dateOfBirth": "1973-09-10",
+      "age": 57,
+      "ageGroup": "50-59",
+      "ethnicity": "White British",
+      "income": 41668,
+      "region": "North West",
+      "postcode": "BL1 69FP",
+      "mortalityRisk": 0.0033000000000000004,
+      "birthRisk": 0,
+      "registrationDate": "2019-09-20",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "BL1564",
+        "address": "111 High Street, BL1 69FP"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Brown"
+        },
+        "relationship": "Parent",
+        "phone": "07991295604"
+      },
+      "status": "alive",
+      "ageInMonths": 684,
+      "conditions": [
+        "hypertension",
+        "arthritis"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 7,
+          "severity": 0.2869572704979762,
+          "progression": 0
+        },
+        "arthritis": {
+          "onset": 46,
+          "severity": 0.2763594921615517,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 47,
+      "nhsNumber": "526295936",
+      "firstName": "Andrew",
+      "lastName": "Taylor",
+      "gender": "M",
+      "dateOfBirth": "1966-12-08",
+      "age": 64,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 17092,
+      "region": "Wales",
+      "postcode": "NP1 31VS",
+      "mortalityRisk": 0.0256,
+      "birthRisk": 0,
+      "registrationDate": "2026-07-06",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "NP1328",
+        "address": "132 High Street, NP1 31VS"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Williams"
+        },
+        "relationship": "Partner",
+        "phone": "07253930998"
+      },
+      "status": "alive",
+      "ageInMonths": 768,
+      "conditions": [
+        "arthritis",
+        "copd",
+        "hypertension",
+        "cancer"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 17,
+          "severity": 0.36229955281445314,
+          "progression": 1
+        },
+        "copd": {
+          "onset": 23,
+          "severity": 0.6717892691886261,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 26,
+          "severity": 0.549629091838844,
+          "progression": 0
+        },
+        "cancer": {
+          "onset": 41,
+          "severity": 0.7304609792536858,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 48,
+      "nhsNumber": "500890235",
+      "firstName": "Richard",
+      "lastName": "Taylor",
+      "gender": "F",
+      "dateOfBirth": "1998-09-04",
+      "age": 32,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 26660,
+      "region": "Yorkshire",
+      "postcode": "HD1 56WM",
+      "mortalityRisk": 0.0008800000000000001,
+      "birthRisk": 0.0891,
+      "registrationDate": "2025-05-17",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "HD1949",
+        "address": "55 High Street, HD1 56WM"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Richard",
+          "last": "Smith"
+        },
+        "relationship": "Parent",
+        "phone": "01505119481"
+      },
+      "status": "alive",
+      "ageInMonths": 384,
+      "conditions": [
+        "obesity",
+        "anxiety"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 35,
+          "severity": 0.2340037006263893,
+          "progression": 0
+        },
+        "anxiety": {
+          "onset": 42,
+          "severity": 0.29983110813610026,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 49,
+      "nhsNumber": "315023976",
+      "firstName": "James",
+      "lastName": "Wilson",
+      "gender": "M",
+      "dateOfBirth": "1938-02-01",
+      "age": 92,
+      "ageGroup": "80+",
+      "ethnicity": "Mixed",
+      "income": 168652,
+      "region": "East Midlands",
+      "postcode": "LN1 80SG",
+      "mortalityRisk": 0.195,
+      "birthRisk": 0,
+      "registrationDate": "2024-04-10",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "LN1292",
+        "address": "166 High Street, LN1 80SG"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Williams"
+        },
+        "relationship": "Partner",
+        "phone": "01403887234"
+      },
+      "status": "alive",
+      "ageInMonths": 1104,
+      "conditions": [
+        "hypertension",
+        "dementia",
+        "arthritis"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 8,
+          "severity": 0.5395227677189377,
+          "progression": 0
+        },
+        "dementia": {
+          "onset": 9,
+          "severity": 0.5064102105337903,
+          "progression": 0
+        },
+        "arthritis": {
+          "onset": 9,
+          "severity": 0.6930318516826331,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.15,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 50,
+      "nhsNumber": "718040039",
+      "firstName": "Robert",
+      "lastName": "Williams",
+      "gender": "F",
+      "dateOfBirth": "1975-06-21",
+      "age": 55,
+      "ageGroup": "50-59",
+      "ethnicity": "White British",
+      "income": 29971,
+      "region": "South West",
+      "postcode": "EX1 60GJ",
+      "mortalityRisk": 0.0033000000000000004,
+      "birthRisk": 0.0008,
+      "registrationDate": "2024-02-22",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "High Street Medical",
+        "code": "EX1932",
+        "address": "111 High Street, EX1 60GJ"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "James",
+          "last": "Wilson"
+        },
+        "relationship": "Parent",
+        "phone": "07825070788"
+      },
+      "status": "alive",
+      "ageInMonths": 660,
+      "conditions": [
+        "depression",
+        "arthritis"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 15,
+          "severity": 0.6428501070721605,
+          "progression": 0
+        },
+        "arthritis": {
+          "onset": 27,
+          "severity": 0.49099634966915623,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 51,
+      "nhsNumber": "881865230",
+      "firstName": "Paul",
+      "lastName": "Johnson",
+      "gender": "M",
+      "dateOfBirth": "1967-02-19",
+      "age": 63,
+      "ageGroup": "50-59",
+      "ethnicity": "White British",
+      "income": 42046,
+      "region": "Yorkshire",
+      "postcode": "HU1 74XC",
+      "mortalityRisk": 0.0176,
+      "birthRisk": 0,
+      "registrationDate": "2017-07-09",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "HU1078",
+        "address": "155 High Street, HU1 74XC"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "James",
+          "last": "Williams"
+        },
+        "relationship": "Sibling",
+        "phone": "07657106216"
+      },
+      "status": "alive",
+      "ageInMonths": 756,
+      "conditions": [
+        "arthritis",
+        "type2_diabetes"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 26,
+          "severity": 0.39002668825708103,
+          "progression": 0
+        },
+        "type2_diabetes": {
+          "onset": 32,
+          "severity": 0.5185191157410949,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 52,
+      "nhsNumber": "607695802",
+      "firstName": "William",
+      "lastName": "Jones",
+      "gender": "F",
+      "dateOfBirth": "2014-05-03",
+      "age": 16,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 18190,
+      "region": "Yorkshire",
+      "postcode": "LS1 22QX",
+      "mortalityRisk": 0.0002,
+      "birthRisk": 0,
+      "registrationDate": "2021-09-09",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Community Surgery",
+        "code": "LS1069",
+        "address": "114 High Street, LS1 22QX"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Smith"
+        },
+        "relationship": "Spouse",
+        "phone": "01985465920"
+      },
+      "status": "alive",
+      "ageInMonths": 192,
+      "conditions": [
+        "eczema"
+      ],
+      "diseaseStates": {
+        "eczema": {
+          "onset": 35,
+          "severity": 0.1978474188014094,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 53,
+      "nhsNumber": "614619281",
+      "firstName": "Mark",
+      "lastName": "Williams",
+      "gender": "F",
+      "dateOfBirth": "2001-05-26",
+      "age": 29,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 19492,
+      "region": "London",
+      "postcode": "EC1 85AU",
+      "mortalityRisk": 0.0004,
+      "birthRisk": 0.0891,
+      "registrationDate": "2025-12-03",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "EC1904",
+        "address": "170 High Street, EC1 85AU"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Williams"
+        },
+        "relationship": "Sibling",
+        "phone": "01824274429"
+      },
+      "status": "alive",
+      "ageInMonths": 348,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 54,
+      "nhsNumber": "280094941",
+      "firstName": "Mark",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "1953-02-19",
+      "age": 76,
+      "ageGroup": "70-79",
+      "ethnicity": "White British",
+      "income": 31639,
+      "region": "West Midlands",
+      "postcode": "WR1 71ZH",
+      "mortalityRisk": 0.055999999999999994,
+      "birthRisk": 0.0008,
+      "registrationDate": "2019-08-22",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Family Practice",
+        "code": "WR1324",
+        "address": "125 High Street, WR1 71ZH"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Richard",
+          "last": "Thomas"
+        },
+        "relationship": "Parent",
+        "phone": "07120658181"
+      },
+      "status": "deceased",
+      "ageInMonths": 918,
+      "conditions": [
+        "type2_diabetes",
+        "hypertension",
+        "heart_disease"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 5,
+          "severity": 0.5174281688997009,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 6,
+          "severity": 0.5339801431075957,
+          "progression": 0
+        },
+        "heart_disease": {
+          "onset": 23,
+          "severity": 0.47335363275397174,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.02,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "dateOfDeath": "2029-09-11T00:00:00.000Z",
+      "deathCause": "heart_disease"
+    },
+    {
+      "id": 55,
+      "nhsNumber": "709877933",
+      "firstName": "Robert",
+      "lastName": "Brown",
+      "gender": "M",
+      "dateOfBirth": "1962-08-20",
+      "age": 68,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 71879,
+      "region": "East of England",
+      "postcode": "NR1 75ZB",
+      "mortalityRisk": 0.0128,
+      "birthRisk": 0,
+      "registrationDate": "2017-08-06",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "NR1935",
+        "address": "116 High Street, NR1 75ZB"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Jones"
+        },
+        "relationship": "Sibling",
+        "phone": "01335009406"
+      },
+      "status": "alive",
+      "ageInMonths": 816,
+      "conditions": [
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 30,
+          "severity": 0.6337426798201756,
+          "progression": 1
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 56,
+      "nhsNumber": "899156644",
+      "firstName": "James",
+      "lastName": "Davies",
+      "gender": "F",
+      "dateOfBirth": "2021-05-08",
+      "age": 9,
+      "ageGroup": "0-9",
+      "ethnicity": "White British",
+      "income": 12446,
+      "region": "London",
+      "postcode": "SW1 7AE",
+      "mortalityRisk": 0.0004,
+      "birthRisk": 0,
+      "registrationDate": "2023-03-28",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "SW1415",
+        "address": "1 High Street, SW1 7AE"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Mark",
+          "last": "Evans"
+        },
+        "relationship": "Sibling",
+        "phone": "01607685337"
+      },
+      "status": "alive",
+      "ageInMonths": 108,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 57,
+      "nhsNumber": "280594554",
+      "firstName": "Richard",
+      "lastName": "Davies",
+      "gender": "F",
+      "dateOfBirth": "2005-01-16",
+      "age": 25,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 15306,
+      "region": "East Midlands",
+      "postcode": "NG1 92QO",
+      "mortalityRisk": 0.0006,
+      "birthRisk": 0.0412,
+      "registrationDate": "2020-07-06",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "NG1249",
+        "address": "44 High Street, NG1 92QO"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "David",
+          "last": "Smith"
+        },
+        "relationship": "Spouse",
+        "phone": "07228951158"
+      },
+      "status": "alive",
+      "ageInMonths": 300,
+      "conditions": [
+        "depression"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 14,
+          "severity": 0.43926328361922895,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 58,
+      "nhsNumber": "374878548",
+      "firstName": "John",
+      "lastName": "Johnson",
+      "gender": "F",
+      "dateOfBirth": "2003-08-28",
+      "age": 27,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 13180,
+      "region": "Scotland",
+      "postcode": "G1 54XK",
+      "mortalityRisk": 0.0005,
+      "birthRisk": 0.0412,
+      "registrationDate": "2020-01-20",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "G1 015",
+        "address": "104 High Street, G1 54XK"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "David",
+          "last": "Smith"
+        },
+        "relationship": "Parent",
+        "phone": "07884911050"
+      },
+      "status": "alive",
+      "ageInMonths": 324,
+      "conditions": [
+        "depression",
+        "obesity",
+        "ibs"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 6,
+          "severity": 0.5572901260570955,
+          "progression": 0
+        },
+        "obesity": {
+          "onset": 15,
+          "severity": 0.36893727730269976,
+          "progression": 0
+        },
+        "ibs": {
+          "onset": 38,
+          "severity": 0.2662385067463938,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 59,
+      "nhsNumber": "917002298",
+      "firstName": "Fahad",
+      "lastName": "Butt",
+      "gender": "F",
+      "dateOfBirth": "1981-06-28",
+      "age": 49,
+      "ageGroup": "40-49",
+      "ethnicity": "Pakistani",
+      "income": 57102,
+      "region": "Wales",
+      "postcode": "CF1 35TB",
+      "mortalityRisk": 0.0039000000000000003,
+      "birthRisk": 0.0008,
+      "registrationDate": "2026-05-17",
+      "lastUpdated": "2026-03-11T20:54:05.268Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Riverside Practice",
+        "code": "CF1798",
+        "address": "1 High Street, CF1 35TB"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Andrew",
+          "last": "Davies"
+        },
+        "relationship": "Child",
+        "phone": "07888169112"
+      },
+      "status": "alive",
+      "ageInMonths": 588,
+      "conditions": [
+        "type2_diabetes",
+        "depression"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 35,
+          "severity": 0.4278412720361203,
+          "progression": 0
+        },
+        "depression": {
+          "onset": 43,
+          "severity": 0.3733578594528647,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 60,
+      "nhsNumber": "300951836",
+      "firstName": "Andrew",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "1963-06-24",
+      "age": 67,
+      "ageGroup": "60-69",
+      "ethnicity": "White British",
+      "income": 19893,
+      "region": "Scotland",
+      "postcode": "AB1 38VF",
+      "mortalityRisk": 0.0128,
+      "birthRisk": 0.0008,
+      "registrationDate": "2023-07-24",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "High Street Medical",
+        "code": "AB1207",
+        "address": "195 High Street, AB1 38VF"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Thomas"
+        },
+        "relationship": "Spouse",
+        "phone": "07710807213"
+      },
+      "status": "alive",
+      "ageInMonths": 804,
+      "conditions": [
+        "arthritis",
+        "type2_diabetes",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 13,
+          "severity": 0.35131357480299075,
+          "progression": 0
+        },
+        "type2_diabetes": {
+          "onset": 17,
+          "severity": 0.5152007561096812,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 30,
+          "severity": 0.5303501474834507,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 61,
+      "nhsNumber": "833375832",
+      "firstName": "Mark",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "2007-12-16",
+      "age": 23,
+      "ageGroup": "10-19",
+      "ethnicity": "Other Asian",
+      "income": 62242,
+      "region": "Scotland",
+      "postcode": "DD1 45QG",
+      "mortalityRisk": 0.0006,
+      "birthRisk": 0.0087,
+      "registrationDate": "2026-08-01",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Riverside Practice",
+        "code": "DD1946",
+        "address": "138 High Street, DD1 45QG"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Taylor"
+        },
+        "relationship": "Spouse",
+        "phone": "01642441974"
+      },
+      "status": "alive",
+      "ageInMonths": 276,
+      "conditions": [
+        "type2_diabetes",
+        "anxiety",
+        "obesity"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 1,
+          "severity": 0.4245244702030857,
+          "progression": 0
+        },
+        "anxiety": {
+          "onset": 12,
+          "severity": 0.2857293514645983,
+          "progression": 0
+        },
+        "obesity": {
+          "onset": 27,
+          "severity": 0.24003768631588543,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 62,
+      "nhsNumber": "124063029",
+      "firstName": "Mark",
+      "lastName": "Davies",
+      "gender": "M",
+      "dateOfBirth": "2000-09-15",
+      "age": 30,
+      "ageGroup": "20-29",
+      "ethnicity": "Other White",
+      "income": 20560,
+      "region": "London",
+      "postcode": "N1 24IZ",
+      "mortalityRisk": 0.0004,
+      "birthRisk": 0,
+      "registrationDate": "2023-09-27",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "N1 093",
+        "address": "74 High Street, N1 24IZ"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Richard",
+          "last": "Evans"
+        },
+        "relationship": "Partner",
+        "phone": "07522870453"
+      },
+      "status": "alive",
+      "ageInMonths": 360,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 63,
+      "nhsNumber": "184542899",
+      "firstName": "David",
+      "lastName": "Brown",
+      "gender": "M",
+      "dateOfBirth": "2024-06-23",
+      "age": 6,
+      "ageGroup": "0-9",
+      "ethnicity": "White British",
+      "income": 72838,
+      "region": "West Midlands",
+      "postcode": "B1 5WE",
+      "mortalityRisk": 0.0002,
+      "birthRisk": 0,
+      "registrationDate": "2023-03-10",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "B1 580",
+        "address": "165 High Street, B1 5WE"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Robert",
+          "last": "Davies"
+        },
+        "relationship": "Sibling",
+        "phone": "01630666711"
+      },
+      "status": "alive",
+      "ageInMonths": 72,
+      "conditions": [
+        "eczema"
+      ],
+      "diseaseStates": {
+        "eczema": {
+          "onset": 23,
+          "severity": 0.14958481748971283,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 64,
+      "nhsNumber": "436896693",
+      "firstName": "Michael",
+      "lastName": "Taylor",
+      "gender": "F",
+      "dateOfBirth": "1985-03-20",
+      "age": 45,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 53764,
+      "region": "London",
+      "postcode": "SE1 86QG",
+      "mortalityRisk": 0.0016500000000000002,
+      "birthRisk": 0.0156,
+      "registrationDate": "2023-04-12",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "SE1932",
+        "address": "127 High Street, SE1 86QG"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Robert",
+          "last": "Williams"
+        },
+        "relationship": "Spouse",
+        "phone": "07923621240"
+      },
+      "status": "alive",
+      "ageInMonths": 540,
+      "conditions": [
+        "arthritis"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 3,
+          "severity": 0.33102773199607705,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 65,
+      "nhsNumber": "782693035",
+      "firstName": "David",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "2002-05-18",
+      "age": 28,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 67272,
+      "region": "London",
+      "postcode": "EC1 28AO",
+      "mortalityRisk": 0.0006500000000000001,
+      "birthRisk": 0.0412,
+      "registrationDate": "2019-04-17",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Riverside Practice",
+        "code": "EC1114",
+        "address": "150 High Street, EC1 28AO"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Richard",
+          "last": "Williams"
+        },
+        "relationship": "Child",
+        "phone": "07893387455"
+      },
+      "status": "alive",
+      "ageInMonths": 336,
+      "conditions": [
+        "ibs",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "ibs": {
+          "onset": 28,
+          "severity": 0.2657496603067839,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 43,
+          "severity": 0.1744232748660283,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 66,
+      "nhsNumber": "484836185",
+      "firstName": "Mark",
+      "lastName": "Williams",
+      "gender": "M",
+      "dateOfBirth": "2003-09-03",
+      "age": 27,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 14726,
+      "region": "Scotland",
+      "postcode": "DD1 85ME",
+      "mortalityRisk": 0.0005,
+      "birthRisk": 0,
+      "registrationDate": "2023-10-23",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Medical Centre",
+        "code": "DD1002",
+        "address": "32 High Street, DD1 85ME"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Williams"
+        },
+        "relationship": "Sibling",
+        "phone": "01130675275"
+      },
+      "status": "alive",
+      "ageInMonths": 324,
+      "conditions": [
+        "anxiety",
+        "depression",
+        "ibs"
+      ],
+      "diseaseStates": {
+        "anxiety": {
+          "onset": 8,
+          "severity": 0.2612311186821577,
+          "progression": 0
+        },
+        "depression": {
+          "onset": 17,
+          "severity": 0.30496316242196575,
+          "progression": 0
+        },
+        "ibs": {
+          "onset": 20,
+          "severity": 0.25830673103637475,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 67,
+      "nhsNumber": "396536210",
+      "firstName": "Andrew",
+      "lastName": "Smith",
+      "gender": "F",
+      "dateOfBirth": "1999-06-08",
+      "age": 31,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 15771,
+      "region": "South East",
+      "postcode": "RG1 68PA",
+      "mortalityRisk": 0.0010400000000000001,
+      "birthRisk": 0.0891,
+      "registrationDate": "2018-05-20",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Riverside Practice",
+        "code": "RG1268",
+        "address": "138 High Street, RG1 68PA"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Brown"
+        },
+        "relationship": "Partner",
+        "phone": "07193983942"
+      },
+      "status": "alive",
+      "ageInMonths": 372,
+      "conditions": [
+        "obesity",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 7,
+          "severity": 0.3836748935773741,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 10,
+          "severity": 0.2660349648145241,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 68,
+      "nhsNumber": "919517620",
+      "firstName": "David",
+      "lastName": "Smith",
+      "gender": "F",
+      "dateOfBirth": "2009-08-21",
+      "age": 21,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 18684,
+      "region": "East Midlands",
+      "postcode": "LN1 49WX",
+      "mortalityRisk": 0.0002,
+      "birthRisk": 0.0087,
+      "registrationDate": "2020-06-10",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "The Surgery",
+        "code": "LN1401",
+        "address": "148 High Street, LN1 49WX"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Smith"
+        },
+        "relationship": "Child",
+        "phone": "07477681810"
+      },
+      "status": "alive",
+      "ageInMonths": 252,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 69,
+      "nhsNumber": "366382319",
+      "firstName": "Mark",
+      "lastName": "Brown",
+      "gender": "F",
+      "dateOfBirth": "2005-03-02",
+      "age": 25,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 29106,
+      "region": "Scotland",
+      "postcode": "DD1 20BK",
+      "mortalityRisk": 0.0006,
+      "birthRisk": 0.0412,
+      "registrationDate": "2024-09-22",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Community Surgery",
+        "code": "DD1262",
+        "address": "195 High Street, DD1 20BK"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Mark",
+          "last": "Brown"
+        },
+        "relationship": "Child",
+        "phone": "01388572443"
+      },
+      "status": "alive",
+      "ageInMonths": 300,
+      "conditions": [
+        "anxiety",
+        "obesity"
+      ],
+      "diseaseStates": {
+        "anxiety": {
+          "onset": 6,
+          "severity": 0.22615752413964613,
+          "progression": 0
+        },
+        "obesity": {
+          "onset": 46,
+          "severity": 0.28880990749816704,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 70,
+      "nhsNumber": "506882462",
+      "firstName": "Paul",
+      "lastName": "Williams",
+      "gender": "M",
+      "dateOfBirth": "1981-02-12",
+      "age": 49,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 26836,
+      "region": "South East",
+      "postcode": "OX1 8PO",
+      "mortalityRisk": 0.0045000000000000005,
+      "birthRisk": 0,
+      "registrationDate": "2018-01-12",
+      "lastUpdated": "2026-03-11T20:54:05.269Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Community Surgery",
+        "code": "OX1785",
+        "address": "86 High Street, OX1 8PO"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Andrew",
+          "last": "Williams"
+        },
+        "relationship": "Friend",
+        "phone": "01536456794"
+      },
+      "status": "alive",
+      "ageInMonths": 588,
+      "conditions": [
+        "type2_diabetes",
+        "heart_disease",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 10,
+          "severity": 0.4750026006096779,
+          "progression": 0
+        },
+        "heart_disease": {
+          "onset": 30,
+          "severity": 0.6418768714614337,
+          "progression": 1
+        },
+        "hypertension": {
+          "onset": 40,
+          "severity": 0.3120231485473518,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 71,
+      "nhsNumber": "249761515",
+      "firstName": "Michael",
+      "lastName": "Thomas",
+      "gender": "F",
+      "dateOfBirth": "2013-09-28",
+      "age": 17,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 29017,
+      "region": "South West",
+      "postcode": "EX1 99ME",
+      "mortalityRisk": 0.0002,
+      "birthRisk": 0,
+      "registrationDate": "2022-01-06",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Family Practice",
+        "code": "EX1936",
+        "address": "102 High Street, EX1 99ME"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Richard",
+          "last": "Jones"
+        },
+        "relationship": "Parent",
+        "phone": "01479605791"
+      },
+      "status": "alive",
+      "ageInMonths": 204,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 72,
+      "nhsNumber": "419656753",
+      "firstName": "David",
+      "lastName": "Thomas",
+      "gender": "M",
+      "dateOfBirth": "1990-12-16",
+      "age": 40,
+      "ageGroup": "30-39",
+      "ethnicity": "Other White",
+      "income": 44209,
+      "region": "Wales",
+      "postcode": "CF1 76EO",
+      "mortalityRisk": 0.0018,
+      "birthRisk": 0,
+      "registrationDate": "2023-05-11",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Medical Centre",
+        "code": "CF1269",
+        "address": "66 High Street, CF1 76EO"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "James",
+          "last": "Jones"
+        },
+        "relationship": "Parent",
+        "phone": "01163854629"
+      },
+      "status": "alive",
+      "ageInMonths": 480,
+      "conditions": [
+        "obesity"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 30,
+          "severity": 0.27577483634569805,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 73,
+      "nhsNumber": "455360323",
+      "firstName": "John",
+      "lastName": "Davies",
+      "gender": "F",
+      "dateOfBirth": "1970-04-01",
+      "age": 60,
+      "ageGroup": "50-59",
+      "ethnicity": "White British",
+      "income": 23016,
+      "region": "South East",
+      "postcode": "GU1 60CG",
+      "mortalityRisk": 0.0048,
+      "birthRisk": 0.0008,
+      "registrationDate": "2017-03-03",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "High Street Medical",
+        "code": "GU1141",
+        "address": "19 High Street, GU1 60CG"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Johnson"
+        },
+        "relationship": "Parent",
+        "phone": "07445372180"
+      },
+      "status": "alive",
+      "ageInMonths": 720,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 74,
+      "nhsNumber": "265118933",
+      "firstName": "Michael",
+      "lastName": "Davies",
+      "gender": "M",
+      "dateOfBirth": "1949-05-15",
+      "age": 78,
+      "ageGroup": "70-79",
+      "ethnicity": "White British",
+      "income": 22718,
+      "region": "London",
+      "postcode": "SE1 79YW",
+      "mortalityRisk": 0.096,
+      "birthRisk": 0,
+      "registrationDate": "2021-02-10",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Community Surgery",
+        "code": "SE1076",
+        "address": "113 High Street, SE1 79YW"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Williams"
+        },
+        "relationship": "Parent",
+        "phone": "01964964652"
+      },
+      "status": "deceased",
+      "ageInMonths": 946,
+      "conditions": [
+        "type2_diabetes",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 6,
+          "severity": 0.5061031292234078,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 22,
+          "severity": 0.4752807052383952,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.06,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "dateOfDeath": "2028-01-11T00:00:00.000Z",
+      "deathCause": "type2_diabetes"
+    },
+    {
+      "id": 75,
+      "nhsNumber": "609132641",
+      "firstName": "John",
+      "lastName": "Taylor",
+      "gender": "M",
+      "dateOfBirth": "1954-01-21",
+      "age": 76,
+      "ageGroup": "70-79",
+      "ethnicity": "White British",
+      "income": 15462,
+      "region": "West Midlands",
+      "postcode": "B1 95YH",
+      "mortalityRisk": 0.0298,
+      "birthRisk": 0,
+      "registrationDate": "2022-06-14",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Family Practice",
+        "code": "B1 466",
+        "address": "108 High Street, B1 95YH"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Wilson"
+        },
+        "relationship": "Child",
+        "phone": "01982061838"
+      },
+      "status": "alive",
+      "ageInMonths": 912,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.02,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 76,
+      "nhsNumber": "767561809",
+      "firstName": "John",
+      "lastName": "Brown",
+      "gender": "F",
+      "dateOfBirth": "1939-10-16",
+      "age": 88,
+      "ageGroup": "80+",
+      "ethnicity": "White British",
+      "income": 25033,
+      "region": "Yorkshire",
+      "postcode": "LS1 27FN",
+      "mortalityRisk": 0.6,
+      "birthRisk": 0.0008,
+      "registrationDate": "2018-03-02",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "High Street Medical",
+        "code": "LS1295",
+        "address": "10 High Street, LS1 27FN"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "James",
+          "last": "Jones"
+        },
+        "relationship": "Sibling",
+        "phone": "01739844702"
+      },
+      "status": "deceased",
+      "ageInMonths": 1058,
+      "conditions": [
+        "heart_disease",
+        "copd",
+        "stroke"
+      ],
+      "diseaseStates": {
+        "heart_disease": {
+          "onset": 3,
+          "severity": 0.5723486787506359,
+          "progression": 0
+        },
+        "copd": {
+          "onset": 4,
+          "severity": 0.8065666664046862,
+          "progression": 0
+        },
+        "stroke": {
+          "onset": 14,
+          "severity": 0.8625374855252642,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.15,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "dateOfDeath": "2027-05-11T00:00:00.000Z",
+      "deathCause": "stroke"
+    },
+    {
+      "id": 77,
+      "nhsNumber": "841278681",
+      "firstName": "William",
+      "lastName": "Evans",
+      "gender": "M",
+      "dateOfBirth": "2015-03-19",
+      "age": 15,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 18374,
+      "region": "London",
+      "postcode": "E1 53YF",
+      "mortalityRisk": 0.00022000000000000003,
+      "birthRisk": 0,
+      "registrationDate": "2025-08-28",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "E1 442",
+        "address": "40 High Street, E1 53YF"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Jones"
+        },
+        "relationship": "Sibling",
+        "phone": "07253579489"
+      },
+      "status": "alive",
+      "ageInMonths": 180,
+      "conditions": [
+        "asthma"
+      ],
+      "diseaseStates": {
+        "asthma": {
+          "onset": 24,
+          "severity": 0.2719032706086592,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 78,
+      "nhsNumber": "740652850",
+      "firstName": "James",
+      "lastName": "Smith",
+      "gender": "F",
+      "dateOfBirth": "1992-12-16",
+      "age": 38,
+      "ageGroup": "30-39",
+      "ethnicity": "Other White",
+      "income": 14481,
+      "region": "North East",
+      "postcode": "NE1 21TE",
+      "mortalityRisk": 0.00096,
+      "birthRisk": 0.1153,
+      "registrationDate": "2019-09-18",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Riverside Practice",
+        "code": "NE1592",
+        "address": "32 High Street, NE1 21TE"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Thomas"
+        },
+        "relationship": "Friend",
+        "phone": "07786815089"
+      },
+      "status": "alive",
+      "ageInMonths": 456,
+      "conditions": [
+        "obesity"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 23,
+          "severity": 0.37002269349823624,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 79,
+      "nhsNumber": "703019720",
+      "firstName": "Robert",
+      "lastName": "Brown",
+      "gender": "F",
+      "dateOfBirth": "2005-10-06",
+      "age": 25,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 35516,
+      "region": "London",
+      "postcode": "W1 34VI",
+      "mortalityRisk": 0.0004,
+      "birthRisk": 0.0412,
+      "registrationDate": "2018-10-23",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Health Centre",
+        "code": "W1 261",
+        "address": "155 High Street, W1 34VI"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Johnson"
+        },
+        "relationship": "Child",
+        "phone": "07285355371"
+      },
+      "status": "alive",
+      "ageInMonths": 300,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 80,
+      "nhsNumber": "126806761",
+      "firstName": "Richard",
+      "lastName": "Brown",
+      "gender": "M",
+      "dateOfBirth": "2007-06-20",
+      "age": 23,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 18313,
+      "region": "East of England",
+      "postcode": "IP1 56DA",
+      "mortalityRisk": 0.00055,
+      "birthRisk": 0,
+      "registrationDate": "2019-06-09",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Community Surgery",
+        "code": "IP1354",
+        "address": "77 High Street, IP1 56DA"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Jones"
+        },
+        "relationship": "Parent",
+        "phone": "07476328714"
+      },
+      "status": "alive",
+      "ageInMonths": 276,
+      "conditions": [
+        "obesity",
+        "anxiety"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 1,
+          "severity": 0.23309901826663193,
+          "progression": 0
+        },
+        "anxiety": {
+          "onset": 3,
+          "severity": 0.23897918721968292,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 81,
+      "nhsNumber": "883662614",
+      "firstName": "Robert",
+      "lastName": "Thomas",
+      "gender": "M",
+      "dateOfBirth": "1980-08-25",
+      "age": 46,
+      "ageGroup": "40-49",
+      "ethnicity": "Other Asian",
+      "income": 22608,
+      "region": "London",
+      "postcode": "E1 94RO",
+      "mortalityRisk": 0.0018,
+      "birthRisk": 0,
+      "registrationDate": "2021-09-19",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "E1 343",
+        "address": "130 High Street, E1 94RO"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Richard",
+          "last": "Jones"
+        },
+        "relationship": "Spouse",
+        "phone": "01860549862"
+      },
+      "status": "deceased",
+      "ageInMonths": 562,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": false
+      },
+      "dateOfDeath": "2027-01-11T00:00:00.000Z",
+      "deathCause": "natural_causes"
+    },
+    {
+      "id": 82,
+      "nhsNumber": "850432002",
+      "firstName": "John",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "1968-10-02",
+      "age": 62,
+      "ageGroup": "50-59",
+      "ethnicity": "White British",
+      "income": 36585,
+      "region": "South West",
+      "postcode": "BS1 81EU",
+      "mortalityRisk": 0.0048,
+      "birthRisk": 0.0008,
+      "registrationDate": "2021-02-09",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Medical Centre",
+        "code": "BS1210",
+        "address": "29 High Street, BS1 81EU"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Davies"
+        },
+        "relationship": "Child",
+        "phone": "07170163490"
+      },
+      "status": "alive",
+      "ageInMonths": 744,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.008,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 83,
+      "nhsNumber": "341264897",
+      "firstName": "Richard",
+      "lastName": "Jones",
+      "gender": "F",
+      "dateOfBirth": "2018-05-01",
+      "age": 12,
+      "ageGroup": "0-9",
+      "ethnicity": "White British",
+      "income": 44748,
+      "region": "London",
+      "postcode": "WC1 92UI",
+      "mortalityRisk": 0.00022000000000000003,
+      "birthRisk": 0,
+      "registrationDate": "2026-07-05",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "The Surgery",
+        "code": "WC1588",
+        "address": "83 High Street, WC1 92UI"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "James",
+          "last": "Thomas"
+        },
+        "relationship": "Friend",
+        "phone": "01657735242"
+      },
+      "status": "alive",
+      "ageInMonths": 144,
+      "conditions": [
+        "asthma"
+      ],
+      "diseaseStates": {
+        "asthma": {
+          "onset": 33,
+          "severity": 0.24949856796851821,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": true,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 84,
+      "nhsNumber": "374577454",
+      "firstName": "David",
+      "lastName": "Wilson",
+      "gender": "F",
+      "dateOfBirth": "1988-06-27",
+      "age": 42,
+      "ageGroup": "30-39",
+      "ethnicity": "White British",
+      "income": 37907,
+      "region": "West Midlands",
+      "postcode": "B1 5HK",
+      "mortalityRisk": 0.0016500000000000002,
+      "birthRisk": 0.0674,
+      "registrationDate": "2026-09-14",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Family Practice",
+        "code": "B1 940",
+        "address": "137 High Street, B1 5HK"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Davies"
+        },
+        "relationship": "Friend",
+        "phone": "07484361977"
+      },
+      "status": "alive",
+      "ageInMonths": 504,
+      "conditions": [
+        "cancer",
+        "arthritis"
+      ],
+      "diseaseStates": {
+        "cancer": {
+          "onset": 37,
+          "severity": 0.8669165099337793,
+          "progression": 0
+        },
+        "arthritis": {
+          "onset": 43,
+          "severity": 0.30266289785694955,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 85,
+      "nhsNumber": "596797825",
+      "firstName": "Andrew",
+      "lastName": "Brown",
+      "gender": "M",
+      "dateOfBirth": "1987-12-14",
+      "age": 43,
+      "ageGroup": "30-39",
+      "ethnicity": "White British",
+      "income": 38511,
+      "region": "Scotland",
+      "postcode": "EH1 58BW",
+      "mortalityRisk": 0.0022500000000000003,
+      "birthRisk": 0,
+      "registrationDate": "2017-09-08",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Community Surgery",
+        "code": "EH1819",
+        "address": "188 High Street, EH1 58BW"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "James",
+          "last": "Davies"
+        },
+        "relationship": "Sibling",
+        "phone": "07745610173"
+      },
+      "status": "alive",
+      "ageInMonths": 516,
+      "conditions": [
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 9,
+          "severity": 0.28625845448281345,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 86,
+      "nhsNumber": "533604615",
+      "firstName": "Michael",
+      "lastName": "Wilson",
+      "gender": "M",
+      "dateOfBirth": "1984-08-24",
+      "age": 46,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 99874,
+      "region": "Northern Ireland",
+      "postcode": "BT3 1ZL",
+      "mortalityRisk": 0.0018,
+      "birthRisk": 0,
+      "registrationDate": "2018-07-04",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "BT3050",
+        "address": "161 High Street, BT3 1ZL"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Richard",
+          "last": "Smith"
+        },
+        "relationship": "Spouse",
+        "phone": "07248700005"
+      },
+      "status": "alive",
+      "ageInMonths": 552,
+      "conditions": [],
+      "diseaseStates": {},
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 87,
+      "nhsNumber": "567874865",
+      "firstName": "Paul",
+      "lastName": "Davies",
+      "gender": "F",
+      "dateOfBirth": "1948-09-17",
+      "age": 82,
+      "ageGroup": "70-79",
+      "ethnicity": "White British",
+      "income": 93050,
+      "region": "Wales",
+      "postcode": "CF1 62LD",
+      "mortalityRisk": 0.108,
+      "birthRisk": 0.0008,
+      "registrationDate": "2023-01-11",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "High Street Medical",
+        "code": "CF1541",
+        "address": "20 High Street, CF1 62LD"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Williams"
+        },
+        "relationship": "Sibling",
+        "phone": "07995800964"
+      },
+      "status": "alive",
+      "ageInMonths": 984,
+      "conditions": [
+        "copd",
+        "pneumonia",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "copd": {
+          "onset": 11,
+          "severity": 0.645565212436098,
+          "progression": 1
+        },
+        "pneumonia": {
+          "onset": 25,
+          "severity": 0.9958420835610227,
+          "progression": 0,
+          "primaryDisease": "copd"
+        },
+        "hypertension": {
+          "onset": 47,
+          "severity": 0.686930605220101,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.06,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 88,
+      "nhsNumber": "253784757",
+      "firstName": "James",
+      "lastName": "Davies",
+      "gender": "M",
+      "dateOfBirth": "1972-01-17",
+      "age": 58,
+      "ageGroup": "50-59",
+      "ethnicity": "White British",
+      "income": 15014,
+      "region": "South East",
+      "postcode": "SL1 95ZA",
+      "mortalityRisk": 0.0045000000000000005,
+      "birthRisk": 0,
+      "registrationDate": "2020-06-16",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "SL1258",
+        "address": "192 High Street, SL1 95ZA"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Andrew",
+          "last": "Smith"
+        },
+        "relationship": "Sibling",
+        "phone": "01700258527"
+      },
+      "status": "alive",
+      "ageInMonths": 696,
+      "conditions": [
+        "arthritis",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "arthritis": {
+          "onset": 22,
+          "severity": 0.280693437620706,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 31,
+          "severity": 0.25635006756859136,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 89,
+      "nhsNumber": "922454606",
+      "firstName": "Ali",
+      "lastName": "Iqbal",
+      "gender": "M",
+      "dateOfBirth": "1936-08-28",
+      "age": 94,
+      "ageGroup": "80+",
+      "ethnicity": "Pakistani",
+      "income": 47096,
+      "region": "West Midlands",
+      "postcode": "CV1 52WN",
+      "mortalityRisk": 0.42,
+      "birthRisk": 0,
+      "registrationDate": "2021-03-08",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Family Practice",
+        "code": "CV1427",
+        "address": "93 High Street, CV1 52WN"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "William",
+          "last": "Thomas"
+        },
+        "relationship": "Sibling",
+        "phone": "01304827489"
+      },
+      "status": "alive",
+      "ageInMonths": 1128,
+      "conditions": [
+        "hypertension",
+        "copd"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 34,
+          "severity": 0.5073031152561653,
+          "progression": 0
+        },
+        "copd": {
+          "onset": 46,
+          "severity": 0.7136940259859925,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.15,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 90,
+      "nhsNumber": "452165652",
+      "firstName": "William",
+      "lastName": "Brown",
+      "gender": "M",
+      "dateOfBirth": "1984-03-09",
+      "age": 46,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 52802,
+      "region": "Wales",
+      "postcode": "SA1 28MV",
+      "mortalityRisk": 0.0016500000000000002,
+      "birthRisk": 0,
+      "registrationDate": "2018-02-18",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "SA1829",
+        "address": "190 High Street, SA1 28MV"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Andrew",
+          "last": "Davies"
+        },
+        "relationship": "Spouse",
+        "phone": "07803713442"
+      },
+      "status": "alive",
+      "ageInMonths": 552,
+      "conditions": [
+        "hypertension",
+        "arthritis"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 10,
+          "severity": 0.43698685769101236,
+          "progression": 0
+        },
+        "arthritis": {
+          "onset": 43,
+          "severity": 0.25137361998498964,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 91,
+      "nhsNumber": "989364271",
+      "firstName": "John",
+      "lastName": "Davies",
+      "gender": "M",
+      "dateOfBirth": "1972-12-03",
+      "age": 58,
+      "ageGroup": "50-59",
+      "ethnicity": "White British",
+      "income": 25637,
+      "region": "London",
+      "postcode": "SW1 72UX",
+      "mortalityRisk": 0.0045000000000000005,
+      "birthRisk": 0,
+      "registrationDate": "2019-02-01",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Riverside Practice",
+        "code": "SW1738",
+        "address": "161 High Street, SW1 72UX"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Michael",
+          "last": "Johnson"
+        },
+        "relationship": "Spouse",
+        "phone": "07936943477"
+      },
+      "status": "alive",
+      "ageInMonths": 696,
+      "conditions": [
+        "type2_diabetes",
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "type2_diabetes": {
+          "onset": 10,
+          "severity": 0.5480762232933143,
+          "progression": 0
+        },
+        "hypertension": {
+          "onset": 19,
+          "severity": 0.3020629306796846,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 92,
+      "nhsNumber": "663307074",
+      "firstName": "Richard",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "2007-01-23",
+      "age": 23,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 54320,
+      "region": "East Midlands",
+      "postcode": "DE1 74YE",
+      "mortalityRisk": 0.00055,
+      "birthRisk": 0.0087,
+      "registrationDate": "2019-09-03",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Victoria Practice",
+        "code": "DE1702",
+        "address": "50 High Street, DE1 74YE"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Evans"
+        },
+        "relationship": "Child",
+        "phone": "07787404444"
+      },
+      "status": "alive",
+      "ageInMonths": 276,
+      "conditions": [
+        "obesity",
+        "anxiety"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 8,
+          "severity": 0.28503264269730794,
+          "progression": 0
+        },
+        "anxiety": {
+          "onset": 18,
+          "severity": 0.34776613785892546,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 93,
+      "nhsNumber": "802977275",
+      "firstName": "Shahid",
+      "lastName": "Khan",
+      "gender": "F",
+      "dateOfBirth": "2022-08-13",
+      "age": 8,
+      "ageGroup": "0-9",
+      "ethnicity": "Pakistani",
+      "income": 14866,
+      "region": "East of England",
+      "postcode": "NR1 92GP",
+      "mortalityRisk": 0.0002,
+      "birthRisk": 0,
+      "registrationDate": "2025-07-06",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "The Surgery",
+        "code": "NR1982",
+        "address": "188 High Street, NR1 92GP"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "James",
+          "last": "Taylor"
+        },
+        "relationship": "Sibling",
+        "phone": "01585278548"
+      },
+      "status": "alive",
+      "ageInMonths": 96,
+      "conditions": [
+        "adhd"
+      ],
+      "diseaseStates": {
+        "adhd": {
+          "onset": 2,
+          "severity": 0.37945807009343624,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": true,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 94,
+      "nhsNumber": "384229290",
+      "firstName": "Deepak",
+      "lastName": "Bansal",
+      "gender": "F",
+      "dateOfBirth": "1979-06-23",
+      "age": 51,
+      "ageGroup": "40-49",
+      "ethnicity": "Indian",
+      "income": 26792,
+      "region": "North East",
+      "postcode": "SR1 69VN",
+      "mortalityRisk": 0.0045000000000000005,
+      "birthRisk": 0.0008,
+      "registrationDate": "2017-09-07",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "SR1089",
+        "address": "126 High Street, SR1 69VN"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Robert",
+          "last": "Wilson"
+        },
+        "relationship": "Child",
+        "phone": "01221611122"
+      },
+      "status": "alive",
+      "ageInMonths": 612,
+      "conditions": [
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 19,
+          "severity": 0.34916469783226656,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 95,
+      "nhsNumber": "549652204",
+      "firstName": "Michael",
+      "lastName": "Evans",
+      "gender": "F",
+      "dateOfBirth": "1981-06-16",
+      "age": 49,
+      "ageGroup": "40-49",
+      "ethnicity": "White British",
+      "income": 149069,
+      "region": "Scotland",
+      "postcode": "DD1 67XT",
+      "mortalityRisk": 0.0039000000000000003,
+      "birthRisk": 0.0008,
+      "registrationDate": "2025-04-28",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "The Surgery",
+        "code": "DD1213",
+        "address": "33 High Street, DD1 67XT"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Robert",
+          "last": "Williams"
+        },
+        "relationship": "Sibling",
+        "phone": "07640534584"
+      },
+      "status": "alive",
+      "ageInMonths": 588,
+      "conditions": [
+        "depression"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 3,
+          "severity": 0.5807906621147795,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.003,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      }
+    },
+    {
+      "id": 96,
+      "nhsNumber": "998256293",
+      "firstName": "David",
+      "lastName": "Taylor",
+      "gender": "F",
+      "dateOfBirth": "2024-11-24",
+      "age": 6,
+      "ageGroup": "0-9",
+      "ethnicity": "White British",
+      "income": 58418,
+      "region": "North West",
+      "postcode": "M1 99RE",
+      "mortalityRisk": 0.0002,
+      "birthRisk": 0,
+      "registrationDate": "2024-02-05",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Central Surgery",
+        "code": "M1 886",
+        "address": "140 High Street, M1 99RE"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Smith"
+        },
+        "relationship": "Friend",
+        "phone": "01586480365"
+      },
+      "status": "alive",
+      "ageInMonths": 72,
+      "conditions": [
+        "eczema"
+      ],
+      "diseaseStates": {
+        "eczema": {
+          "onset": 6,
+          "severity": 0.11888841468563167,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0002,
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 97,
+      "nhsNumber": "989398385",
+      "firstName": "Michael",
+      "lastName": "Taylor",
+      "gender": "F",
+      "dateOfBirth": "2003-08-16",
+      "age": 27,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 33204,
+      "region": "Yorkshire",
+      "postcode": "HU1 20FA",
+      "mortalityRisk": 0.0006500000000000001,
+      "birthRisk": 0.0412,
+      "registrationDate": "2024-02-06",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "HU1144",
+        "address": "198 High Street, HU1 20FA"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "Paul",
+          "last": "Jones"
+        },
+        "relationship": "Parent",
+        "phone": "07375665389"
+      },
+      "status": "alive",
+      "ageInMonths": 324,
+      "conditions": [
+        "hypertension"
+      ],
+      "diseaseStates": {
+        "hypertension": {
+          "onset": 3,
+          "severity": 0.2750520665317544,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 98,
+      "nhsNumber": "786572909",
+      "firstName": "Andrew",
+      "lastName": "Wilson",
+      "gender": "M",
+      "dateOfBirth": "2005-05-20",
+      "age": 25,
+      "ageGroup": "20-29",
+      "ethnicity": "White British",
+      "income": 23219,
+      "region": "South West",
+      "postcode": "EX1 25TI",
+      "mortalityRisk": 0.0006,
+      "birthRisk": 0,
+      "registrationDate": "2022-02-06",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "The Surgery",
+        "code": "EX1261",
+        "address": "191 High Street, EX1 25TI"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "David",
+          "last": "Thomas"
+        },
+        "relationship": "Friend",
+        "phone": "01302328765"
+      },
+      "status": "alive",
+      "ageInMonths": 300,
+      "conditions": [
+        "obesity"
+      ],
+      "diseaseStates": {
+        "obesity": {
+          "onset": 42,
+          "severity": 0.37038442125475596,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 99,
+      "nhsNumber": "743150150",
+      "firstName": "Mark",
+      "lastName": "Wilson",
+      "gender": "M",
+      "dateOfBirth": "2011-06-19",
+      "age": 19,
+      "ageGroup": "10-19",
+      "ethnicity": "White British",
+      "income": 31028,
+      "region": "North East",
+      "postcode": "DL1 50SX",
+      "mortalityRisk": 0.00055,
+      "birthRisk": 0,
+      "registrationDate": "2021-05-03",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Community Surgery",
+        "code": "DL1058",
+        "address": "193 High Street, DL1 50SX"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "John",
+          "last": "Davies"
+        },
+        "relationship": "Friend",
+        "phone": "01897498759"
+      },
+      "status": "alive",
+      "ageInMonths": 228,
+      "conditions": [
+        "asthma"
+      ],
+      "diseaseStates": {
+        "asthma": {
+          "onset": 22,
+          "severity": 0.21636865409459335,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0005,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 100,
+      "nhsNumber": "509328770",
+      "firstName": "Andrew",
+      "lastName": "Taylor",
+      "gender": "M",
+      "dateOfBirth": "1989-11-03",
+      "age": 41,
+      "ageGroup": "30-39",
+      "ethnicity": "Other White",
+      "income": 60175,
+      "region": "North West",
+      "postcode": "M1 6GW",
+      "mortalityRisk": 0.0019500000000000001,
+      "birthRisk": 0,
+      "registrationDate": "2024-05-19",
+      "lastUpdated": "2026-03-11T20:54:05.270Z",
+      "clinicalStatus": "active",
+      "gpPractice": {
+        "name": "Park View Surgery",
+        "code": "M1 981",
+        "address": "179 High Street, M1 6GW"
+      },
+      "emergencyContact": {
+        "name": {
+          "first": "James",
+          "last": "Thomas"
+        },
+        "relationship": "Spouse",
+        "phone": "07898493265"
+      },
+      "status": "alive",
+      "ageInMonths": 492,
+      "conditions": [
+        "depression",
+        "obesity"
+      ],
+      "diseaseStates": {
+        "depression": {
+          "onset": 2,
+          "severity": 0.5270185611743037,
+          "progression": 0
+        },
+        "obesity": {
+          "onset": 30,
+          "severity": 0.28064999436539617,
+          "progression": 0
+        }
+      },
+      "baseMortalityRisk": 0.0015,
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      }
+    },
+    {
+      "id": 101,
+      "firstName": "Oscar",
+      "lastName": "Evans",
+      "gender": "M",
+      "age": 2,
+      "ageInMonths": 31,
+      "dateOfBirth": "2027-08-11T00:00:00.000Z",
+      "ethnicity": "White British",
+      "region": "London",
+      "status": "alive",
+      "motherId": 65,
+      "baseMortalityRisk": 0.005,
+      "conditions": [],
+      "diseaseStates": {},
+      "riskFactors": {}
+    },
+    {
+      "id": 102,
+      "firstName": "George",
+      "lastName": "Brown",
+      "gender": "M",
+      "age": 2,
+      "ageInMonths": 29,
+      "dateOfBirth": "2027-10-11T00:00:00.000Z",
+      "ethnicity": "White British",
+      "region": "London",
+      "status": "alive",
+      "motherId": 79,
+      "baseMortalityRisk": 0.005,
+      "conditions": [
+        "asthma"
+      ],
+      "diseaseStates": {
+        "asthma": {
+          "onset": 31,
+          "severity": 0.25726584740148856,
+          "progression": 0
+        }
+      },
+      "riskFactors": {},
+      "mortalityRisk": 0.0055000000000000005
+    },
+    {
+      "id": 103,
+      "firstName": "George",
+      "lastName": "Taylor",
+      "gender": "M",
+      "age": 1,
+      "ageInMonths": 18,
+      "dateOfBirth": "2028-09-11T00:00:00.000Z",
+      "ethnicity": "White British",
+      "region": "Yorkshire",
+      "status": "alive",
+      "motherId": 97,
+      "baseMortalityRisk": 0.005,
+      "conditions": [
+        "eczema"
+      ],
+      "diseaseStates": {
+        "eczema": {
+          "onset": 38,
+          "severity": 0.11732714068418765,
+          "progression": 0
+        }
+      },
+      "riskFactors": {},
+      "mortalityRisk": 0.005
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "personalInfo": {
+    "id": 64,
+    "firstName": "Michael",
+    "lastName": "Taylor",
+    "age": 41,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000064",
+    "address": {
+      "street": "349 Church Lane",
+      "city": "London",
+      "postcode": "S11 7GE",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "father": [
+        "stroke"
+      ],
+      "mother": [
+        "cancer"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Retail Assistant",
+      "lifestyle": {
+        "exercise": "Moderate",
+        "diet": "Good",
+        "sleepHours": 6,
+        "stressLevel": "Low",
+        "socialSupport": "Poor"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:57.435Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:57.435Z",
+    "lastUpdated": "2026-03-11T23:08:57.435Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

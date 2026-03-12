@@ -1,0 +1,28 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: William Jones
+NHS Number: NHS-0000000052
+Data di nascita: Invalid Date
+Età: 12 anni
+Sesso: Femmina
+Indirizzo: 799 Main Road, London, SE3 5LZ
+
+CONDIZIONI CRONICHE ATTIVE:
+• asthma
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• alcohol excess
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/12/2026 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

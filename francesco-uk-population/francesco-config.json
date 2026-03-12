@@ -1,0 +1,71 @@
+{
+  "user": {
+    "email": "francesco.combe@gmail.com",
+    "setupDate": "2026-03-11T20:54:05.000Z",
+    "populationGenerated": true,
+    "databaseType": "supabase"
+  },
+  "population": {
+    "size": 100,
+    "demographics": "UK_CENSUS_2024",
+    "genderDistribution": {
+      "female": 61,
+      "male": 39
+    },
+    "ageGroups": {
+      "0-9": 9,
+      "10-19": 11,
+      "20-29": 16,
+      "30-39": 14,
+      "40-49": 14,
+      "50-59": 10,
+      "60-69": 12,
+      "70-79": 8,
+      "80+": 6
+    },
+    "ethnicity": {
+      "White British": 81,
+      "Other White": 7,
+      "Indian": 3,
+      "Pakistani": 4,
+      "Other Asian": 4,
+      "Mixed/Other": 1
+    }
+  },
+  "database": {
+    "type": "supabase",
+    "url": "https://YOUR_PROJECT_REF.supabase.co",
+    "anonKey": "YOUR_ANON_KEY",
+    "serviceKey": "YOUR_SERVICE_ROLE_KEY",
+    "tables": [
+      "population",
+      "population_events", 
+      "clinical_events",
+      "simulation_cycles"
+    ]
+  },
+  "simulation": {
+    "timeStep": "monthly",
+    "mortalityEnabled": true,
+    "birthsEnabled": true,
+    "agingEnabled": true,
+    "clinicalEventsEnabled": true,
+    "startDate": "2026-03-11"
+  },
+  "files": {
+    "populationData": "uk-population-100-2026-03-11T20-54-05.json",
+    "csvData": "uk-population-100-2026-03-11T20-54-05.csv",
+    "sqlImport": "supabase-import.sql",
+    "setupGuide": "FRANCESCO_SETUP.md"
+  },
+  "quickStart": {
+    "steps": [
+      "1. Create Supabase account with francesco.combe@gmail.com",
+      "2. Create new project in Supabase dashboard",
+      "3. Run schema SQL from: ../living-db-supabase-setup/schemas/population_schema.sql",
+      "4. Import population using: supabase-import.sql",
+      "5. Update this config with your Supabase URL and keys",
+      "6. Start simulation: node ../living-db-supabase-setup/scripts/simulate.js run"
+    ]
+  }
+}

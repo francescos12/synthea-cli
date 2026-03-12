@@ -1,0 +1,10 @@
+{"type":"disease_onset","cycle":1,"patientId":6,"disease":"arthritis","severity":0.4381173665079785,"patient":"Ali Chaudhry (41y)"}
+{"type":"disease_onset","cycle":1,"patientId":44,"disease":"hypertension","severity":0.43359425183420525,"patient":"Mark Brown (68y)"}
+{"type":"disease_onset","cycle":1,"patientId":47,"disease":"type2_diabetes","severity":0.5596548929207528,"patient":"Andrew Taylor (60y)"}
+{"type":"disease_onset","cycle":1,"patientId":55,"disease":"hypertension","severity":0.36836978574075413,"patient":"Robert Brown (64y)"}
+{"type":"disease_onset","cycle":1,"patientId":60,"disease":"stroke","severity":0.5497914923691894,"patient":"Andrew Evans (63y)"}
+{"type":"disease_onset","cycle":2,"patientId":9,"disease":"hypertension","severity":0.3174043538155935,"patient":"James Johnson (43y)"}
+{"type":"disease_onset","cycle":2,"patientId":44,"disease":"heart_disease","severity":0.6835612278408685,"patient":"Mark Brown (68y)"}
+{"type":"disease_onset","cycle":2,"patientId":60,"disease":"heart_disease","severity":0.5276984672833903,"patient":"Andrew Evans (63y)"}
+{"type":"disease_onset","cycle":2,"patientId":95,"disease":"hypertension","severity":0.2902712225854155,"patient":"Michael Evans (45y)"}
+{"type":"disease_onset","cycle":2,"patientId":100,"disease":"obesity","severity":0.2945366161096074,"patient":"Andrew Taylor (37y)"}

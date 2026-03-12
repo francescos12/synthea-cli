@@ -1,0 +1,27 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Mark Wilson
+NHS Number: NHS-0000000099
+Data di nascita: Invalid Date
+Età: 15 anni
+Sesso: Maschio
+Indirizzo: 188 Church Lane, London, SW20 6PQ
+
+CONDIZIONI CRONICHE ATTIVE:
+Nessuna
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+Nessuno
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

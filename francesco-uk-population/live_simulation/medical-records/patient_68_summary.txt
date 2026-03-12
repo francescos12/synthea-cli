@@ -1,0 +1,27 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: David Smith
+NHS Number: NHS-0000000068
+Data di nascita: Invalid Date
+Età: 17 anni
+Sesso: Femmina
+Indirizzo: 629 Queens Avenue, London, NW18 4JE
+
+CONDIZIONI CRONICHE ATTIVE:
+Nessuna
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• sedentary
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

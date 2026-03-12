@@ -1,0 +1,22 @@
+UK POPULATION HEALTH REPORT - YEAR 1
+========================================
+
+POPULATION OVERVIEW:
+- Living Population: 101
+- Mortality Rate: 0.98%
+- Overall Health Score: 60.4%
+
+KEY FINDINGS:
+- Most prevalent condition: hypertension (11.88% of population)
+
+RECOMMENDATIONS:
+- Continue current health monitoring practices
+
+TOP HEALTH CONDITIONS:
+- hypertension: 12 cases (11.88%)
+- arthritis: 10 cases (9.90%)
+- obesity: 8 cases (7.92%)
+- type2_diabetes: 5 cases (4.95%)
+- depression: 5 cases (4.95%)
+
+Report generated: 2026-03-11T21:45:50.691Z

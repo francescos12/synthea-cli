@@ -1,0 +1,94 @@
+{
+  "personalInfo": {
+    "id": 57,
+    "firstName": "Richard",
+    "lastName": "Davies",
+    "age": 21,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000057",
+    "address": {
+      "street": "330 Queens Avenue",
+      "city": "London",
+      "postcode": "E14 7MC",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "father": [
+        "diabetes"
+      ],
+      "maternal_grandmother": [
+        "cancer"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "occupation": "Self-employed",
+      "lifestyle": {
+        "exercise": "Light",
+        "diet": "Excellent",
+        "sleepHours": 6,
+        "stressLevel": "High",
+        "socialSupport": "Good"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:57.431Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:57.431Z",
+    "lastUpdated": "2026-03-11T23:08:57.431Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

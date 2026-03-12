@@ -1,0 +1,115 @@
+{
+  "personalInfo": {
+    "id": 84,
+    "firstName": "David",
+    "lastName": "Wilson",
+    "age": 38,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000084",
+    "address": {
+      "street": "850 Main Road",
+      "city": "London",
+      "postcode": "E4 2SM",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "obesity",
+      "type2_diabetes"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "mother": [
+        "hypertension"
+      ],
+      "maternal_grandmother": [
+        "stroke"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": true,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Artist",
+      "lifestyle": {
+        "exercise": "Active",
+        "diet": "Excellent",
+        "sleepHours": 9,
+        "stressLevel": "Moderate",
+        "socialSupport": "Excellent"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.807Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-08-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:12:38.948Z",
+      "cycle": 5,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.3398425363855414,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2027-04-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:20:39.456Z",
+      "cycle": 13,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.35360775880328077,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.807Z",
+    "lastUpdated": "2026-03-11T23:20:39.456Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

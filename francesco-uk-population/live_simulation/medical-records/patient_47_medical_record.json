@@ -1,0 +1,91 @@
+{
+  "personalInfo": {
+    "id": 47,
+    "firstName": "Andrew",
+    "lastName": "Taylor",
+    "age": 60,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000047",
+    "address": {
+      "street": "473 Queens Avenue",
+      "city": "London",
+      "postcode": "SW9 3RU",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "paternal_grandfather": [
+        "cancer"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Artist",
+      "lifestyle": {
+        "exercise": "Active",
+        "diet": "Average",
+        "sleepHours": 8,
+        "stressLevel": "Low",
+        "socialSupport": "Average"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:57.427Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:57.427Z",
+    "lastUpdated": "2026-03-11T23:08:57.427Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

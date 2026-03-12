@@ -1,0 +1,94 @@
+{
+  "personalInfo": {
+    "id": 65,
+    "firstName": "David",
+    "lastName": "Evans",
+    "age": 24,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000065",
+    "address": {
+      "street": "578 Church Lane",
+      "city": "London",
+      "postcode": "NE11 6WC",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "paternal_grandfather": [
+        "diabetes"
+      ],
+      "maternal_grandmother": [
+        "stroke"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "occupation": "Construction Worker",
+      "lifestyle": {
+        "exercise": "Light",
+        "diet": "Excellent",
+        "sleepHours": 9,
+        "stressLevel": "High",
+        "socialSupport": "Excellent"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:57.435Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:57.435Z",
+    "lastUpdated": "2026-03-11T23:08:57.435Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

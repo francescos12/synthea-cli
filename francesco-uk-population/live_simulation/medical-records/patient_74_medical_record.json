@@ -1,0 +1,117 @@
+{
+  "personalInfo": {
+    "id": 74,
+    "firstName": "Michael",
+    "lastName": "Davies",
+    "age": 77,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000074",
+    "address": {
+      "street": "784 Victoria Street",
+      "city": "London",
+      "postcode": "NW4 5FF",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [
+      "shellfish"
+    ],
+    "chronicConditions": [
+      "type2_diabetes"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Flu (Annual)",
+        "date": "yearly",
+        "status": "current"
+      },
+      {
+        "vaccine": "Pneumonia",
+        "date": "65 years",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "maternal_grandmother": [
+        "stroke"
+      ],
+      "mother": [
+        "diabetes"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Retired",
+      "lifestyle": {
+        "exercise": "Light",
+        "diet": "Average",
+        "sleepHours": 6,
+        "stressLevel": "Low",
+        "socialSupport": "Good"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.803Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2027-04-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:20:39.456Z",
+      "cycle": 13,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.5370452126601551,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.803Z",
+    "lastUpdated": "2026-03-11T23:20:39.456Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

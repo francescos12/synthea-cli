@@ -1,0 +1,29 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Deepak Bansal
+NHS Number: NHS-0000000094
+Data di nascita: Invalid Date
+Età: 47 anni
+Sesso: Femmina
+Indirizzo: 427 Victoria Street, London, S15 8NU
+
+CONDIZIONI CRONICHE ATTIVE:
+• depression
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+Nessuno
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/04/2026 - Evento medico: disease_onset
+11/10/2027 - Progressione di depression (severità 53%)
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

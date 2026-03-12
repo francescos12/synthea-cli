@@ -1,0 +1,28 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Michael Davies
+NHS Number: NHS-0000000074
+Data di nascita: Invalid Date
+Età: 77 anni
+Sesso: Maschio
+Indirizzo: 784 Victoria Street, London, NW4 5FF
+
+CONDIZIONI CRONICHE ATTIVE:
+• type2 diabetes
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• obesity
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/04/2027 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

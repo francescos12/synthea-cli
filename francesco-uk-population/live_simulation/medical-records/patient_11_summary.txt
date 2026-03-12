@@ -1,0 +1,29 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: James Thomas
+NHS Number: NHS-0000000011
+Data di nascita: Invalid Date
+Età: 42 anni
+Sesso: Maschio
+Indirizzo: 91 High Street, London, SW10 2GN
+
+CONDIZIONI CRONICHE ATTIVE:
+• copd
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• smoking
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/10/2026 - Evento medico: disease_onset
+11/04/2027 - Progressione di copd (severità 62%)
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

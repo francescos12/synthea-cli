@@ -1,0 +1,108 @@
+{
+  "personalInfo": {
+    "id": 72,
+    "firstName": "David",
+    "lastName": "Thomas",
+    "age": 36,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000072",
+    "address": {
+      "street": "375 High Street",
+      "city": "London",
+      "postcode": "E19 8HV",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "ibs",
+      "anxiety"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Artist",
+      "lifestyle": {
+        "exercise": "Moderate",
+        "diet": "Excellent",
+        "sleepHours": 6,
+        "stressLevel": "High",
+        "socialSupport": "Average"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.802Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-10-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:14:39.164Z",
+      "cycle": 7,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.18412754089797692,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2026-12-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:16:39.272Z",
+      "cycle": 9,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.3969748250379887,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.802Z",
+    "lastUpdated": "2026-03-11T23:16:39.272Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

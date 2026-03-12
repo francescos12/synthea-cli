@@ -1,0 +1,907 @@
+{
+  "reportMetadata": {
+    "year": 1,
+    "generatedDate": "2026-03-11T23:19:39.425Z",
+    "reportType": "Annual Population Health Analysis",
+    "populationType": "UK Simulated Population"
+  },
+  "executiveSummary": {
+    "keyFindings": [
+      "Most prevalent condition: hypertension (10.89% of population)"
+    ],
+    "recommendations": [
+      "Continue current health monitoring practices"
+    ],
+    "populationHealth": {
+      "overallHealth": "61.4%",
+      "diseaseLoad": 48,
+      "qualityOfLife": "0.941",
+      "mainHealthChallenges": [
+        "cardiovascular: 10.89%",
+        "metabolic: 8.91%",
+        "mental_health: 6.93%"
+      ]
+    }
+  },
+  "detailedAnalytics": {
+    "demographics": {
+      "total": {
+        "population": 102,
+        "living": 101,
+        "deceased": 1,
+        "mortalityRate": "0.98%"
+      },
+      "age": {
+        "0-17": {
+          "count": 17,
+          "percentage": "16.8%",
+          "averageAge": "7.4",
+          "diseasePrevalence": {
+            "adhd": 2,
+            "asthma": 1
+          },
+          "topConditions": [
+            {
+              "disease": "adhd",
+              "count": 2
+            },
+            {
+              "disease": "asthma",
+              "count": 1
+            }
+          ]
+        },
+        "18-29": {
+          "count": 21,
+          "percentage": "20.8%",
+          "averageAge": "23.1",
+          "diseasePrevalence": {
+            "depression": 4,
+            "obesity": 4,
+            "ibs": 2
+          },
+          "topConditions": [
+            {
+              "disease": "depression",
+              "count": 4
+            },
+            {
+              "disease": "obesity",
+              "count": 4
+            },
+            {
+              "disease": "ibs",
+              "count": 2
+            }
+          ]
+        },
+        "30-44": {
+          "count": 21,
+          "percentage": "20.8%",
+          "averageAge": "38.7",
+          "diseasePrevalence": {
+            "obesity": 5,
+            "hypertension": 3,
+            "copd": 1,
+            "depression": 1,
+            "ibs": 1,
+            "anxiety": 1
+          },
+          "topConditions": [
+            {
+              "disease": "obesity",
+              "count": 5
+            },
+            {
+              "disease": "hypertension",
+              "count": 3
+            },
+            {
+              "disease": "copd",
+              "count": 1
+            }
+          ]
+        },
+        "45-64": {
+          "count": 22,
+          "percentage": "21.8%",
+          "averageAge": "54.2",
+          "diseasePrevalence": {
+            "arthritis": 1,
+            "hypertension": 2,
+            "type2_diabetes": 1,
+            "depression": 1
+          },
+          "topConditions": [
+            {
+              "disease": "hypertension",
+              "count": 2
+            },
+            {
+              "disease": "arthritis",
+              "count": 1
+            },
+            {
+              "disease": "type2_diabetes",
+              "count": 1
+            }
+          ]
+        },
+        "65-79": {
+          "count": 15,
+          "percentage": "14.9%",
+          "averageAge": "71.1",
+          "diseasePrevalence": {
+            "hypertension": 3,
+            "arthritis": 4,
+            "type2_diabetes": 1
+          },
+          "topConditions": [
+            {
+              "disease": "arthritis",
+              "count": 4
+            },
+            {
+              "disease": "hypertension",
+              "count": 3
+            },
+            {
+              "disease": "type2_diabetes",
+              "count": 1
+            }
+          ]
+        },
+        "80+": {
+          "count": 5,
+          "percentage": "5.0%",
+          "averageAge": "89.2",
+          "diseasePrevalence": {
+            "arthritis": 2,
+            "copd": 3,
+            "hypertension": 3,
+            "heart_disease": 2
+          },
+          "topConditions": [
+            {
+              "disease": "copd",
+              "count": 3
+            },
+            {
+              "disease": "hypertension",
+              "count": 3
+            },
+            {
+              "disease": "arthritis",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "gender": {
+        "male": {
+          "count": 41,
+          "percentage": "40.6%",
+          "averageAge": "44.0",
+          "diseasePrevalence": {
+            "arthritis": 4,
+            "copd": 2,
+            "depression": 2,
+            "obesity": 2,
+            "hypertension": 4,
+            "ibs": 2,
+            "anxiety": 1,
+            "heart_disease": 1
+          },
+          "topConditions": [
+            {
+              "disease": "arthritis",
+              "count": 4
+            },
+            {
+              "disease": "hypertension",
+              "count": 4
+            },
+            {
+              "disease": "copd",
+              "count": 2
+            },
+            {
+              "disease": "depression",
+              "count": 2
+            },
+            {
+              "disease": "obesity",
+              "count": 2
+            }
+          ]
+        },
+        "female": {
+          "count": 60,
+          "percentage": "59.4%",
+          "averageAge": "38.8",
+          "diseasePrevalence": {
+            "arthritis": 3,
+            "hypertension": 7,
+            "obesity": 7,
+            "type2_diabetes": 2,
+            "copd": 2,
+            "adhd": 2,
+            "depression": 4,
+            "asthma": 1,
+            "ibs": 1,
+            "heart_disease": 1
+          },
+          "topConditions": [
+            {
+              "disease": "hypertension",
+              "count": 7
+            },
+            {
+              "disease": "obesity",
+              "count": 7
+            },
+            {
+              "disease": "depression",
+              "count": 4
+            },
+            {
+              "disease": "arthritis",
+              "count": 3
+            },
+            {
+              "disease": "type2_diabetes",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "ethnicity": {
+        "White British": {
+          "count": 81,
+          "percentage": "80.2%",
+          "averageAge": "39.8",
+          "diseasePrevalence": {
+            "arthritis": 5,
+            "hypertension": 8,
+            "copd": 2,
+            "obesity": 7,
+            "type2_diabetes": 2,
+            "adhd": 1,
+            "depression": 5,
+            "asthma": 1,
+            "ibs": 1,
+            "heart_disease": 1
+          },
+          "topConditions": [
+            {
+              "disease": "hypertension",
+              "count": 8
+            },
+            {
+              "disease": "obesity",
+              "count": 7
+            },
+            {
+              "disease": "arthritis",
+              "count": 5
+            }
+          ]
+        },
+        "Indian": {
+          "count": 3,
+          "percentage": "3.0%",
+          "averageAge": "56.3",
+          "diseasePrevalence": {
+            "arthritis": 1,
+            "hypertension": 1,
+            "depression": 1
+          },
+          "topConditions": [
+            {
+              "disease": "arthritis",
+              "count": 1
+            },
+            {
+              "disease": "hypertension",
+              "count": 1
+            },
+            {
+              "disease": "depression",
+              "count": 1
+            }
+          ]
+        },
+        "Pakistani": {
+          "count": 4,
+          "percentage": "4.0%",
+          "averageAge": "46.0",
+          "diseasePrevalence": {
+            "hypertension": 1,
+            "heart_disease": 1,
+            "adhd": 1
+          },
+          "topConditions": [
+            {
+              "disease": "hypertension",
+              "count": 1
+            },
+            {
+              "disease": "heart_disease",
+              "count": 1
+            },
+            {
+              "disease": "adhd",
+              "count": 1
+            }
+          ]
+        },
+        "Other Asian": {
+          "count": 4,
+          "percentage": "4.0%",
+          "averageAge": "33.0",
+          "diseasePrevalence": {
+            "obesity": 1
+          },
+          "topConditions": [
+            {
+              "disease": "obesity",
+              "count": 1
+            }
+          ]
+        },
+        "Other White": {
+          "count": 8,
+          "percentage": "7.9%",
+          "averageAge": "41.3",
+          "diseasePrevalence": {
+            "copd": 1,
+            "ibs": 2,
+            "anxiety": 1,
+            "obesity": 1
+          },
+          "topConditions": [
+            {
+              "disease": "ibs",
+              "count": 2
+            },
+            {
+              "disease": "copd",
+              "count": 1
+            },
+            {
+              "disease": "anxiety",
+              "count": 1
+            }
+          ]
+        },
+        "Mixed": {
+          "count": 1,
+          "percentage": "1.0%",
+          "averageAge": "89.0",
+          "diseasePrevalence": {
+            "hypertension": 1,
+            "copd": 1,
+            "arthritis": 1
+          },
+          "topConditions": [
+            {
+              "disease": "hypertension",
+              "count": 1
+            },
+            {
+              "disease": "copd",
+              "count": 1
+            },
+            {
+              "disease": "arthritis",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "geography": {
+        "London": {
+          "count": 15,
+          "percentage": "14.9%",
+          "averageAge": "36.0",
+          "diseasePrevalence": {
+            "arthritis": 2,
+            "ibs": 1
+          }
+        },
+        "Yorkshire": {
+          "count": 11,
+          "percentage": "10.9%",
+          "averageAge": "50.4",
+          "diseasePrevalence": {
+            "hypertension": 4,
+            "obesity": 2,
+            "asthma": 1,
+            "heart_disease": 1,
+            "copd": 1
+          }
+        },
+        "South East": {
+          "count": 8,
+          "percentage": "7.9%",
+          "averageAge": "54.1",
+          "diseasePrevalence": {
+            "arthritis": 1,
+            "obesity": 1,
+            "hypertension": 2,
+            "depression": 1
+          }
+        },
+        "Wales": {
+          "count": 9,
+          "percentage": "8.9%",
+          "averageAge": "49.4",
+          "diseasePrevalence": {
+            "type2_diabetes": 1,
+            "ibs": 1,
+            "anxiety": 1,
+            "arthritis": 1,
+            "hypertension": 1
+          }
+        },
+        "North East": {
+          "count": 6,
+          "percentage": "5.9%",
+          "averageAge": "35.2",
+          "diseasePrevalence": {
+            "obesity": 1,
+            "depression": 1
+          }
+        },
+        "Northern Ireland": {
+          "count": 2,
+          "percentage": "2.0%",
+          "averageAge": "43.5",
+          "diseasePrevalence": {
+            "hypertension": 1
+          }
+        },
+        "North West": {
+          "count": 12,
+          "percentage": "11.9%",
+          "averageAge": "41.2",
+          "diseasePrevalence": {
+            "copd": 2
+          }
+        },
+        "West Midlands": {
+          "count": 11,
+          "percentage": "10.9%",
+          "averageAge": "46.1",
+          "diseasePrevalence": {
+            "arthritis": 1,
+            "obesity": 3,
+            "depression": 1,
+            "hypertension": 1,
+            "heart_disease": 1
+          }
+        },
+        "East Midlands": {
+          "count": 7,
+          "percentage": "6.9%",
+          "averageAge": "38.4",
+          "diseasePrevalence": {
+            "depression": 1,
+            "hypertension": 1,
+            "copd": 1,
+            "arthritis": 1
+          }
+        },
+        "East of England": {
+          "count": 6,
+          "percentage": "5.9%",
+          "averageAge": "21.0",
+          "diseasePrevalence": {
+            "adhd": 2,
+            "arthritis": 1
+          }
+        },
+        "South West": {
+          "count": 5,
+          "percentage": "5.0%",
+          "averageAge": "29.8",
+          "diseasePrevalence": {
+            "type2_diabetes": 1,
+            "obesity": 1
+          }
+        },
+        "Scotland": {
+          "count": 9,
+          "percentage": "8.9%",
+          "averageAge": "35.0",
+          "diseasePrevalence": {
+            "hypertension": 1,
+            "ibs": 1,
+            "depression": 2,
+            "obesity": 1
+          }
+        }
+      }
+    },
+    "diseaseAnalysis": {
+      "prevalence": {
+        "arthritis": {
+          "cases": 7,
+          "prevalenceRate": "69.31",
+          "percentage": "6.93%"
+        },
+        "hypertension": {
+          "cases": 11,
+          "prevalenceRate": "108.91",
+          "percentage": "10.89%"
+        },
+        "obesity": {
+          "cases": 9,
+          "prevalenceRate": "89.11",
+          "percentage": "8.91%"
+        },
+        "copd": {
+          "cases": 4,
+          "prevalenceRate": "39.60",
+          "percentage": "3.96%"
+        },
+        "type2_diabetes": {
+          "cases": 2,
+          "prevalenceRate": "19.80",
+          "percentage": "1.98%"
+        },
+        "adhd": {
+          "cases": 2,
+          "prevalenceRate": "19.80",
+          "percentage": "1.98%"
+        },
+        "depression": {
+          "cases": 6,
+          "prevalenceRate": "59.41",
+          "percentage": "5.94%"
+        },
+        "asthma": {
+          "cases": 1,
+          "prevalenceRate": "9.90",
+          "percentage": "0.99%"
+        },
+        "ibs": {
+          "cases": 3,
+          "prevalenceRate": "29.70",
+          "percentage": "2.97%"
+        },
+        "anxiety": {
+          "cases": 1,
+          "prevalenceRate": "9.90",
+          "percentage": "0.99%"
+        },
+        "heart_disease": {
+          "cases": 2,
+          "prevalenceRate": "19.80",
+          "percentage": "1.98%"
+        }
+      },
+      "incidence": {
+        "copd": {
+          "newCases": 1,
+          "incidenceRate": "9.90",
+          "byAgeGroup": {
+            "0-17": 0,
+            "18-44": 0,
+            "45-64": 0,
+            "65+": 1
+          },
+          "byGender": {
+            "male": 0,
+            "female": 1
+          },
+          "associatedRiskFactors": {}
+        }
+      },
+      "progression": {
+        "arthritis": {
+          "mild": 0,
+          "moderate": 5,
+          "severe": 2,
+          "critical": 0,
+          "averageSeverity": "0.453",
+          "totalCases": 7
+        },
+        "hypertension": {
+          "mild": 0,
+          "moderate": 7,
+          "severe": 4,
+          "critical": 0,
+          "averageSeverity": "0.444",
+          "totalCases": 11
+        },
+        "obesity": {
+          "mild": 2,
+          "moderate": 7,
+          "severe": 0,
+          "critical": 0,
+          "averageSeverity": "0.310",
+          "totalCases": 9
+        },
+        "copd": {
+          "mild": 0,
+          "moderate": 1,
+          "severe": 2,
+          "critical": 1,
+          "averageSeverity": "0.577",
+          "totalCases": 4
+        },
+        "type2_diabetes": {
+          "mild": 0,
+          "moderate": 1,
+          "severe": 1,
+          "critical": 0,
+          "averageSeverity": "0.523",
+          "totalCases": 2
+        },
+        "adhd": {
+          "mild": 1,
+          "moderate": 1,
+          "severe": 0,
+          "critical": 0,
+          "averageSeverity": "0.299",
+          "totalCases": 2
+        },
+        "depression": {
+          "mild": 0,
+          "moderate": 5,
+          "severe": 1,
+          "critical": 0,
+          "averageSeverity": "0.469",
+          "totalCases": 6
+        },
+        "asthma": {
+          "mild": 0,
+          "moderate": 1,
+          "severe": 0,
+          "critical": 0,
+          "averageSeverity": "0.256",
+          "totalCases": 1
+        },
+        "ibs": {
+          "mild": 2,
+          "moderate": 1,
+          "severe": 0,
+          "critical": 0,
+          "averageSeverity": "0.199",
+          "totalCases": 3
+        },
+        "anxiety": {
+          "mild": 0,
+          "moderate": 1,
+          "severe": 0,
+          "critical": 0,
+          "averageSeverity": "0.397",
+          "totalCases": 1
+        },
+        "heart_disease": {
+          "mild": 0,
+          "moderate": 1,
+          "severe": 1,
+          "critical": 0,
+          "averageSeverity": "0.542",
+          "totalCases": 2
+        }
+      },
+      "complications": {
+        "depression": {
+          "obesity": 2,
+          "ibs": 1
+        },
+        "obesity": {
+          "depression": 2,
+          "ibs": 1
+        },
+        "hypertension": {
+          "copd": 2,
+          "arthritis": 1,
+          "heart_disease": 2
+        },
+        "copd": {
+          "hypertension": 2,
+          "arthritis": 1,
+          "heart_disease": 1
+        },
+        "arthritis": {
+          "hypertension": 1,
+          "copd": 1
+        },
+        "ibs": {
+          "depression": 1,
+          "obesity": 1,
+          "anxiety": 1
+        },
+        "anxiety": {
+          "ibs": 1
+        },
+        "heart_disease": {
+          "hypertension": 2,
+          "copd": 1
+        }
+      },
+      "byCategory": {
+        "cardiovascular": {
+          "affected": 11,
+          "prevalence": "10.89%",
+          "averageAge": "64.1",
+          "genderDistribution": {
+            "male": 4,
+            "female": 7
+          }
+        },
+        "metabolic": {
+          "affected": 9,
+          "prevalence": "8.91%",
+          "averageAge": "30.2",
+          "genderDistribution": {
+            "male": 2,
+            "female": 7
+          }
+        },
+        "respiratory": {
+          "affected": 5,
+          "prevalence": "4.95%",
+          "averageAge": "65.8",
+          "genderDistribution": {
+            "male": 2,
+            "female": 3
+          }
+        },
+        "mental_health": {
+          "affected": 7,
+          "prevalence": "6.93%",
+          "averageAge": "31.0",
+          "genderDistribution": {
+            "male": 3,
+            "female": 4
+          }
+        },
+        "cancer": {
+          "affected": 0,
+          "prevalence": "0.00%",
+          "averageAge": 0,
+          "genderDistribution": {
+            "male": 0,
+            "female": 0
+          }
+        },
+        "infectious": {
+          "affected": 0,
+          "prevalence": "0.00%",
+          "averageAge": 0,
+          "genderDistribution": {
+            "male": 0,
+            "female": 0
+          }
+        },
+        "chronic": {
+          "affected": 7,
+          "prevalence": "6.93%",
+          "averageAge": "73.4",
+          "genderDistribution": {
+            "male": 4,
+            "female": 3
+          }
+        }
+      }
+    },
+    "riskFactors": {
+      "lifestyle": {
+        "smoking": {
+          "affected": 0,
+          "percentage": "0.0%",
+          "associatedDiseases": []
+        },
+        "obesity": {
+          "affected": 0,
+          "percentage": "0.0%",
+          "associatedDiseases": []
+        },
+        "excessive_alcohol": {
+          "affected": 0,
+          "percentage": "0.0%",
+          "associatedDiseases": []
+        },
+        "sedentary": {
+          "affected": 0,
+          "percentage": "0.0%",
+          "associatedDiseases": []
+        },
+        "poor_diet": {
+          "affected": 0,
+          "percentage": "0.0%",
+          "associatedDiseases": []
+        }
+      },
+      "cardiovascular": {
+        "highRiskCount": 8,
+        "percentage": "7.9%",
+        "averageAge": "72.3"
+      },
+      "diabetic": {
+        "highRiskCount": 11,
+        "percentage": "10.9%",
+        "diabeticCases": 2
+      },
+      "cancer": {
+        "highRiskCount": 35,
+        "percentage": "34.7%",
+        "cancerCases": 0
+      }
+    },
+    "mortality": {
+      "overall": {
+        "totalDeaths": 1,
+        "averageAgeAtDeath": "83.0",
+        "genderDistribution": {
+          "male": 0,
+          "female": 1
+        }
+      },
+      "byCause": {
+        "arthritis": {
+          "deaths": 1,
+          "percentage": "100.0%"
+        }
+      },
+      "byAge": {
+        "0-17": 0,
+        "18-44": 0,
+        "45-64": 0,
+        "65-79": 0,
+        "80+": 1
+      },
+      "byGender": {
+        "male": 0,
+        "female": 1
+      },
+      "diseaseSpecific": {
+        "arthritis": 1
+      }
+    },
+    "healthcare": {
+      "admissions": {
+        "currentlyHospitalized": 1,
+        "percentage": "1.0%"
+      },
+      "chronicCare": {
+        "chronicCarePatients": 21,
+        "percentage": "20.8%"
+      },
+      "emergencyVisits": {
+        "emergencyVisits": 0,
+        "percentage": "0.0%"
+      },
+      "preventiveCare": {
+        "needsScreening": 43,
+        "percentage": "42.6%"
+      }
+    },
+    "publicHealth": {
+      "diseaseLoad": 48,
+      "healthyLifeExpectancy": {
+        "healthyCount": 62,
+        "percentage": "61.4%",
+        "averageAge": "36.0"
+      },
+      "qualityAdjustedLifeYears": {
+        "totalQALY": "95.0",
+        "averageQALY": "0.941"
+      },
+      "epidemiologicalTrends": {
+        "currentYear": 1,
+        "trendsAvailable": 0,
+        "note": "Multi-year trend analysis available after multiple years of data"
+      }
+    }
+  },
+  "comparisons": {
+    "availablePreviousYear": false,
+    "note": "No previous year data for comparison"
+  }
+}

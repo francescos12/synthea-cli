@@ -1,0 +1,34 @@
+
+INDICE CARTELLE MEDICHE - SISTEMA SANITARIO NAZIONALE UK
+========================================================
+
+STATISTICHE GENERALI:
+• Totale cartelle: 100
+• Generato il: 11/03/2026
+
+DISTRIBUZIONE PER ETÀ:
+• 0-18 anni: 17 pazienti
+• 19-39 anni: 33 pazienti
+• 40-59 anni: 24 pazienti
+• 60-79 anni: 20 pazienti
+• 80+ anni: 6 pazienti
+
+CONDIZIONI PIÙ COMUNI:
+• hypertension: 11 pazienti
+• obesity: 9 pazienti
+• arthritis: 8 pazienti
+• depression: 6 pazienti
+• copd: 4 pazienti
+• ibs: 3 pazienti
+• type2 diabetes: 2 pazienti
+• adhd: 2 pazienti
+• heart disease: 2 pazienti
+• asthma: 1 pazienti
+
+FARMACI PIÙ PRESCRITTI:
+
+
+ISTRUZIONI PER CONSULTAZIONE:
+• File delle cartelle: medical-records/patient_[ID]_medical_record.json
+• Riassunti leggibili: medical-records/patient_[ID]_summary.txt
+• Indice completo: medical-records/medical_records_index.json

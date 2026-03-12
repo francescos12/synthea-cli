@@ -1,0 +1,29 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: Michael Taylor
+NHS Number: NHS-0000000097
+Data di nascita: Invalid Date
+Età: 23 anni
+Sesso: Femmina
+Indirizzo: 822 Victoria Street, London, N7 0LU
+
+CONDIZIONI CRONICHE ATTIVE:
+• obesity
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• smoking
+• sedentary
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/05/2026 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

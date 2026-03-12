@@ -1,0 +1,102 @@
+{
+  "personalInfo": {
+    "id": 90,
+    "firstName": "William",
+    "lastName": "Brown",
+    "age": 42,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000090",
+    "address": {
+      "street": "728 Main Road",
+      "city": "London",
+      "postcode": "E9 8DQ",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "hypertension"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "maternal_grandmother": [
+        "heart_disease"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "occupation": "Manager",
+      "lifestyle": {
+        "exercise": "Moderate",
+        "diet": "Poor",
+        "sleepHours": 7,
+        "stressLevel": "High",
+        "socialSupport": "Good"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.809Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2027-02-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:18:39.359Z",
+      "cycle": 11,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.42924810134922886,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.809Z",
+    "lastUpdated": "2026-03-11T23:18:39.359Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

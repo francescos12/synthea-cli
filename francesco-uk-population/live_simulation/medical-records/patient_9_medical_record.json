@@ -1,0 +1,98 @@
+{
+  "personalInfo": {
+    "id": 9,
+    "firstName": "James",
+    "lastName": "Johnson",
+    "age": 43,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000009",
+    "address": {
+      "street": "746 Main Road",
+      "city": "London",
+      "postcode": "SW20 8XL",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "hypertension"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": true
+      },
+      "occupation": "Office Worker",
+      "lifestyle": {
+        "exercise": "Light",
+        "diet": "Average",
+        "sleepHours": 7,
+        "stressLevel": "Low",
+        "socialSupport": "Good"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.762Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-12-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:16:39.230Z",
+      "cycle": 9,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.33283277020457447,
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.762Z",
+    "lastUpdated": "2026-03-11T23:16:39.230Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

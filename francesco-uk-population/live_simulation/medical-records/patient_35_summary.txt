@@ -1,0 +1,28 @@
+
+CARTELLA CLINICA - SISTEMA SANITARIO NAZIONALE UK
+===============================================
+
+PAZIENTE: James Taylor
+NHS Number: NHS-0000000035
+Data di nascita: Invalid Date
+Età: 61 anni
+Sesso: Maschio
+Indirizzo: 782 Main Road, London, W5 4ZF
+
+CONDIZIONI CRONICHE ATTIVE:
+• arthritis
+
+FARMACI ATTUALI:
+Nessuno
+
+FATTORI DI RISCHIO:
+• sedentary
+
+CRONOLOGIA CLINICA RECENTE:
+11/03/2026 - Cartella medica inizializzata nel sistema
+11/12/2027 - Evento medico: disease_onset
+
+DIAGNOSI COMPLETE:
+Nessuna diagnosi
+
+Cartella aggiornata il: 11/03/2026

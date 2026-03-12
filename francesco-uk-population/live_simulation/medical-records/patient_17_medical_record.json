@@ -1,0 +1,87 @@
+{
+  "personalInfo": {
+    "id": 17,
+    "firstName": "Paul",
+    "lastName": "Davies",
+    "age": 37,
+    "gender": "F",
+    "nhsNumber": "NHS-0000000017",
+    "address": {
+      "street": "568 Main Road",
+      "city": "London",
+      "postcode": "SE13 6VV",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {},
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": false,
+        "obesity": true,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Public Servant",
+      "lifestyle": {
+        "exercise": "Moderate",
+        "diet": "Poor",
+        "sleepHours": 6,
+        "stressLevel": "Low",
+        "socialSupport": "Average"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:57.407Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [],
+  "metadata": {
+    "created": "2026-03-11T23:08:57.407Z",
+    "lastUpdated": "2026-03-11T23:08:57.407Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}

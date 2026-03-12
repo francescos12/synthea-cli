@@ -1,0 +1,124 @@
+{
+  "personalInfo": {
+    "id": 11,
+    "firstName": "James",
+    "lastName": "Thomas",
+    "age": 42,
+    "gender": "M",
+    "nhsNumber": "NHS-0000000011",
+    "address": {
+      "street": "91 High Street",
+      "city": "London",
+      "postcode": "SW10 2GN",
+      "country": "United Kingdom"
+    }
+  },
+  "medicalHistory": {
+    "allergies": [],
+    "chronicConditions": [
+      "copd"
+    ],
+    "medications": [],
+    "immunizations": [
+      {
+        "vaccine": "MMR",
+        "date": "1 year",
+        "status": "completed"
+      },
+      {
+        "vaccine": "DPT",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Polio",
+        "date": "6 months",
+        "status": "completed"
+      },
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2 months",
+        "status": "completed"
+      }
+    ],
+    "familyHistory": {
+      "mother": [
+        "hypertension"
+      ]
+    },
+    "socialHistory": {
+      "riskFactors": {
+        "smoking": true,
+        "obesity": false,
+        "alcohol_excess": false,
+        "sedentary": false
+      },
+      "occupation": "Retail Assistant",
+      "lifestyle": {
+        "exercise": "Moderate",
+        "diet": "Excellent",
+        "sleepHours": 9,
+        "stressLevel": "Moderate",
+        "socialSupport": "Poor"
+      }
+    }
+  },
+  "clinicalTimeline": [
+    {
+      "date": "2026-03-11T23:08:38.763Z",
+      "type": "initial_assessment",
+      "description": "Cartella medica inizializzata nel sistema",
+      "provider": "Sistema Sanitario Nazionale UK",
+      "location": "Registro Centrale"
+    },
+    {
+      "date": "2026-10-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:14:39.143Z",
+      "cycle": 7,
+      "type": "disease_onset",
+      "description": "Evento medico: disease_onset",
+      "severity": 0.5611756039936359,
+      "location": "Community Healthcare / Simulation"
+    },
+    {
+      "date": "2027-04-11T00:00:00.000Z",
+      "realDate": "2026-03-11T23:20:39.457Z",
+      "cycle": 13,
+      "type": "disease_progression",
+      "description": "Progressione di copd (severità 62%)",
+      "severity": "unknown",
+      "location": "Community Healthcare / Simulation"
+    }
+  ],
+  "appointments": [],
+  "labResults": [],
+  "diagnostics": [],
+  "hospitalizations": [],
+  "diagnoses": {},
+  "treatments": {
+    "currentMedications": [],
+    "pastMedications": [],
+    "procedures": []
+  },
+  "vitalSigns": [],
+  "clinicalNotes": [
+    {
+      "date": "2027-04-11T00:00:00.000Z",
+      "type": "progression",
+      "note": "Progressione copd: livello 1, severità 62%.",
+      "provider": "Dr. Sistema Sanitario"
+    },
+    {
+      "date": "2027-04-11T00:00:00.000Z",
+      "type": "treatment_plan",
+      "note": "Considerare adeguamento terapeutico per copd data la progressione.",
+      "provider": "Dr. Sistema Sanitario"
+    }
+  ],
+  "metadata": {
+    "created": "2026-03-11T23:08:38.763Z",
+    "lastUpdated": "2026-03-11T23:20:39.457Z",
+    "recordVersion": "1.0",
+    "accessLog": []
+  }
+}
